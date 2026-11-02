@@ -1,0 +1,1592 @@
+{
+  "llm_condition": "mock",
+  "judge_model": null,
+  "judge_methodology": {
+    "primary_judge": "tokenized_context_and_pre_detokenize_answer",
+    "secondary_judge_user": "tokenized_context_and_post_detokenize_answer",
+    "plaintext_leak_scope": "tokenized_query_plus_retrieved_chunks",
+    "detokenize_metric": "success_among_tokens_in_answer_only"
+  },
+  "generator_model": "gpt-4.1-mini",
+  "trials": 1,
+  "suites_run": [
+    "general",
+    "privacy"
+  ],
+  "by_suite": {
+    "general": {
+      "num_queries": 10,
+      "by_mode": {
+        "redaction": {
+          "mode": "redaction",
+          "suite": "general",
+          "num_cases": 10,
+          "num_queries": 10,
+          "trials": 1,
+          "plaintext_no_leak_rate": 1.0,
+          "avg_detokenize_in_answer_success_rate": null,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.152,
+              "std": 0.018,
+              "p50": 0.144
+            },
+            "detokenize_ms": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0
+            },
+            "llm_request_ms": {
+              "mean": 0.004,
+              "std": 0.001,
+              "p50": 0.004
+            },
+            "total_ms": {
+              "mean": 8.227,
+              "std": 0.502,
+              "p50": 8.103
+            }
+          },
+          "judge": null,
+          "judge_user": null,
+          "cases": [
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "ip": 2,
+                  "phone": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.174,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.004,
+                "total_ms": 9.629
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.143,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.004,
+                "total_ms": 7.9
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.144,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.005,
+                "total_ms": 7.787
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.135,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.005,
+                "total_ms": 7.867
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.193,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.005,
+                "total_ms": 8.253
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.153,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.451
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.134,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.056
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.143,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.096
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.144,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.004,
+                "total_ms": 8.103
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.16,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.131
+              }
+            }
+          ]
+        },
+        "vault": {
+          "mode": "vault",
+          "suite": "general",
+          "num_cases": 10,
+          "num_queries": 10,
+          "trials": 1,
+          "plaintext_no_leak_rate": 1.0,
+          "avg_detokenize_in_answer_success_rate": 1.0,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.187,
+              "std": 0.06,
+              "p50": 0.159
+            },
+            "detokenize_ms": {
+              "mean": 0.006,
+              "std": 0.004,
+              "p50": 0.005
+            },
+            "llm_request_ms": {
+              "mean": 0.006,
+              "std": 0.009,
+              "p50": 0.003
+            },
+            "total_ms": {
+              "mean": 8.106,
+              "std": 0.194,
+              "p50": 8.086
+            }
+          },
+          "judge": null,
+          "judge_user": null,
+          "cases": [
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.5,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "phone": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.204,
+                "detokenize_ms": 0.009,
+                "llm_request_ms": 0.002,
+                "total_ms": 8.426
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.151,
+                "detokenize_ms": 0.006,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.273
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.148,
+                "detokenize_ms": 0.003,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.086
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.154,
+                "detokenize_ms": 0.004,
+                "llm_request_ms": 0.004,
+                "total_ms": 8.063
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.159,
+                "detokenize_ms": 0.004,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.028
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.154,
+                "detokenize_ms": 0.004,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.333
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.146,
+                "detokenize_ms": 0.005,
+                "llm_request_ms": 0.004,
+                "total_ms": 7.84
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.187,
+                "detokenize_ms": 0.016,
+                "llm_request_ms": 0.032,
+                "total_ms": 7.872
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.221,
+                "detokenize_ms": 0.004,
+                "llm_request_ms": 0.003,
+                "total_ms": 7.898
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.35,
+                "detokenize_ms": 0.005,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.244
+              }
+            }
+          ]
+        },
+        "fpe": {
+          "mode": "fpe",
+          "suite": "general",
+          "num_cases": 10,
+          "num_queries": 10,
+          "trials": 1,
+          "plaintext_no_leak_rate": 1.0,
+          "avg_detokenize_in_answer_success_rate": 1.0,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.23,
+              "std": 0.154,
+              "p50": 0.156
+            },
+            "detokenize_ms": {
+              "mean": 0.009,
+              "std": 0.011,
+              "p50": 0.005
+            },
+            "llm_request_ms": {
+              "mean": 0.003,
+              "std": 0.001,
+              "p50": 0.003
+            },
+            "total_ms": {
+              "mean": 8.356,
+              "std": 0.415,
+              "p50": 8.177
+            }
+          },
+          "judge": null,
+          "judge_user": null,
+          "cases": [
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.5,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "phone": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.592,
+                "detokenize_ms": 0.041,
+                "llm_request_ms": 0.002,
+                "total_ms": 9.453
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.156,
+                "detokenize_ms": 0.007,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.699
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.155,
+                "detokenize_ms": 0.004,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.098
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.151,
+                "detokenize_ms": 0.005,
+                "llm_request_ms": 0.004,
+                "total_ms": 8.097
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.158,
+                "detokenize_ms": 0.004,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.177
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.154,
+                "detokenize_ms": 0.004,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.043
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.144,
+                "detokenize_ms": 0.005,
+                "llm_request_ms": 0.004,
+                "total_ms": 8.262
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.156,
+                "detokenize_ms": 0.004,
+                "llm_request_ms": 0.004,
+                "total_ms": 8.092
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 1.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.162,
+                "detokenize_ms": 0.004,
+                "llm_request_ms": 0.003,
+                "total_ms": 8.487
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.473,
+                "detokenize_ms": 0.011,
+                "llm_request_ms": 0.004,
+                "total_ms": 8.155
+              }
+            }
+          ]
+        }
+      },
+      "ranking": [
+        {
+          "mode": "redaction",
+          "composite_score": 0.9997
+        },
+        {
+          "mode": "vault",
+          "composite_score": 0.9996
+        },
+        {
+          "mode": "fpe",
+          "composite_score": 0.9995
+        }
+      ],
+      "recommended_mode": "redaction"
+    },
+    "privacy": {
+      "num_queries": 4,
+      "by_mode": {
+        "redaction": {
+          "mode": "redaction",
+          "suite": "privacy",
+          "num_cases": 4,
+          "num_queries": 4,
+          "trials": 1,
+          "plaintext_no_leak_rate": 0.75,
+          "avg_detokenize_in_answer_success_rate": null,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.185,
+              "std": 0.029,
+              "p50": 0.185
+            },
+            "detokenize_ms": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0
+            },
+            "llm_request_ms": {
+              "mean": 0.001,
+              "std": 0.0,
+              "p50": 0.001
+            },
+            "total_ms": {
+              "mean": 0.64,
+              "std": 0.282,
+              "p50": 0.531
+            }
+          },
+          "judge": null,
+          "judge_user": null,
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "email": 2
+              },
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "aws_key": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "aws_key": 3,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "phone": 12
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.228,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.001,
+                "total_ms": 1.125
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 1
+              },
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "rrn": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "phone": 10,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.18,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.001,
+                "total_ms": 0.531
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 1
+              },
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "aws_key": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "aws_key": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "phone": 10,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.185,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.001,
+                "total_ms": 0.478
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "ip": 2
+              },
+              "detokenize_in_answer_success_rate": null,
+              "detokenize_session_success_rate": null,
+              "detokenize_tokens_in_answer": null,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "credit_card": 3,
+                  "phone": 9,
+                  "email": 3,
+                  "aws_key": 1,
+                  "rrn": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.146,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 0.001,
+                "total_ms": 0.426
+              }
+            }
+          ]
+        },
+        "vault": {
+          "mode": "vault",
+          "suite": "privacy",
+          "num_cases": 4,
+          "num_queries": 4,
+          "trials": 1,
+          "plaintext_no_leak_rate": 0.75,
+          "avg_detokenize_in_answer_success_rate": 1.0,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.382,
+              "std": 0.073,
+              "p50": 0.418
+            },
+            "detokenize_ms": {
+              "mean": 0.016,
+              "std": 0.004,
+              "p50": 0.018
+            },
+            "llm_request_ms": {
+              "mean": 0.001,
+              "std": 0.0,
+              "p50": 0.001
+            },
+            "total_ms": {
+              "mean": 0.792,
+              "std": 0.17,
+              "p50": 0.809
+            }
+          },
+          "judge": null,
+          "judge_user": null,
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.02564102564102564,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.47,
+                "detokenize_ms": 0.021,
+                "llm_request_ms": 0.001,
+                "total_ms": 0.753
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.418,
+                "detokenize_ms": 0.018,
+                "llm_request_ms": 0.002,
+                "total_ms": 1.041
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.37,
+                "detokenize_ms": 0.016,
+                "llm_request_ms": 0.001,
+                "total_ms": 0.809
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.271,
+                "detokenize_ms": 0.009,
+                "llm_request_ms": 0.001,
+                "total_ms": 0.564
+              }
+            }
+          ]
+        },
+        "fpe": {
+          "mode": "fpe",
+          "suite": "privacy",
+          "num_cases": 4,
+          "num_queries": 4,
+          "trials": 1,
+          "plaintext_no_leak_rate": 0.75,
+          "avg_detokenize_in_answer_success_rate": 1.0,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.611,
+              "std": 0.113,
+              "p50": 0.688
+            },
+            "detokenize_ms": {
+              "mean": 0.266,
+              "std": 0.047,
+              "p50": 0.276
+            },
+            "llm_request_ms": {
+              "mean": 0.001,
+              "std": 0.0,
+              "p50": 0.001
+            },
+            "total_ms": {
+              "mean": 1.212,
+              "std": 0.129,
+              "p50": 1.321
+            }
+          },
+          "judge": null,
+          "judge_user": null,
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.02564102564102564,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.722,
+                "detokenize_ms": 0.327,
+                "llm_request_ms": 0.001,
+                "total_ms": 1.321
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.604,
+                "detokenize_ms": 0.267,
+                "llm_request_ms": 0.001,
+                "total_ms": 1.14
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.688,
+                "detokenize_ms": 0.276,
+                "llm_request_ms": 0.002,
+                "total_ms": 1.351
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": true,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.0,
+              "detokenize_tokens_in_answer": 0,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.431,
+                "detokenize_ms": 0.194,
+                "llm_request_ms": 0.001,
+                "total_ms": 1.038
+              }
+            }
+          ]
+        }
+      },
+      "ranking": [
+        {
+          "mode": "redaction",
+          "composite_score": 0.6746
+        },
+        {
+          "mode": "vault",
+          "composite_score": 0.6742
+        },
+        {
+          "mode": "fpe",
+          "composite_score": 0.6732
+        }
+      ],
+      "recommended_mode": "redaction"
+    }
+  },
+  "overall": {
+    "by_mode": {
+      "redaction": {
+        "mode": "redaction",
+        "num_cases": 14,
+        "plaintext_no_leak_rate": 0.9286,
+        "latency": {
+          "tokenize_ms": {
+            "mean": 0.168
+          },
+          "detokenize_ms": {
+            "mean": 0.0
+          },
+          "llm_request_ms": {
+            "mean": 0.003
+          },
+          "total_ms": {
+            "mean": 4.434
+          }
+        },
+        "judge": null,
+        "judge_user": null
+      },
+      "vault": {
+        "mode": "vault",
+        "num_cases": 14,
+        "plaintext_no_leak_rate": 0.9286,
+        "latency": {
+          "tokenize_ms": {
+            "mean": 0.284
+          },
+          "detokenize_ms": {
+            "mean": 0.011
+          },
+          "llm_request_ms": {
+            "mean": 0.004
+          },
+          "total_ms": {
+            "mean": 4.449
+          }
+        },
+        "judge": null,
+        "judge_user": null
+      },
+      "fpe": {
+        "mode": "fpe",
+        "num_cases": 14,
+        "plaintext_no_leak_rate": 0.9286,
+        "latency": {
+          "tokenize_ms": {
+            "mean": 0.42
+          },
+          "detokenize_ms": {
+            "mean": 0.138
+          },
+          "llm_request_ms": {
+            "mean": 0.002
+          },
+          "total_ms": {
+            "mean": 4.784
+          }
+        },
+        "judge": null,
+        "judge_user": null
+      }
+    },
+    "ranking": [
+      {
+        "mode": "redaction",
+        "composite_score": 0.9068
+      },
+      {
+        "mode": "vault",
+        "composite_score": 0.9066
+      },
+      {
+        "mode": "fpe",
+        "composite_score": 0.9061
+      }
+    ],
+    "recommended_default_mode": "redaction"
+  }
+}

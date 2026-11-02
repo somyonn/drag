@@ -1,0 +1,65 @@
+{
+  "default_preset": "balanced",
+  "presets": [
+    {
+      "id": "low_latency",
+      "label": "저지연",
+      "retrieval_k": 1,
+      "top_k": 1,
+      "rerank": "none",
+      "privacy_mode": "redaction",
+      "mmr_lambda": 0.7,
+      "triangle": { "role": "vertex", "axis": "latency", "x": 0.5, "y": 0.08 }
+    },
+    {
+      "id": "privacy_k",
+      "label": "정보보호",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "rerank": "dedup_doc",
+      "privacy_mode": "fpe",
+      "mmr_lambda": 0.7,
+      "triangle": { "role": "vertex", "axis": "privacy", "x": 0.12, "y": 0.82 }
+    },
+    {
+      "id": "accuracy",
+      "label": "정확성",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "rerank": "mmr",
+      "privacy_mode": "redaction",
+      "mmr_lambda": 0.7,
+      "triangle": { "role": "vertex", "axis": "accuracy", "x": 0.88, "y": 0.82 }
+    },
+    {
+      "id": "low_privacy",
+      "label": "단순 개인정보 처리",
+      "retrieval_k": 1,
+      "top_k": 1,
+      "rerank": "none",
+      "privacy_mode": "vault",
+      "mmr_lambda": 0.7,
+      "triangle": { "role": "edge", "between": ["latency", "privacy"], "x": 0.28, "y": 0.42 }
+    },
+    {
+      "id": "privacy_accuracy",
+      "label": "다중 개인정보 처리",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "rerank": "dedup_doc",
+      "privacy_mode": "vault",
+      "mmr_lambda": 0.7,
+      "triangle": { "role": "edge", "between": ["privacy", "accuracy"], "x": 0.5, "y": 0.82 }
+    },
+    {
+      "id": "balanced",
+      "label": "균형",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "rerank": "mmr",
+      "privacy_mode": "redaction",
+      "mmr_lambda": 0.7,
+      "triangle": { "role": "edge", "between": ["latency", "accuracy"], "x": 0.72, "y": 0.42 }
+    }
+  ]
+}

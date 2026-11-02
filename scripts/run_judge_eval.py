@@ -95,6 +95,7 @@ def generate_answer(mode: str, query: str, args: argparse.Namespace, profiles: d
             index_dir=args.index_dir,
             log_path=args.log,
             llm_client=pick_llm(args.llm),
+            profiles=profiles,
         )
     if mode in PROFILE_NAMES:
         return run_profile_query(
@@ -232,7 +233,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--queries", default="data/queries/kb_eval.txt")
     parser.add_argument("--index-dir", default="data/index/official")
     parser.add_argument("--profiles-path", default=str(DEFAULT_PROFILES_PATH))
-    parser.add_argument("--modes", default="baseline,low_latency,privacy,freshness_accuracy")
+    parser.add_argument("--modes", default="baseline,low_latency,privacy")
     parser.add_argument(
         "--llm",
         choices=("cloud", "auto", "mock"),

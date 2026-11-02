@@ -1,7 +1,7 @@
 const state = {
-  mode: "domain",
-  profile: "freshness_accuracy",
-  profiles: [],
+  policy: "baseline",
+  policies: [],
+  pseudoMode: "redaction",
 };
 
 const $ = (id) => document.getElementById(id);
@@ -18,16 +18,11 @@ function escapeHtml(s) {
     .replace(/"/g, "&quot;");
 }
 
-function profileDefaults(id) {
-  const p = state.profiles.find((x) => x.id === id);
-  if (!p) return { retrieval_k: 10, top_k: 3 };
-  return { retrieval_k: p.retrieval_k ?? p.top_k ?? 10, top_k: p.top_k ?? 3 };
-}
-
-function applyRetrievalDefaults(id) {
-  const d = profileDefaults(id);
-  $("retrievalK").value = d.retrieval_k;
-  $("topK").value = d.top_k;
+function policyMeta(p) {
+  if (p.id === "low_latency") {
+    return `k=${p.retrieval_k} · no rerank`;
+  }
+  return `retrieve ${p.retrieval_k} → top-k ${p.top_k} · rerank: ${p.rerank || "none"}`;
 }
 
 async function loadConfig() {
@@ -37,21 +32,21 @@ async function loadConfig() {
   ]);
   const config = await configRes.json();
   const health = await healthRes.json();
-  state.profiles = config.profiles;
+  state.policies = config.policies;
 
-  const list = $("profileList");
+  const list = $("policyList");
   list.innerHTML = "";
-  config.profiles.forEach((p) => {
+  config.policies.forEach((p) => {
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.className = "profile-option" + (p.id === state.profile ? " selected" : "");
-    btn.dataset.profile = p.id;
+    btn.className = "profile-option" + (p.id === state.policy ? " selected" : "");
+    btn.dataset.policy = p.id;
     btn.innerHTML = `
       <span class="label">${escapeHtml(p.label)}</span>
-      <span class="meta">default top-k ${p.top_k} · retrieve ${p.retrieval_k}</span>
+      <span class="meta">${escapeHtml(policyMeta(p))}</span>
       ${p.index_ready ? "" : '<span class="warn">Index missing — run ingest</span>'}
     `;
-    btn.addEventListener("click", () => selectProfile(p.id));
+    btn.addEventListener("click", () => selectPolicy(p.id));
     list.appendChild(btn);
   });
 
@@ -61,28 +56,32 @@ async function loadConfig() {
     <li><span>Unified index</span><span class="${ready ? "dot-ok" : "dot-bad"}">${ready ? "ready" : "missing"}</span></li>
   `;
 
-  applyRetrievalDefaults(state.profile);
+  updatePrivacyPanel();
 }
 
-function selectProfile(id) {
-  state.profile = id;
-  document.querySelectorAll(".profile-option").forEach((el) => {
-    el.classList.toggle("selected", el.dataset.profile === id);
-  });
-  applyRetrievalDefaults(id);
+function updatePrivacyPanel() {
+  const isPrivacy = state.policy === "privacy";
+  setVisible("privacyPanel", isPrivacy);
+  if (!isPrivacy) return;
+  const p = state.policies.find((x) => x.id === "privacy");
+  const select = $("pseudoMode");
+  if (p?.pseudonymization_mode) {
+    state.pseudoMode = p.pseudonymization_mode;
+    select.value = state.pseudoMode;
+  }
 }
 
-function setMode(mode) {
-  state.mode = mode;
-  document.querySelectorAll("#modeToggle button").forEach((b) => {
-    b.classList.toggle("active", b.dataset.mode === mode);
-  });
-  setVisible("profilePanel", mode === "domain");
-}
-
-document.querySelectorAll("#modeToggle button").forEach((btn) => {
-  btn.addEventListener("click", () => setMode(btn.dataset.mode));
+$("pseudoMode")?.addEventListener("change", (e) => {
+  state.pseudoMode = e.target.value;
 });
+
+function selectPolicy(id) {
+  state.policy = id;
+  document.querySelectorAll(".profile-option").forEach((el) => {
+    el.classList.toggle("selected", el.dataset.policy === id);
+  });
+  updatePrivacyPanel();
+}
 
 $("queryForm").addEventListener("submit", async (e) => {
   e.preventDefault();
@@ -100,11 +99,11 @@ $("queryForm").addEventListener("submit", async (e) => {
 
   const body = {
     query,
-    mode: state.mode,
-    profile: state.profile,
-    retrieval_k: parseInt($("retrievalK").value, 10) || 10,
-    top_k: parseInt($("topK").value, 10) || 3,
+    policy: state.policy,
   };
+  if (state.policy === "privacy") {
+    body.pseudonymization_mode = state.pseudoMode;
+  }
 
   try {
     const res = await fetch("/api/query", {
@@ -133,17 +132,24 @@ function renderResult(data) {
 
   const badges = $("badges");
   badges.innerHTML = "";
-  if (data.mode === "domain" && data.profile) {
-    addBadge(badges, data.profile);
-  } else {
-    addBadge(badges, "baseline");
+  const policyId = data.policy || data.profile || "baseline";
+  addBadge(badges, policyId);
+  if (data.pseudonymization_mode) {
+    addBadge(badges, `pseudo: ${data.pseudonymization_mode}`);
   }
   if (data.is_mock_answer) {
     addBadge(badges, "mock LLM", "mock");
   }
   addBadge(badges, "llm: auto");
+  if (data.rerank_mode) {
+    addBadge(badges, `rerank: ${data.rerank_mode}`);
+  }
   if (data.retrieval_k != null && data.top_k != null) {
-    addBadge(badges, `retrieve ${data.retrieval_k} → top-k ${data.top_k}`);
+    if (data.retrieval_k === data.top_k) {
+      addBadge(badges, `k=${data.top_k}`);
+    } else {
+      addBadge(badges, `retrieve ${data.retrieval_k} → top-k ${data.top_k}`);
+    }
   }
   const gen = data.latency_ms?.generation_ms;
   if (gen?.chunks_sent_to_llm != null) {
@@ -206,9 +212,17 @@ function renderLatencyBreakdown(lat) {
   const retrievalRows = [
     { label: "Retrieval total", value: lat.retrieval ?? ret.total, total: true },
     { label: "Vector search (embed + candidates)", value: ret.vector_search_ms, sub: true },
-    { label: "Profile post-process", value: ret.profile_postprocess_ms, sub: true },
+    { label: "Profile post-process (rerank)", value: ret.profile_postprocess_ms, sub: true },
   ];
-  if (ret.privacy_context_mask_ms > 0) {
+  if (ret.privacy_tokenize_ms > 0) {
+    retrievalRows.push({
+      label: "Privacy: tokenize (context + query)",
+      value: ret.privacy_tokenize_ms,
+      sub: true,
+      precise: true,
+    });
+  }
+  if (ret.privacy_context_mask_ms > 0 && !ret.privacy_tokenize_ms) {
     retrievalRows.push({
       label: "Privacy: mask context chunks",
       value: ret.privacy_context_mask_ms,
@@ -228,6 +242,14 @@ function renderLatencyBreakdown(lat) {
       value: null,
       note: `${gen.prompt_chars.toLocaleString()} chars`,
       sub: true,
+    });
+  }
+  if (gen.privacy_detokenize_ms > 0) {
+    generationRows.push({
+      label: "Privacy: detokenize answer",
+      value: gen.privacy_detokenize_ms,
+      sub: true,
+      precise: true,
     });
   }
   if (gen.privacy_answer_mask_ms > 0) {

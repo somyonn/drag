@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DRAG — Triangle App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">△</span>
+          <div>
+            <h1>DRAG</h1>
+            <p class="brand-sub">Triangle preset app</p>
+          </div>
+        </div>
+
+        <section class="panel">
+          <h2>운영 프리셋</h2>
+          <p class="panel-hint">삼각형에서 retrieval · rerank · 가명화가 묶인 프리셋을 선택합니다.</p>
+            <div class="triangle-wrap" id="triangleWrap" role="group" aria-label="운영 프리셋 삼각형">
+            <svg class="triangle-svg" viewBox="0 0 320 300" aria-hidden="true">
+              <polygon
+                class="triangle-shape"
+                points="160,24 24,276 296,276"
+              />
+            </svg>
+            <div class="triangle-points" id="trianglePoints"></div>
+          </div>
+          <div class="preset-detail" id="presetDetail">
+            <div class="preset-detail-lines" id="presetMeta"></div>
+          </div>
+        </section>
+
+        <section class="panel status-panel">
+          <h2>Knowledge base</h2>
+          <p class="panel-hint">AWS · Docker · Google Drive (unified index)</p>
+          <ul id="indexStatus" class="status-list"></ul>
+        </section>
+      </aside>
+
+      <main class="main">
+        <form id="queryForm" class="query-form">
+          <label for="queryInput" class="sr-only">Question</label>
+          <textarea
+            id="queryInput"
+            rows="3"
+            placeholder="Ask about AWS, Docker, or Google Drive / Workspace docs…"
+            required
+          ></textarea>
+          <div class="form-actions">
+            <button type="submit" id="submitBtn" class="btn-primary">
+              <span class="btn-label">Ask</span>
+            </button>
+            <span id="statusText" class="status-text" aria-live="polite"></span>
+          </div>
+        </form>
+
+        <div id="errorBox" class="error-box hidden" role="alert"></div>
+
+        <article id="answerCard" class="card hidden">
+          <header class="card-header">
+            <h2>Answer</h2>
+            <div id="badges" class="badges"></div>
+          </header>
+          <div id="answerBody" class="answer-body"></div>
+        </article>
+
+        <section id="latencySection" class="card hidden">
+          <header class="card-header">
+            <h2>Timing breakdown</h2>
+          </header>
+          <div id="latencyBreakdown" class="latency-breakdown"></div>
+        </section>
+
+        <section id="sourcesSection" class="card hidden">
+          <header class="card-header">
+            <h2>Retrieved chunks</h2>
+          </header>
+          <div id="sourcesList" class="sources-list"></div>
+        </section>
+      </main>
+    </div>
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>

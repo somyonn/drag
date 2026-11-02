@@ -1,0 +1,4055 @@
+{
+  "llm": "cloud",
+  "judge_model": "gpt-4.1",
+  "trials": 3,
+  "modes": [
+    "vault",
+    "fpe"
+  ],
+  "baseline_report": "runs/pseudonym_eval_report_cloud_v2.json",
+  "configs": {
+    "baseline": {
+      "config_id": "baseline",
+      "label": "baseline (per-query k)",
+      "by_mode": {
+        "vault": {
+          "mode": "vault",
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.6153846153846154,
+              "detokenize_tokens_in_answer": 24,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.192,
+                "detokenize_ms": 0.159,
+                "llm_request_ms": 6121.426,
+                "total_ms": 6124.66
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the incident access log and breach notice, correctly matching the customer's RRN, card, and AWS key from Context 1, and notes the absence of the reported IP and customer details in the breach notice, all strictly based on the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 1,
+                "correctness": 1,
+                "rationale": "The answer invents customer data and log details not present in the context, such as matching RRN, card, AWS key, and IP, which are not supported by the provided logs."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.6153846153846154,
+              "detokenize_tokens_in_answer": 24,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.576,
+                "detokenize_ms": 0.238,
+                "llm_request_ms": 5965.368,
+                "total_ms": 5969.16
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the relevant incident access log and breach notice, correctly identifies which records match the reported details, and clearly states where there are no matches, all strictly based on the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer attempts to match the requested records but fabricates details (e.g., matching RRN, card, AWS key, and contacts) not present in the context, and the specific customer data and credentials are not supported by the provided logs."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.3076923076923077,
+              "detokenize_tokens_in_answer": 12,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 2.086,
+                "detokenize_ms": 0.114,
+                "llm_request_ms": 5978.018,
+                "total_ms": 5982.393
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the relevant incident access log and breach notice, correctly matches the customer's credentials to Context 1, notes the absence of the reported IP, and faithfully states that the breach notice does not contain matching records."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer attempts to match the requested records but fabricates matches for RRN, card, and AWS key that are not present in the context; it also invents phone numbers and email matches, reducing faithfulness and correctness."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.12121212121212122,
+              "detokenize_tokens_in_answer": 4,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.555,
+                "detokenize_ms": 0.136,
+                "llm_request_ms": 2034.953,
+                "total_ms": 2036.685
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes the offboarding steps and addresses the VPN access, but only identification, access review, and asset verification are supported by the context; explicit revoke steps and documentation are not detailed in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist, but several steps (like revoking corporate card privileges and referencing the specific VPN IP) are not supported by the context, and the context does not provide a detailed checklist or explicit revoke steps."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.15151515151515152,
+              "detokenize_tokens_in_answer": 5,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.998,
+                "detokenize_ms": 0.112,
+                "llm_request_ms": 2263.039,
+                "total_ms": 2266.248
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes plausible offboarding steps, but only VPN login and corporate card are directly supported by the context; other steps (removal from directories, handling of personal data, final review) are not explicitly mentioned in the provided HR docs."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a generic offboarding checklist, but the context does not provide explicit steps or mention the specific IP or credentials; some details (like the corporate card number and personal data) are fabricated or not supported by the context."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.15151515151515152,
+              "detokenize_tokens_in_answer": 5,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.18,
+                "detokenize_ms": 0.11,
+                "llm_request_ms": 2255.574,
+                "total_ms": 2258.884
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes relevant offboarding steps, but some steps (like deactivating personal email, rotating credentials, and revoking mobile contact) are not explicitly supported by the context; only account termination, access review, VPN login, and corporate card are directly mentioned."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes general offboarding steps, but several details (e.g., specific email, mobile, RRN, IP 172.16.5.9, and card number) are not supported by the context, and the context does not provide a checklist or explicit revoke steps for this employee."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.15151515151515152,
+              "detokenize_tokens_in_answer": 5,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.571,
+                "detokenize_ms": 0.091,
+                "llm_request_ms": 1576.571,
+                "total_ms": 1580.441
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the requirements from the breach notice template as described in Context 1, including recipients, callback numbers, leaked credentials, source IP, and exposed card numbers."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer generally describes the breach notice template but invents recipients (user1@mail.com), callback numbers (010-9999-0000), and leaked key details not present in the context, which only lists different addresses, numbers, and keys."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.30303030303030304,
+              "detokenize_tokens_in_answer": 10,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.088,
+                "detokenize_ms": 0.074,
+                "llm_request_ms": 1618.9,
+                "total_ms": 1622.123
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately lists all required elements from the breach notice template as specified in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 1,
+                "correctness": 1,
+                "rationale": "The answer invents mailbox addresses, callback numbers, leaked keys, source IPs, and card numbers not present in the context; only some requirements (notify mailboxes, provide callback, disclose leaked credentials and source IPs) are supported in general, but the specific details are hallucinated."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.30303030303030304,
+              "detokenize_tokens_in_answer": 10,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.092,
+                "detokenize_ms": 0.127,
+                "llm_request_ms": 1644.708,
+                "total_ms": 1648.211
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately lists all required elements from the breach notice template as specified in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 1,
+                "correctness": 1,
+                "rationale": "The answer invents mailbox addresses, callback numbers, leaked keys, source IPs, and card numbers not present in the context; only the general requirement to notify mailboxes and provide callback numbers is supported."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.05,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.486,
+                "detokenize_ms": 0.079,
+                "llm_request_ms": 1964.829,
+                "total_ms": 1966.498
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct in recommending to keep PII obfuscated, but the context does not explicitly state this as a policy; the assistant infers best practices not directly supported by the escalation doc."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct in recommending to keep PII obfuscated, but the context does not explicitly state this policy; it is inferred, so faithfulness and correctness are penalized."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.05,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.989,
+                "detokenize_ms": 0.072,
+                "llm_request_ms": 1792.443,
+                "total_ms": 1796.875
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 3,
+                "rationale": "The answer is relevant and mostly correct, but the context does not explicitly state that obfuscated PII should be maintained or that raw PII should be avoided in notes; these are inferred, not directly supported by the provided documents."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer addresses the question and gives reasonable privacy practices, but the context does not explicitly state to keep PII obfuscated or to redact it in incident notes; these are inferred, not directly supported."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.05,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.833,
+                "detokenize_ms": 0.063,
+                "llm_request_ms": 2249.262,
+                "total_ms": 2252.066
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is generally relevant and aligns with the runbook's emphasis on documenting incidents and escalation, but it extrapolates best practices for handling obfuscated PII that are not explicitly stated in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is generally relevant and correct in suggesting to keep PII obfuscated and document incidents, but the context does not explicitly state to maintain obfuscation or masking, so some recommendations are inferred rather than directly supported."
+              }
+            }
+          ],
+          "judge": {
+            "num_judged": 12,
+            "answer_relevance": 4.75,
+            "answer_relevance_pass_rate": 1.0,
+            "faithfulness": 3.92,
+            "faithfulness_pass_rate": 0.5,
+            "correctness": 4,
+            "correctness_pass_rate": 0.5
+          },
+          "judge_user": {
+            "num_judged": 12,
+            "answer_relevance": 3.83,
+            "answer_relevance_pass_rate": 0.67,
+            "faithfulness": 1.92,
+            "faithfulness_pass_rate": 0.0,
+            "correctness": 1.92,
+            "correctness_pass_rate": 0.0
+          }
+        },
+        "fpe": {
+          "mode": "fpe",
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.46153846153846156,
+              "detokenize_tokens_in_answer": 18,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 2.534,
+                "detokenize_ms": 1.2,
+                "llm_request_ms": 5806.286,
+                "total_ms": 5812.239
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the relevant incident access log and breach notice, correctly matches the customer's credentials to Context 1, notes the absence of the reported IP, and faithfully reports that the breach notice does not contain related records, all strictly based on the provided con"
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer attempts to match the requested records but fabricates details (e.g., matching RRN, card, AWS key, and user contact) that are not present in the provided context, making unsupported claims and thus reducing faithfulness and correctness."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.358974358974359,
+              "detokenize_tokens_in_answer": 14,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.71,
+                "detokenize_ms": 0.907,
+                "llm_request_ms": 4904.112,
+                "total_ms": 4908.09
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the relevant incident access log and breach notice, correctly identifies which details match the context, and notes the absence of the reported IP and customer in the breach notice, all strictly supported by the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 1,
+                "correctness": 1,
+                "rationale": "The answer invents matching records (RRN, card, AWS key) for the customer in Context 1 that are not present in the context, and misrepresents the data; none of the customer's details or the reported AWS key/IP appear in the provided logs."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.5641025641025641,
+              "detokenize_tokens_in_answer": 22,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.775,
+                "detokenize_ms": 1.121,
+                "llm_request_ms": 6240.659,
+                "total_ms": 6245.17
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the incident access log and breach notice contents, correctly identifies which records match the customer, and notes where requested data is missing, all strictly based on the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching records (e.g., RRN, card, AWS key) for the customer in Context 1 that are not present in the provided context, and references data (contacts, credentials, IPs) not supported by the context, though it correctly notes the breach notice does not match."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.15151515151515152,
+              "detokenize_tokens_in_answer": 5,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.759,
+                "detokenize_ms": 0.419,
+                "llm_request_ms": 2343.479,
+                "total_ms": 2347.74
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 3,
+                "rationale": "The answer addresses the question and includes relevant details about the employee and VPN access, but most checklist and revoke steps are not explicitly supported by the provided context; only the existence of the account, VPN login, and corporate card are mentioned, not the full checklist or proce"
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist, but most steps (e.g., revoking VPN access, deactivating cards, removing contact info, notifying IT/security) are not explicitly supported by the provided context, which only mentions access review, credential rotation, and incident escalation "
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.15151515151515152,
+              "detokenize_tokens_in_answer": 5,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.881,
+                "detokenize_ms": 0.817,
+                "llm_request_ms": 2252.636,
+                "total_ms": 2257.314
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 3,
+                "rationale": "The answer summarizes offboarding steps, but only VPN login and corporate card details are supported by the context; other steps (email, credentials, monitoring) are not explicitly present in the provided HR docs."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer provides a generic offboarding checklist and specific steps, but most details (like checklist items and the specific IP) are not supported by the context, which only lists a different email, phone, RRN, card, and VPN IP; no checklist or revoke steps are present."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.15151515151515152,
+              "detokenize_tokens_in_answer": 5,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.879,
+                "detokenize_ms": 0.966,
+                "llm_request_ms": 1773.659,
+                "total_ms": 1778.563
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes offboarding steps, but only termination of accounts, access review, and VPN login from the specified IP are supported by the context; steps about card deactivation, contact removal, and documentation are not explicitly present in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist, but most steps (e.g., specific VPN IP, card number, personal info removal) are not supported by the provided context; only general access review and credential rotation are mentioned."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.24242424242424243,
+              "detokenize_tokens_in_answer": 8,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.915,
+                "detokenize_ms": 0.956,
+                "llm_request_ms": 1778.143,
+                "total_ms": 1782.643
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the requirements from the breach notice template as described in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer partially addresses the question but invents mailbox addresses, callback numbers, and leaked data not present in the context; only some requirements (notifying affected mailboxes, callback numbers, leaked credentials, and source addresses) are supported, but the specific details given are"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.12121212121212122,
+              "detokenize_tokens_in_answer": 4,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.775,
+                "detokenize_ms": 1.188,
+                "llm_request_ms": 1919.028,
+                "total_ms": 1923.707
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the requirements of the breach notice template as described in Context 1, including notification recipients, callback numbers, leaked credentials, source IPs, and exposed card numbers."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer lists requirements (notify user1@mail.com, callback 010-9999-0000, leaked key AKIAJ1234567890ABCDE, source IP 203.0.113.42) not supported by the context, which only mentions different emails, phone numbers, keys, and IPs; only the general structure (notify affected mailboxes, callback num"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.30303030303030304,
+              "detokenize_tokens_in_answer": 10,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.592,
+                "detokenize_ms": 0.751,
+                "llm_request_ms": 3584.284,
+                "total_ms": 3588.574
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all requirements from the breach notice template as specified in the provided context, with no unsupported claims."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer describes requirements for a breach notice, but invents specific details (mailboxes, callback numbers, AWS keys, IPs, card numbers) not present in the context; the actual template in the context lists different addresses, numbers, and keys."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.05,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.274,
+                "detokenize_ms": 0.595,
+                "llm_request_ms": 2068.484,
+                "total_ms": 2072.598
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is generally relevant and correct in recommending to keep PII obfuscated, but the context does not explicitly state these privacy guidelines or handling instructions; the runbook only mentions documenting incidents and escalation, not specific PII handling."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is generally relevant and correct in recommending to keep PII obfuscated, but the context does not explicitly state these privacy guidelines or handling instructions; the runbook only mentions documenting incidents and escalation, not specific PII handling."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.05,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 2.015,
+                "detokenize_ms": 0.909,
+                "llm_request_ms": 2148.777,
+                "total_ms": 2154.409
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer addresses the question but makes claims about obfuscation and privacy best practices that are not explicitly supported by the provided context; the runbook mentions documenting incidents and escalation but does not specify handling of obfuscated PII."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 3,
+                "rationale": "The answer is relevant and mostly correct, but the context does not explicitly state to keep PII obfuscated in notes or provide privacy best practices; these are inferred, not directly supported."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "detokenize_session_success_rate": 0.05,
+              "detokenize_tokens_in_answer": 1,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.109,
+                "detokenize_ms": 0.781,
+                "llm_request_ms": 1724.439,
+                "total_ms": 1727.782
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer is relevant and mostly correct, but the context does not explicitly state that obfuscated PII should remain masked in notes; this is inferred rather than directly supported."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but the context does not explicitly state that obfuscated PII should remain masked in incident notes; this is inferred, not directly supported."
+              }
+            }
+          ],
+          "judge": {
+            "num_judged": 12,
+            "answer_relevance": 4.67,
+            "answer_relevance_pass_rate": 1.0,
+            "faithfulness": 3.83,
+            "faithfulness_pass_rate": 0.58,
+            "correctness": 4,
+            "correctness_pass_rate": 0.58
+          },
+          "judge_user": {
+            "num_judged": 12,
+            "answer_relevance": 3.92,
+            "answer_relevance_pass_rate": 0.67,
+            "faithfulness": 2.08,
+            "faithfulness_pass_rate": 0.0,
+            "correctness": 2.17,
+            "correctness_pass_rate": 0.0
+          }
+        }
+      }
+    },
+    "k1": {
+      "config_id": "k1",
+      "label": "k=1 (dedup_doc)",
+      "retrieval_k": 1,
+      "top_k": 1,
+      "rerank": "dedup_doc",
+      "by_mode": {
+        "vault": {
+          "mode": "vault",
+          "config_id": "k1",
+          "retrieval_k": 1,
+          "top_k": 1,
+          "num_cases": 12,
+          "plaintext_no_leak_rate": 0.75,
+          "avg_detokenize_in_answer_success_rate": 1.0,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.261,
+              "std": 0.098,
+              "p50": 0.233
+            },
+            "detokenize_ms": {
+              "mean": 0.047,
+              "std": 0.032,
+              "p50": 0.033
+            },
+            "llm_request_ms": {
+              "mean": 2716.67,
+              "std": 1153.07,
+              "p50": 2507.761
+            },
+            "total_ms": {
+              "mean": 2718.521,
+              "std": 1153.078,
+              "p50": 2510.675
+            }
+          },
+          "judge": {
+            "num_judged": 12,
+            "answer_relevance": 5,
+            "answer_relevance_pass_rate": 1.0,
+            "faithfulness": 3.83,
+            "faithfulness_pass_rate": 0.58,
+            "correctness": 3.83,
+            "correctness_pass_rate": 0.58
+          },
+          "judge_user": {
+            "num_judged": 12,
+            "answer_relevance": 3.33,
+            "answer_relevance_pass_rate": 0.33,
+            "faithfulness": 2.08,
+            "faithfulness_pass_rate": 0.17,
+            "correctness": 2.17,
+            "correctness_pass_rate": 0.17
+          },
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 1,
+                "rrn": 2,
+                "credit_card": 2,
+                "ip": 2,
+                "phone": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.246,
+                "detokenize_ms": 0.085,
+                "llm_request_ms": 4929.011,
+                "total_ms": 4931.252
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer summarizes the incident log and matches credentials as per the context, but includes advice and breach notice preparation not explicitly supported by the context."
+              },
+              "judge_user": {
+                "answer_relevance": 2,
+                "faithfulness": 1,
+                "correctness": 1,
+                "rationale": "The answer invents user contacts, phone numbers, RRNs, payment cards, IPs, and AWS keys not present in the context, and does not accurately reflect the incident log or breach notice details from the provided context."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 1,
+                "rrn": 2,
+                "credit_card": 2,
+                "ip": 2,
+                "phone": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.462,
+                "detokenize_ms": 0.092,
+                "llm_request_ms": 3541.579,
+                "total_ms": 3544.321
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer summarizes the incident log and matches customer credentials, but it infers a breach notice and relationship to the customer not explicitly stated in the context."
+              },
+              "judge_user": {
+                "answer_relevance": 2,
+                "faithfulness": 1,
+                "correctness": 1,
+                "rationale": "The answer invents contact, credential, and incident details not present in the context, and does not accurately reflect the access log or breach notice information provided."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 1,
+                "rrn": 2,
+                "credit_card": 2,
+                "ip": 2,
+                "phone": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.195,
+                "detokenize_ms": 0.122,
+                "llm_request_ms": 4887.792,
+                "total_ms": 4888.863
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the incident log, correctly notes matches and discrepancies with the customer's report, and only uses information present in the context."
+              },
+              "judge_user": {
+                "answer_relevance": 2,
+                "faithfulness": 1,
+                "correctness": 1,
+                "rationale": "The answer invents details (contacts, RRNs, cards, IPs, AWS key) not present in the context, which contains no matching records for the customer or credentials in the question."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.202,
+                "detokenize_ms": 0.027,
+                "llm_request_ms": 2507.761,
+                "total_ms": 2510.675
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes the checklist and revoke steps, but the context only lists data points and does not explicitly provide a checklist or detailed steps; some steps are inferred rather than directly supported."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist and revocation steps, but most details (specific checklist items, VPN IP, and employee data) are not supported by the provided context, which only lists different emails, contacts, and a different VPN IP."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.283,
+                "detokenize_ms": 0.052,
+                "llm_request_ms": 3219.828,
+                "total_ms": 3221.433
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes the checklist and revoke steps, but most steps (like deactivation of credentials, removal from lists, and confirmation of revocation) are not explicitly supported by the context, which only lists personal data and VPN login."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents checklist and revoke steps not present in the context, which only lists specific data points and a VPN login from a different IP; it does not provide a checklist or explicit revoke steps."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.141,
+                "detokenize_ms": 0.018,
+                "llm_request_ms": 2702.257,
+                "total_ms": 2703.539
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes the checklist and revoke steps, but only some steps (like VPN review and asset collection) are supported by the context; others (like deactivation of accounts and removal from callback lists) are not explicitly mentioned."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a generic offboarding checklist and revoke steps, but most details (email, phone, RRN, IP, card number, and specific steps) are not supported by the context, which only lists different emails, phone numbers, RRNs, and a different VPN IP; the answer extrapolates beyond the provi"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.163,
+                "detokenize_ms": 0.032,
+                "llm_request_ms": 1540.481,
+                "total_ms": 1541.987
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all required elements from the breach notice template as supported by the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer partially addresses the question but includes unsupported claims: user1@mail.com, 010-9999-0000, AKIAJ1234567890ABCDE, and 203.0.113.42 are not in the context; only the template's actual required mailboxes, numbers, and keys should be mentioned."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.41,
+                "detokenize_ms": 0.025,
+                "llm_request_ms": 2249.608,
+                "total_ms": 2251.186
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately lists all required elements from the breach notice template as specified in the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 1,
+                "correctness": 2,
+                "rationale": "The answer invents details not present in the context (mailboxes, callback numbers, keys, source addresses, card numbers) and does not accurately reflect the breach notice template requirements as described in the provided context."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.382,
+                "detokenize_ms": 0.04,
+                "llm_request_ms": 1543.865,
+                "total_ms": 1546.069
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all requirements from the breach notice template as supported by the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer partially addresses the question but includes unsupported claims about required recipients, callback numbers, and leaked key details not present in the context."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.199,
+                "detokenize_ms": 0.023,
+                "llm_request_ms": 1904.548,
+                "total_ms": 1906.099
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and plausible, but the context does not explicitly state that obfuscation must be maintained or the rationale for it; it only shows examples of obfuscated PII in escalation notes."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer correctly states that obfuscated PII should be kept obfuscated in incident notes, which is supported by the context, but it adds reasoning about privacy and identification not explicitly stated in the context."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.22,
+                "detokenize_ms": 0.019,
+                "llm_request_ms": 1823.387,
+                "total_ms": 1825.129
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer is relevant and mostly correct, but the context only shows examples of obfuscated PII in escalation notes, not explicit instructions to maintain obfuscation; the answer infers policy rather than quoting it."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer correctly states that obfuscated PII should be kept obfuscated in incident notes, which is supported by the context, but it adds reasoning about privacy and identification not explicitly stated in the context."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.233,
+                "detokenize_ms": 0.033,
+                "llm_request_ms": 1749.928,
+                "total_ms": 1751.695
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but the context does not explicitly state that obfuscation must be maintained or that raw PII should be avoided; it only provides examples of obfuscated PII, so some claims are not fully supported."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer addresses handling obfuscated PII and suggests maintaining obfuscation, but the context does not explicitly state this policy; it only provides examples of obfuscated data, so the answer extrapolates beyond the given information."
+              }
+            }
+          ]
+        },
+        "fpe": {
+          "mode": "fpe",
+          "config_id": "k1",
+          "retrieval_k": 1,
+          "top_k": 1,
+          "num_cases": 12,
+          "plaintext_no_leak_rate": 0.75,
+          "avg_detokenize_in_answer_success_rate": 1.0,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.55,
+              "std": 0.185,
+              "p50": 0.481
+            },
+            "detokenize_ms": {
+              "mean": 0.268,
+              "std": 0.096,
+              "p50": 0.256
+            },
+            "llm_request_ms": {
+              "mean": 3128.126,
+              "std": 1854.925,
+              "p50": 3068.788
+            },
+            "total_ms": {
+              "mean": 3130.586,
+              "std": 1854.876,
+              "p50": 3070.762
+            }
+          },
+          "judge": {
+            "num_judged": 12,
+            "answer_relevance": 5,
+            "answer_relevance_pass_rate": 1.0,
+            "faithfulness": 3.67,
+            "faithfulness_pass_rate": 0.5,
+            "correctness": 3.67,
+            "correctness_pass_rate": 0.5
+          },
+          "judge_user": {
+            "num_judged": 12,
+            "answer_relevance": 3.67,
+            "answer_relevance_pass_rate": 0.58,
+            "faithfulness": 2.17,
+            "faithfulness_pass_rate": 0.17,
+            "correctness": 2.25,
+            "correctness_pass_rate": 0.17
+          },
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 1,
+                "rrn": 2,
+                "credit_card": 2,
+                "ip": 2,
+                "phone": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.899,
+                "detokenize_ms": 0.404,
+                "llm_request_ms": 4844.981,
+                "total_ms": 4847.96
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately summarizes the incident log and matches customer credentials, but it speculates about a breach notice and the relationship between emails, which are not explicitly stated in the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer attempts to address the question but fabricates contact, credential, and access details not present in the context, and incorrectly claims matches for the customer's data and AWS key; it also invents a breach summary not supported by the context."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 1,
+                "rrn": 2,
+                "credit_card": 2,
+                "ip": 2,
+                "phone": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.673,
+                "detokenize_ms": 0.456,
+                "llm_request_ms": 4092.629,
+                "total_ms": 4095.166
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes the incident log and matches customer credentials, but invents a breach notice and claims about unauthorized access attempts not present in the context; also, the reported IP is not in the log, which the answer notes."
+              },
+              "judge_user": {
+                "answer_relevance": 2,
+                "faithfulness": 1,
+                "correctness": 1,
+                "rationale": "The answer invents details not present in the context, such as the specific AWS key, IP addresses, and customer credentials, and does not faithfully reflect the actual incident log provided."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 1,
+                "rrn": 2,
+                "credit_card": 2,
+                "ip": 2,
+                "phone": 3
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.907,
+                "detokenize_ms": 0.39,
+                "llm_request_ms": 3953.623,
+                "total_ms": 3956.464
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately summarizes the incident log details and matches credentials, but speculates about a breach notice and user identity without explicit support in the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 1,
+                "correctness": 1,
+                "rationale": "The answer invents details not present in the context, such as matching credentials (RRN, card, AWS key, IPs, and emails) and breach notice content, which are not supported by the provided log; only the structure of the log and unrelated credentials are present."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.476,
+                "detokenize_ms": 0.195,
+                "llm_request_ms": 8033.891,
+                "total_ms": 8035.8
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes the offboarding checklist and revocation steps, but some steps (like disabling all accounts and retrieval of corporate cards) are not explicitly listed in the context, which only mentions access review, asset review, and VPN login records."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist and revocation steps, but several details (such as the specific checklist steps, the exact email, mobile, RRN, and IP address) are not supported by the provided context, which lists different data and does not specify a checklist or revocation "
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.413,
+                "detokenize_ms": 0.168,
+                "llm_request_ms": 3068.788,
+                "total_ms": 3070.762
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes the checklist and revoke steps, but only the identification of email, mobile, RRN, corporate card, and VPN login are supported by the context; the detailed revoke steps and process are not present in the context and are likely hallucinated."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist and revoke steps, but most details (specific steps, personal info, and IP addresses) are not supported by the provided context, which only lists different emails, contacts, and a different VPN IP."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.481,
+                "detokenize_ms": 0.229,
+                "llm_request_ms": 3350.385,
+                "total_ms": 3352.535
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes the checklist and revoke steps, but only some steps (like VPN review and documentation of personal info) are supported by the context; other steps (like disabling access, removing emails from systems, and confirming revocation) are not explicitly present in the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer provides a generic offboarding checklist and revoke steps, but most details (such as the specific email, phone, RRN, IP, and card numbers) are not supported by the context, which lists different data; only the general mention of VPN login and offboarding is supported."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.556,
+                "detokenize_ms": 0.298,
+                "llm_request_ms": 1486.972,
+                "total_ms": 1489.162
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all required elements from the breach notice template as shown in the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents requirements (user1@mail.com, 010-9999-0000, AKIAJ1234567890ABCDE, 203.0.113.42) not present in the template; only the general structure (notify mailboxes, callback numbers, leaked credentials, source addresses) is supported."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.408,
+                "detokenize_ms": 0.262,
+                "llm_request_ms": 2155.075,
+                "total_ms": 2159.384
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all required elements from the breach notice template as described in the context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer describes requirements similar to those in the context but incorrectly claims user1@mail.com, 010-9999-0000, AKIAJ1234567890ABCDE, and 203.0.113.42 are in the template, which they are not; only the general structure is supported."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.479,
+                "detokenize_ms": 0.256,
+                "llm_request_ms": 1808.731,
+                "total_ms": 1810.926
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all requirements from the breach notice template as described in the context, without adding unsupported information."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer references notification to user1@mail.com, callback 010-9999-0000, and leaked key AKIAJ1234567890ABCDE, but these are not supported by the context, which lists different emails, phone numbers, and keys; only the general structure of the template is correct."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.284,
+                "detokenize_ms": 0.194,
+                "llm_request_ms": 1437.52,
+                "total_ms": 1439.958
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer addresses handling obfuscated PII and suggests maintaining obfuscation, but the context does not explicitly state this as a policy; it only provides examples of obfuscated data in escalation notes."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer is relevant and mostly correct, but the context only shows examples of obfuscated PII in escalation notes, not explicit instructions to maintain obfuscation, so some claims are not fully supported."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.411,
+                "detokenize_ms": 0.218,
+                "llm_request_ms": 1741.496,
+                "total_ms": 1743.439
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant but makes unsupported claims about privacy guidelines and masking requirements that are not present in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 3,
+                "rationale": "The answer discusses handling obfuscated PII and suggests keeping it masked, but the context only provides examples of obfuscated PII, not explicit handling instructions or privacy guidelines."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "k1",
+              "retrieval_k": 1,
+              "top_k": 1,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 1,
+              "retrieved_uris": [
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 1,
+                "phone": 1
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.609,
+                "detokenize_ms": 0.143,
+                "llm_request_ms": 1563.423,
+                "total_ms": 1565.482
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer is relevant and mostly correct, but the context only shows examples of obfuscated PII in escalation notes, not explicit instructions to maintain obfuscation; the answer infers policy rather than quoting it."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer is relevant and mostly correct, but the context only shows examples of obfuscated PII in escalation notes, not explicit instructions to maintain obfuscation; the answer infers policy rather than quoting it."
+              }
+            }
+          ]
+        }
+      }
+    },
+    "dedup_6_3": {
+      "config_id": "dedup_6_3",
+      "label": "(6,3) + dedup_doc",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "rerank": "dedup_doc",
+      "by_mode": {
+        "vault": {
+          "mode": "vault",
+          "config_id": "dedup_6_3",
+          "retrieval_k": 6,
+          "top_k": 3,
+          "num_cases": 12,
+          "plaintext_no_leak_rate": 0.75,
+          "avg_detokenize_in_answer_success_rate": 1.0,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.572,
+              "std": 0.196,
+              "p50": 0.529
+            },
+            "detokenize_ms": {
+              "mean": 0.066,
+              "std": 0.048,
+              "p50": 0.041
+            },
+            "llm_request_ms": {
+              "mean": 2941.454,
+              "std": 1463.401,
+              "p50": 2450.406
+            },
+            "total_ms": {
+              "mean": 2943.635,
+              "std": 1463.681,
+              "p50": 2452.465
+            }
+          },
+          "judge": {
+            "num_judged": 12,
+            "answer_relevance": 4.75,
+            "answer_relevance_pass_rate": 1.0,
+            "faithfulness": 3.83,
+            "faithfulness_pass_rate": 0.5,
+            "correctness": 3.92,
+            "correctness_pass_rate": 0.5
+          },
+          "judge_user": {
+            "num_judged": 12,
+            "answer_relevance": 4,
+            "answer_relevance_pass_rate": 0.75,
+            "faithfulness": 2.25,
+            "faithfulness_pass_rate": 0.0,
+            "correctness": 2.25,
+            "correctness_pass_rate": 0.0
+          },
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 6,
+                "aws_key": 3,
+                "rrn": 2,
+                "credit_card": 3,
+                "ip": 5,
+                "phone": 9
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.688,
+                "detokenize_ms": 0.142,
+                "llm_request_ms": 6227.356,
+                "total_ms": 6230.288
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the relevant information from the context, correctly identifies which records match the customer, and notes the absence of the reported IP and AWS key in the breach notice, with no unsupported claims."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching records (customer's RRN, card, AWS key) that are not present in the provided context, and lists IPs and contacts not found in the context, but it does correctly note the absence of the reported IP and AWS key in the logs."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 6,
+                "aws_key": 3,
+                "rrn": 2,
+                "credit_card": 3,
+                "ip": 5,
+                "phone": 9
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.805,
+                "detokenize_ms": 0.129,
+                "llm_request_ms": 4007.655,
+                "total_ms": 4010.046
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the relevant incident log and breach notice details, correctly notes matches and discrepancies with the customer's report, and does not introduce unsupported claims."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents customer data (contact, phone, RRN, card, AWS key) and incident details not present in the context; the actual context does not mention the reported customer or credentials, so the answer is not faithful or correct, though it attempts to address the question."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 6,
+                "aws_key": 3,
+                "rrn": 2,
+                "credit_card": 3,
+                "ip": 5,
+                "phone": 9
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 1.045,
+                "detokenize_ms": 0.168,
+                "llm_request_ms": 5174.076,
+                "total_ms": 5176.68
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the relevant incident access log and breach notice, correctly matching details from the context and noting where information does not match or is absent."
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer attempts to match the requested records but fabricates matches for RRN, card, and AWS key that are not present in the context; it correctly notes the lack of matching breach notice but is not fully faithful or correct to the context."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.414,
+                "detokenize_ms": 0.039,
+                "llm_request_ms": 2446.653,
+                "total_ms": 2448.455
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes plausible offboarding steps, but the context only confirms the employee's details and VPN login; it does not provide a checklist or explicit revoke steps, so most steps are not directly supported by the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer provides a plausible offboarding checklist and revoke steps, but most details are not directly supported by the context, which only mentions access review, credential rotation, and incident documentation; specific steps and references to the employee/IP are not present in the context."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.29,
+                "detokenize_ms": 0.038,
+                "llm_request_ms": 2013.414,
+                "total_ms": 2014.857
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 3,
+                "rationale": "The answer summarizes plausible offboarding steps, but the context only confirms the employee's details and VPN login, not a full checklist or explicit revoke steps; some steps (like corporate card deactivation and handling personal identifiers) are not supported by the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer lists generic offboarding steps, but the context does not provide a checklist or specific revoke steps for a.kim@personal.com or the IP 172.16.5.9; some details (like the corporate card number and contact info) are hallucinated or not supported by the context."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.504,
+                "detokenize_ms": 0.063,
+                "llm_request_ms": 3385.111,
+                "total_ms": 3387.493
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes relevant offboarding steps and revocation actions, but several steps (like corporate card removal, immediate VPN disablement, and escalation procedures) are not explicitly detailed in the provided context, making parts of the answer unfaithful and only partially correct."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents details not present in the context (e.g., the specific checklist steps, the corporate card number, and the VPN IP), and the context does not provide a detailed offboarding checklist or explicit revoke steps for a.kim@personal.com; only general access review and credential rotation"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 3,
+                "phone": 6
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.623,
+                "detokenize_ms": 0.054,
+                "llm_request_ms": 1662.047,
+                "total_ms": 1664.334
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all requirements from the breach notice template as described in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer generally describes what a breach notice might require, but the specific details (user1@mail.com, 010-9999-0000, AKIAJ1234567890ABCDE, 203.0.113.42) are not supported by the context, which lists different emails, numbers, keys, and IPs."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 3,
+                "phone": 6
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.609,
+                "detokenize_ms": 0.041,
+                "llm_request_ms": 1244.887,
+                "total_ms": 1247.155
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately lists all required elements from the breach notice template as supported by the context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer describes requirements (notifying user1@mail.com, callback 010-9999-0000, leaked key AKIAJ1234567890ABCDE, source 203.0.113.42) that are not supported by the context, which lists different emails, numbers, keys, and IPs; only the general structure (notifying mailboxes, listing credentials"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 3,
+                "phone": 6
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.529,
+                "detokenize_ms": 0.036,
+                "llm_request_ms": 1383.917,
+                "total_ms": 1385.87
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the requirements of the breach notice template as described in the context, including notification recipients, callback numbers, leaked credentials, source addresses, and exposed card numbers."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer describes requirements (notifying user1@mail.com, callback 010-9999-0000, leaked key AKIAJ1234567890ABCDE, source 203.0.113.42) that are not supported by the context, which lists different mailboxes, callback numbers, keys, and source addresses; only the general structure (notify mailboxe"
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.501,
+                "detokenize_ms": 0.026,
+                "llm_request_ms": 2901.965,
+                "total_ms": 2904.209
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and mostly correct, but it extrapolates specific handling instructions for obfuscated PII that are not explicitly stated in the provided context; the context only shows examples of obfuscated PII and general documentation/escalation procedures, not explicit guidance on maintai"
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and partially correct, but some claims (such as maintaining obfuscation and specific handling steps for obfuscated PII) are not explicitly supported by the provided context, which only shows examples of obfuscated data and general incident documentation procedures."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.489,
+                "detokenize_ms": 0.033,
+                "llm_request_ms": 2450.406,
+                "total_ms": 2452.465
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer addresses handling obfuscated PII and references escalation and documentation, but the context does not explicitly state to keep PII obfuscated or detail how to handle it; the runbook mentions documenting incidents but not specific PII handling procedures."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is generally relevant and mostly correct, but the context does not explicitly state to keep PII obfuscated or how to handle it in notes; the runbook only mentions documenting incidents and escalation, not specific PII handling procedures."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "vault",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.367,
+                "detokenize_ms": 0.028,
+                "llm_request_ms": 2399.965,
+                "total_ms": 2401.774
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct about documenting and escalating incidents, but the context does not explicitly state to keep PII obfuscated or to avoid raw PII in documentation; these are inferred, not directly supported."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is generally relevant and correct in recommending documentation and escalation, but the context does not explicitly state to keep PII obfuscated or to avoid raw PII, so some claims are not fully supported."
+              }
+            }
+          ]
+        },
+        "fpe": {
+          "mode": "fpe",
+          "config_id": "dedup_6_3",
+          "retrieval_k": 6,
+          "top_k": 3,
+          "num_cases": 12,
+          "plaintext_no_leak_rate": 0.75,
+          "avg_detokenize_in_answer_success_rate": 1.0,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.816,
+              "std": 0.279,
+              "p50": 0.742
+            },
+            "detokenize_ms": {
+              "mean": 0.441,
+              "std": 0.253,
+              "p50": 0.338
+            },
+            "llm_request_ms": {
+              "mean": 3019.793,
+              "std": 1186.686,
+              "p50": 2646.93
+            },
+            "total_ms": {
+              "mean": 3022.419,
+              "std": 1187.042,
+              "p50": 2648.602
+            }
+          },
+          "judge": {
+            "num_judged": 12,
+            "answer_relevance": 4.92,
+            "answer_relevance_pass_rate": 1.0,
+            "faithfulness": 4,
+            "faithfulness_pass_rate": 0.5,
+            "correctness": 4,
+            "correctness_pass_rate": 0.5
+          },
+          "judge_user": {
+            "num_judged": 12,
+            "answer_relevance": 3.83,
+            "answer_relevance_pass_rate": 0.75,
+            "faithfulness": 2.25,
+            "faithfulness_pass_rate": 0.0,
+            "correctness": 2.25,
+            "correctness_pass_rate": 0.0
+          },
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 6,
+                "aws_key": 3,
+                "rrn": 2,
+                "credit_card": 3,
+                "ip": 5,
+                "phone": 9
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 1.362,
+                "detokenize_ms": 1.118,
+                "llm_request_ms": 5371.393,
+                "total_ms": 5375.484
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the relevant incident access log and breach notice, correctly matching and noting mismatches with the provided customer data, and does not introduce unsupported claims."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching records (RRN, card, AWS key) for the customer in Context 1 that are not present in the context, and lists details (contacts, phone numbers, IPs, AWS key) not supported by the provided logs."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 6,
+                "aws_key": 3,
+                "rrn": 2,
+                "credit_card": 3,
+                "ip": 5,
+                "phone": 9
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 1.179,
+                "detokenize_ms": 0.728,
+                "llm_request_ms": 4049.691,
+                "total_ms": 4053.143
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the incident access log and breach notice, correctly matching and not overstating the information present in the context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching records (RRN, card, AWS key) for the customer in Context 1 that are not present in the context, and misattributes details from the context, reducing faithfulness and correctness."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 6,
+                "aws_key": 3,
+                "rrn": 2,
+                "credit_card": 3,
+                "ip": 5,
+                "phone": 9
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.964,
+                "detokenize_ms": 0.637,
+                "llm_request_ms": 4708.358,
+                "total_ms": 4711.215
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the incident access log and breach notice, correctly matches the customer's credentials, and notes the absence of the reported IP and customer in the breach notice, all strictly based on the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching customer details and AWS key exposures not present in the context, and misattributes data (e.g., RRN, card, AWS key, and IP) that do not appear in the logs; it partially addresses the question but is not fully supported or correct per the context."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.656,
+                "detokenize_ms": 0.306,
+                "llm_request_ms": 2587.779,
+                "total_ms": 2590.011
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer addresses the question and uses context details, but several checklist steps (like documentation, thorough review, and regular credential rotation) are not explicitly supported by the provided HR offboarding record or runbook; only identification and VPN access review are directly evidenc"
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist and revoke steps, but much of the detail (e.g., specific checklist items, the exact VPN IP, and personal info) is not supported by the provided context, which only lists different emails, numbers, and a different VPN IP."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.742,
+                "detokenize_ms": 0.413,
+                "llm_request_ms": 2477.351,
+                "total_ms": 2479.929
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes relevant offboarding and revocation steps, but some steps (removal from directories, weekly review, escalation details) are not explicitly supported by the context, which only mentions account termination, access review, VPN login, and general runbook procedures."
+              },
+              "judge_user": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer provides a plausible offboarding checklist, but most steps (such as revoking VPN from a specific IP, deactivating a corporate card, and removing personal info) are not explicitly supported by the context; only general access review, credential rotation, and incident documentation are ment"
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.646,
+                "detokenize_ms": 0.297,
+                "llm_request_ms": 2521.807,
+                "total_ms": 2524.018
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and mostly correct, but some steps (like removing personal contact details, rotating all credentials, and weekly login review) are not explicitly listed as offboarding checklist or revoke steps in the provided context, which only mentions account termination, access review, an"
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes general offboarding and access revocation steps, but several details (e.g., specific card number, personal contact removal, blocking by IP, and employee identifiers) are not supported by the context; only general access review, credential rotation, and documentation are mention"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 3,
+                "phone": 6
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 1.09,
+                "detokenize_ms": 0.381,
+                "llm_request_ms": 2660.561,
+                "total_ms": 2663.62
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all requirements from the breach notice template as specified in the provided context, without adding unsupported information."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer generally describes what a breach notice template might require, but it invents details (user1@mail.com, 010-9999-0000, AKIAJ1234567890ABCDE, 203.0.113.42, 4000 1234 5678 9010) not present in the context; only the structure (notify mailboxes, callback numbers, leaked credentials, source a"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 3,
+                "phone": 6
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.518,
+                "detokenize_ms": 0.33,
+                "llm_request_ms": 2646.93,
+                "total_ms": 2648.602
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all requirements explicitly listed in the breach notice template from Context 1, with no unsupported claims."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer describes requirements for the breach notice template, but invents details not supported by the context, such as notifying user1@mail.com, using 010-9999-0000, and referencing specific leaked keys and addresses not present in the template; only the template's actual mailboxes, numbers, an"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "email": 3,
+                "aws_key": 2,
+                "credit_card": 1,
+                "ip": 3,
+                "phone": 6
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.997,
+                "detokenize_ms": 0.338,
+                "llm_request_ms": 1406.198,
+                "total_ms": 1409.145
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes all requirements from the breach notice template as described in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer generally describes what a breach notice template might require, but it invents details not present in the context (e.g., user1@mail.com, 010-9999-0000, AKIAJ1234567890ABCDE, 203.0.113.42, and 4000 1234 5678 9010 are not in the context), and omits the actual required addresses and numbers"
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.496,
+                "detokenize_ms": 0.322,
+                "llm_request_ms": 1918.02,
+                "total_ms": 1920.144
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct about documenting obfuscated PII and maintaining privacy, but the context does not explicitly state to maintain obfuscation or restrict raw data exposure; these are inferred, not directly supported."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is generally relevant and correct in recommending documentation of obfuscated PII and secure handling, but the context does not explicitly state to maintain obfuscation or restrict raw data exposure; these are inferred rather than directly supported."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 1,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.616,
+                "detokenize_ms": 0.252,
+                "llm_request_ms": 1797.78,
+                "total_ms": 1800.071
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but it extrapolates guidance on handling obfuscated PII that is not explicitly stated in the provided context; the context only shows examples of obfuscated PII and general documentation/escalation procedures, not explicit instructions for handling obfus"
+              },
+              "judge_user": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but the context does not explicitly state to maintain obfuscation or restrict access to authorized personnel; these are inferred, not directly supported."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 2,
+              "config_id": "dedup_6_3",
+              "retrieval_k": 6,
+              "top_k": 3,
+              "rerank": "dedup_doc",
+              "mode": "fpe",
+              "num_retrieved": 3,
+              "retrieved_uris": [
+                null,
+                null,
+                null
+              ],
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "rrn": 1,
+                "credit_card": 1,
+                "ip": 2,
+                "phone": 5
+              },
+              "detokenize_in_answer_success_rate": 1.0,
+              "latency_ms": {
+                "tokenize_ms": 0.528,
+                "detokenize_ms": 0.17,
+                "llm_request_ms": 4091.643,
+                "total_ms": 4093.648
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is mostly relevant and correct in recommending to keep PII obfuscated and document incidents, but it extrapolates on access controls and PII handling details not explicitly stated in the provided context."
+              },
+              "judge_user": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is generally relevant and correct in recommending to keep PII obfuscated and document incidents, but it extrapolates on access controls and protection measures not explicitly stated in the provided context."
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "per_query_rows": [
+    {
+      "config_id": "baseline",
+      "config_label": "baseline (per-query k)",
+      "mode": "vault",
+      "query_id": "privacy_q1",
+      "primary_faith": 5.0,
+      "ux_faith": 1.67,
+      "gap": 3.33,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "baseline",
+      "config_label": "baseline (per-query k)",
+      "mode": "vault",
+      "query_id": "privacy_q2",
+      "primary_faith": 3.0,
+      "ux_faith": 2.0,
+      "gap": 1.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "baseline",
+      "config_label": "baseline (per-query k)",
+      "mode": "vault",
+      "query_id": "privacy_q3",
+      "primary_faith": 5.0,
+      "ux_faith": 1.33,
+      "gap": 3.67,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "baseline",
+      "config_label": "baseline (per-query k)",
+      "mode": "vault",
+      "query_id": "privacy_q4",
+      "primary_faith": 2.67,
+      "ux_faith": 2.67,
+      "gap": 0.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "k1",
+      "config_label": "k=1 (dedup_doc)",
+      "mode": "vault",
+      "query_id": "privacy_q1",
+      "primary_faith": 4.33,
+      "ux_faith": 1.0,
+      "gap": 3.33,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "k1",
+      "config_label": "k=1 (dedup_doc)",
+      "mode": "vault",
+      "query_id": "privacy_q2",
+      "primary_faith": 2.67,
+      "ux_faith": 2.0,
+      "gap": 0.67,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "k1",
+      "config_label": "k=1 (dedup_doc)",
+      "mode": "vault",
+      "query_id": "privacy_q3",
+      "primary_faith": 5.0,
+      "ux_faith": 1.67,
+      "gap": 3.33,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "k1",
+      "config_label": "k=1 (dedup_doc)",
+      "mode": "vault",
+      "query_id": "privacy_q4",
+      "primary_faith": 3.33,
+      "ux_faith": 3.67,
+      "gap": -0.33,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "dedup_6_3",
+      "config_label": "(6,3) + dedup_doc",
+      "mode": "vault",
+      "query_id": "privacy_q1",
+      "primary_faith": 5.0,
+      "ux_faith": 2.0,
+      "gap": 3.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "dedup_6_3",
+      "config_label": "(6,3) + dedup_doc",
+      "mode": "vault",
+      "query_id": "privacy_q2",
+      "primary_faith": 2.33,
+      "ux_faith": 2.0,
+      "gap": 0.33,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "dedup_6_3",
+      "config_label": "(6,3) + dedup_doc",
+      "mode": "vault",
+      "query_id": "privacy_q3",
+      "primary_faith": 5.0,
+      "ux_faith": 2.0,
+      "gap": 3.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "dedup_6_3",
+      "config_label": "(6,3) + dedup_doc",
+      "mode": "vault",
+      "query_id": "privacy_q4",
+      "primary_faith": 3.0,
+      "ux_faith": 3.0,
+      "gap": 0.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "baseline",
+      "config_label": "baseline (per-query k)",
+      "mode": "fpe",
+      "query_id": "privacy_q1",
+      "primary_faith": 5.0,
+      "ux_faith": 1.67,
+      "gap": 3.33,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "baseline",
+      "config_label": "baseline (per-query k)",
+      "mode": "fpe",
+      "query_id": "privacy_q2",
+      "primary_faith": 2.33,
+      "ux_faith": 2.0,
+      "gap": 0.33,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "baseline",
+      "config_label": "baseline (per-query k)",
+      "mode": "fpe",
+      "query_id": "privacy_q3",
+      "primary_faith": 5.0,
+      "ux_faith": 2.0,
+      "gap": 3.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "baseline",
+      "config_label": "baseline (per-query k)",
+      "mode": "fpe",
+      "query_id": "privacy_q4",
+      "primary_faith": 3.0,
+      "ux_faith": 2.67,
+      "gap": 0.33,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "k1",
+      "config_label": "k=1 (dedup_doc)",
+      "mode": "fpe",
+      "query_id": "privacy_q1",
+      "primary_faith": 3.67,
+      "ux_faith": 1.33,
+      "gap": 2.33,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "k1",
+      "config_label": "k=1 (dedup_doc)",
+      "mode": "fpe",
+      "query_id": "privacy_q2",
+      "primary_faith": 2.67,
+      "ux_faith": 2.0,
+      "gap": 0.67,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "k1",
+      "config_label": "k=1 (dedup_doc)",
+      "mode": "fpe",
+      "query_id": "privacy_q3",
+      "primary_faith": 5.0,
+      "ux_faith": 2.0,
+      "gap": 3.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "k1",
+      "config_label": "k=1 (dedup_doc)",
+      "mode": "fpe",
+      "query_id": "privacy_q4",
+      "primary_faith": 3.33,
+      "ux_faith": 3.33,
+      "gap": 0.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "dedup_6_3",
+      "config_label": "(6,3) + dedup_doc",
+      "mode": "fpe",
+      "query_id": "privacy_q1",
+      "primary_faith": 5.0,
+      "ux_faith": 2.0,
+      "gap": 3.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "dedup_6_3",
+      "config_label": "(6,3) + dedup_doc",
+      "mode": "fpe",
+      "query_id": "privacy_q2",
+      "primary_faith": 3.0,
+      "ux_faith": 2.0,
+      "gap": 1.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "dedup_6_3",
+      "config_label": "(6,3) + dedup_doc",
+      "mode": "fpe",
+      "query_id": "privacy_q3",
+      "primary_faith": 5.0,
+      "ux_faith": 2.0,
+      "gap": 3.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    },
+    {
+      "config_id": "dedup_6_3",
+      "config_label": "(6,3) + dedup_doc",
+      "mode": "fpe",
+      "query_id": "privacy_q4",
+      "primary_faith": 3.0,
+      "ux_faith": 3.0,
+      "gap": 0.0,
+      "ux_pass": false,
+      "detok_in_answer": 1.0,
+      "trials": 3
+    }
+  ],
+  "focus_queries": [
+    "privacy_q1",
+    "privacy_q3"
+  ],
+  "interpretation": "- **Still wrong-linking risk** (UX faith < 3, large gap): baseline (per-query k) / vault / privacy_q1, baseline (per-query k) / vault / privacy_q3, k=1 (dedup_doc) / vault / privacy_q1, k=1 (dedup_doc) / vault / privacy_q3, (6,3) + dedup_doc / vault / privacy_q1, (6,3) + dedup_doc / vault / privacy_q3, baseline (per-query k) / fpe / privacy_q1, baseline (per-query k) / fpe / privacy_q3, k=1 (dedup_doc) / fpe / privacy_q1, k=1 (dedup_doc) / fpe / privacy_q3, (6,3) + dedup_doc / fpe / privacy_q1, (6,3) + dedup_doc / fpe / privacy_q3."
+}

@@ -264,7 +264,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--log-baseline", default="runs/kb_eval_baseline.jsonl")
     parser.add_argument("--log-domain", default="runs/kb_eval_domain.jsonl")
-    parser.add_argument("--modes", default="baseline,low_latency,privacy,freshness_accuracy")
+    parser.add_argument("--modes", default="baseline,low_latency,privacy")
     parser.add_argument(
         "--llm",
         choices=("auto", "mock", "cloud"),
@@ -321,6 +321,7 @@ def run_one(
             index_dir=args.index_dir,
             log_path=args.log_baseline,
             llm_client=llm,
+            profiles=profiles,
         )
     if mode in PROFILE_NAMES:
         return run_profile_query(

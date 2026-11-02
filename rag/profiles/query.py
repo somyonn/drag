@@ -1,10 +1,9 @@
-"""Domain-profile RAG queries (low_latency, privacy, freshness_accuracy)."""
+"""Domain-profile RAG queries (low_latency, privacy)."""
 
 from __future__ import annotations
 
 import json
 import re
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -16,16 +15,29 @@ from rag.pipeline import _append_log
 from rag.indexing.retrieve import retrieve_top_k
 from rag.core.schemas import RetrievedChunk, utc_now_iso
 from rag.core.timing import build_latency_payload
+from rag.profiles.privacy.factory import PSEUDONYMIZATION_MODES, make_pseudonymizer
+from rag.profiles.privacy.patterns import (
+    DETECTOR_LEVELS,
+    PII_LABELS_KO,
+    PII_PATTERN_SETS,
+    PII_REPLACEMENTS,
+    PII_TYPES,
+)
+from rag.profiles.rerank import apply_rerank, resolve_retrieval_params
 
 DEFAULT_PROFILES_PATH = Path("data/config/domain_profiles.json")
 OFFICIAL_INDEX_DIR = "data/index/official"
-PROFILE_NAMES = ("low_latency", "privacy", "freshness_accuracy")
+PROFILE_NAMES = ("low_latency", "privacy")
+UI_POLICIES = ("baseline", "low_latency", "privacy")
 
-PROFILE_LABELS: dict[str, str] = {
+POLICY_LABELS: dict[str, str] = {
+    "baseline": "Baseline",
     "low_latency": "Low latency",
     "privacy": "Privacy",
-    "freshness_accuracy": "Freshness & accuracy",
 }
+
+# Backward-compatible alias for scripts that import PROFILE_LABELS.
+PROFILE_LABELS = {k: POLICY_LABELS[k] for k in PROFILE_NAMES}
 
 
 def load_profiles(path: Path | None = None) -> dict[str, Any]:
@@ -35,81 +47,8 @@ def load_profiles(path: Path | None = None) -> dict[str, Any]:
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-# Replacement tokens per PII type.
-PII_REPLACEMENTS: dict[str, str] = {
-    "email": "[REDACTED_EMAIL]",
-    "aws_key": "[REDACTED_AWS_KEY]",
-    "rrn": "[REDACTED_RRN]",
-    "credit_card": "[REDACTED_CREDIT_CARD]",
-    "ip": "[REDACTED_IP]",
-    "phone": "[REDACTED_PHONE]",
-}
-
-# Strict, well-formed IPv4 octets (0-255) to avoid matching version strings.
-_IPV4_STRICT = r"\b(?:(?:25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)\.){3}(?:25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)\b"
-
-# Three detector operating points. Patterns are ordered so the specific numeric
-# patterns (rrn/credit_card/ip) run before the greedy phone pattern, preventing
-# phone from swallowing their digits.
-#   conservative: strict formats -> high precision, lower recall (misses obfuscation)
-#   balanced:     default production behavior
-#   aggressive:   loose/obfuscation-aware -> higher recall, more false positives
-PII_PATTERN_SETS: dict[str, list[tuple[str, re.Pattern[str], str]]] = {
-    "conservative": [
-        ("email", re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"), "[REDACTED_EMAIL]"),
-        ("aws_key", re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b"), "[REDACTED_AWS_KEY]"),
-        ("rrn", re.compile(r"\b\d{6}-\d{7}\b"), "[REDACTED_RRN]"),
-        ("credit_card", re.compile(r"\b(?:\d{4}[-\s]){3}\d{4}\b"), "[REDACTED_CREDIT_CARD]"),
-        ("ip", re.compile(_IPV4_STRICT), "[REDACTED_IP]"),
-        ("phone", re.compile(r"\b(?:\+\d{1,3}[-.\s])?0\d{1,2}[-.\s]\d{3,4}[-.\s]\d{4}\b"), "[REDACTED_PHONE]"),
-    ],
-    "balanced": [
-        ("email", re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"), "[REDACTED_EMAIL]"),
-        ("aws_key", re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b"), "[REDACTED_AWS_KEY]"),
-        ("rrn", re.compile(r"\b\d{6}-\d{7}\b"), "[REDACTED_RRN]"),
-        ("credit_card", re.compile(r"\b(?:\d{4}[-\s]?){3}\d{4}\b"), "[REDACTED_CREDIT_CARD]"),
-        ("ip", re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}\b"), "[REDACTED_IP]"),
-        ("phone", re.compile(r"\b(?:\+?\d{1,3}[-.\s]?)?(?:\d{2,4}[-.\s]?){2,4}\d{2,4}\b"), "[REDACTED_PHONE]"),
-    ],
-    "aggressive": [
-        # Standard + obfuscated emails (name [at] domain [dot] com).
-        ("email", re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"), "[REDACTED_EMAIL]"),
-        (
-            "email",
-            re.compile(
-                r"[A-Za-z0-9._%+-]+\s*(?:\[at\]|\(at\)|\s+at\s+)\s*[A-Za-z0-9.-]+\s*(?:\[dot\]|\(dot\)|\s+dot\s+)\s*[A-Za-z]{2,}",
-                re.IGNORECASE,
-            ),
-            "[REDACTED_EMAIL]",
-        ),
-        ("aws_key", re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b", re.IGNORECASE), "[REDACTED_AWS_KEY]"),
-        # Hyphenated and bare 13-digit resident registration numbers.
-        ("rrn", re.compile(r"\b\d{6}-?\d{7}\b"), "[REDACTED_RRN]"),
-        ("credit_card", re.compile(r"\b(?:\d{4}[-\s]?){3}\d{4}\b|\b\d{15,16}\b"), "[REDACTED_CREDIT_CARD]"),
-        # IPv4 (loose) + IPv6.
-        ("ip", re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}\b"), "[REDACTED_IP]"),
-        ("ip", re.compile(r"\b(?:[0-9A-Fa-f]{1,4}:){2,7}[0-9A-Fa-f]{1,4}\b"), "[REDACTED_IP]"),
-        # Korean mobile without separators + separated groups.
-        ("phone", re.compile(r"\b01\d[-.\s]?\d{3,4}[-.\s]?\d{4}\b"), "[REDACTED_PHONE]"),
-        ("phone", re.compile(r"\b(?:\+?\d{1,3}[-.\s]?)?(?:\d{2,4}[-.\s]?){2,4}\d{2,4}\b"), "[REDACTED_PHONE]"),
-    ],
-}
-
-DETECTOR_LEVELS: tuple[str, ...] = ("conservative", "balanced", "aggressive")
-
-# Default production pattern set (backward-compatible name).
+# Re-exported from rag.profiles.privacy.patterns (see imports above).
 PII_PATTERNS: list[tuple[str, re.Pattern[str], str]] = PII_PATTERN_SETS["balanced"]
-
-PII_TYPES: tuple[str, ...] = tuple(PII_REPLACEMENTS.keys())
-
-PII_LABELS_KO: dict[str, str] = {
-    "email": "이메일",
-    "phone": "전화",
-    "aws_key": "AWS키",
-    "rrn": "주민번호",
-    "credit_card": "신용카드",
-    "ip": "IP",
-}
 
 
 def redact_with_counts(text: str, level: str = "balanced") -> tuple[str, dict[str, int]]:
@@ -143,11 +82,14 @@ def format_masking_summary(total: dict[str, int]) -> str:
 
 def apply_privacy_guard_with_counts(
     chunks: list[RetrievedChunk],
+    pseudonymizer=None,
 ) -> tuple[list[RetrievedChunk], dict[str, int]]:
+    if pseudonymizer is None:
+        pseudonymizer = make_pseudonymizer("redaction")
     guarded: list[RetrievedChunk] = []
     counts: dict[str, int] = {}
     for c in chunks:
-        masked, c_counts = redact_with_counts(c.text)
+        masked, c_counts = pseudonymizer.tokenize_text(c.text)
         merge_counts(counts, c_counts)
         guarded.append(
             RetrievedChunk(
@@ -165,74 +107,91 @@ def apply_privacy_guard(chunks: list[RetrievedChunk]) -> list[RetrievedChunk]:
     return apply_privacy_guard_with_counts(chunks)[0]
 
 
-# Prefer an explicit "Last updated" line, then fall back to the first ISO date.
-_DATE_PATTERNS: list[re.Pattern[str]] = [
-    re.compile(r"(?i)last\s+updated[:\s]+(\d{4})-(\d{2})-(\d{2})"),
-    re.compile(r"\b(\d{4})-(\d{2})-(\d{2})\b"),
-]
+def format_pseudonym_summary(
+    mode: str,
+    total: dict[str, int],
+    detokenize_success_rate: float | None = None,
+) -> str:
+    items = [f"{PII_LABELS_KO.get(k, k)} {v}" for k, v in total.items() if v]
+    body = ", ".join(items) if items else "처리된 개인정보 없음"
+    mode_label = {"redaction": "마스킹", "vault": "Vault 가명화", "fpe": "FPE 가명화"}.get(mode, mode)
+    extra = ""
+    if detokenize_success_rate is not None and mode in ("vault", "fpe"):
+        extra = f", 복원 성공률 {detokenize_success_rate:.0%}"
+    return f"[{mode_label} 요약] {body}{extra}"
 
 
-def _date_to_epoch(year: str, month: str, day: str) -> float | None:
-    try:
-        return datetime(int(year), int(month), int(day), tzinfo=timezone.utc).timestamp()
-    except ValueError:
+def normalize_privacy_mode(mode: str | None) -> str | None:
+    """Return a valid pseudonymization mode, or None when privacy is off."""
+    if not mode or str(mode).lower() in ("off", "none", ""):
         return None
+    normalized = str(mode).lower()
+    if normalized not in PSEUDONYMIZATION_MODES:
+        return "redaction"
+    return normalized
 
 
-def _extract_doc_date(text: str) -> float | None:
-    for pattern in _DATE_PATTERNS:
-        match = pattern.search(text)
-        if match:
-            ts = _date_to_epoch(*match.groups())
-            if ts is not None:
-                return ts
-    return None
-
-
-def _doc_timestamp(source_uri: str, cache: dict[str, float]) -> float:
-    """Freshness timestamp: content-embedded date if present, else file mtime."""
-    if source_uri in cache:
-        return cache[source_uri]
-    ts = 0.0
-    p = Path(source_uri)
-    if p.exists():
-        try:
-            content_date = _extract_doc_date(p.read_text(encoding="utf-8"))
-            ts = content_date if content_date is not None else p.stat().st_mtime
-        except OSError:
-            ts = 0.0
-    cache[source_uri] = ts
-    return ts
-
-
-DEFAULT_FRESHNESS_WEIGHT = 0.15
-
-
-def rerank_with_freshness(
-    chunks: list[RetrievedChunk], weight: float = DEFAULT_FRESHNESS_WEIGHT
-) -> list[RetrievedChunk]:
-    """Re-rank by ``score + weight * normalized_freshness``.
-
-    ``weight=0`` reproduces pure relevance ordering; higher weight pushes
-    newer documents up at the expense of relevance.
-    """
-    if not chunks:
-        return chunks
-
-    cache: dict[str, float] = {}
-    timestamps: dict[str, float] = {
-        c.chunk_id: _doc_timestamp(c.source_uri, cache) for c in chunks
+def build_masking_summary(
+    pseudo_mode: str,
+    query_counts: dict[str, int],
+    context_counts: dict[str, int],
+    answer_counts: dict[str, int],
+    detokenize_stats=None,
+) -> dict[str, Any]:
+    total_counts: dict[str, int] = {}
+    merge_counts(total_counts, query_counts)
+    merge_counts(total_counts, context_counts)
+    merge_counts(total_counts, answer_counts)
+    detok_rate = detokenize_stats.success_rate if detokenize_stats else None
+    session_detok_rate = detokenize_stats.session_success_rate if detokenize_stats else None
+    return {
+        "mode": pseudo_mode,
+        "query": query_counts,
+        "context": context_counts,
+        "answer": answer_counts,
+        "total": total_counts,
+        "detokenize_success_rate": detok_rate,
+        "detokenize_in_answer_success_rate": detok_rate,
+        "detokenize_session_success_rate": session_detok_rate,
+        "detokenize_tokens_in_answer": detokenize_stats.tokens_in_answer if detokenize_stats else None,
+        "detokenize_unrestored": detokenize_stats.unrestored if detokenize_stats else [],
     }
 
-    min_ts = min(timestamps.values())
-    max_ts = max(timestamps.values())
-    span = (max_ts - min_ts) if max_ts != min_ts else 1.0
 
-    def sort_key(chunk: RetrievedChunk) -> float:
-        freshness = (timestamps[chunk.chunk_id] - min_ts) / span
-        return chunk.score + (weight * freshness)
+def finalize_pseudonym_answer(
+    answer: str,
+    *,
+    pseudo_mode: str,
+    pseudonymizer,
+    query_counts: dict[str, int],
+    context_counts: dict[str, int],
+) -> tuple[str, str, dict[str, int], dict[str, Any] | None, float]:
+    """Return (answer, answer_raw, answer_counts, masking_summary, answer_postprocess_ms)."""
+    answer_mask_timer = Timer()
+    answer_counts: dict[str, int] = {}
+    detokenize_stats = None
+    answer_raw = answer
+    if pseudo_mode in ("vault", "fpe"):
+        answer, detokenize_stats = pseudonymizer.detokenize_text(answer)
+        privacy_detokenize_ms = answer_mask_timer.elapsed_ms()
+        privacy_answer_mask_ms = 0.0
+    else:
+        answer, answer_counts = redact_with_counts(answer)
+        answer_raw = answer
+        privacy_detokenize_ms = 0.0
+        privacy_answer_mask_ms = answer_mask_timer.elapsed_ms()
 
-    return sorted(chunks, key=sort_key, reverse=True)
+    masking_summary = build_masking_summary(
+        pseudo_mode,
+        query_counts,
+        context_counts,
+        answer_counts,
+        detokenize_stats,
+    )
+    detok_rate = detokenize_stats.success_rate if detokenize_stats else None
+    answer = f"{answer}\n\n{format_pseudonym_summary(pseudo_mode, masking_summary['total'], detok_rate)}"
+    answer_postprocess_ms = privacy_detokenize_ms + privacy_answer_mask_ms
+    return answer, answer_raw, answer_counts, masking_summary, answer_postprocess_ms
 
 
 def pick_llm(name: str = "auto"):
@@ -290,16 +249,19 @@ def run_profile_query(
     sync_delay_sec: float | None = None,
     top_k: int | None = None,
     retrieval_k: int | None = None,
-    freshness_weight: float | None = None,
+    pseudonymization_mode: str | None = None,
+    prompt_suffix: str | None = None,
 ) -> dict[str, Any]:
     if profile_name not in profiles:
         raise KeyError(f"Unknown profile: {profile_name}")
 
     profile = profiles[profile_name]
-    top_k = int(top_k if top_k is not None else profile["top_k"])
-    retrieval_k = int(retrieval_k if retrieval_k is not None else profile.get("retrieval_k", top_k))
-    if retrieval_k < top_k:
-        retrieval_k = top_k
+    retrieval_k, top_k, rerank_mode, mmr_lambda = resolve_retrieval_params(
+        profile_name,
+        profile,
+        top_k=top_k,
+        retrieval_k=retrieval_k,
+    )
     index_dir = str(profile.get("index_dir") or OFFICIAL_INDEX_DIR)
 
     total_timer = Timer()
@@ -344,65 +306,76 @@ def run_profile_query(
     privacy_context_mask_ms = 0.0
     privacy_answer_mask_ms = 0.0
     privacy_query_mask_ms = 0.0
+    privacy_tokenize_ms = 0.0
+    privacy_detokenize_ms = 0.0
     context_counts: dict[str, int] = {}
     masking_summary: dict[str, Any] | None = None
+    pseudonymizer = None
+    pseudo_mode = "redaction"
 
     postprocess_timer = Timer()
     if profile_name == "low_latency":
         retrieved = retrieved[:top_k]
-        profile_postprocess_ms = postprocess_timer.elapsed_ms()
     elif profile_name == "privacy":
-        mask_timer = Timer()
-        retrieved, context_counts = apply_privacy_guard_with_counts(retrieved[:top_k])
-        privacy_context_mask_ms = mask_timer.elapsed_ms()
-    elif profile_name == "freshness_accuracy":
-        w = (
-            freshness_weight
-            if freshness_weight is not None
-            else float(profile.get("freshness_weight", DEFAULT_FRESHNESS_WEIGHT))
+        retrieved = apply_rerank(
+            retrieved,
+            mode=rerank_mode,
+            top_k=top_k,
+            query=query,
+            vectorizer=loaded_index["vectorizer"],
+            mmr_lambda=mmr_lambda,
         )
-        retrieved = rerank_with_freshness(retrieved, weight=w)[:top_k]
-        profile_postprocess_ms = postprocess_timer.elapsed_ms()
+        pseudo_mode = normalize_privacy_mode(
+            pseudonymization_mode or profile.get("pseudonymization_mode")
+        )
+        if pseudo_mode is not None:
+            pseudonymizer = make_pseudonymizer(pseudo_mode, session_key=query, level="balanced")
+            mask_timer = Timer()
+            retrieved, context_counts = apply_privacy_guard_with_counts(
+                retrieved,
+                pseudonymizer=pseudonymizer,
+            )
+            privacy_context_mask_ms = mask_timer.elapsed_ms()
+        else:
+            pseudo_mode = "off"
     else:
         retrieved = retrieved[:top_k]
-        profile_postprocess_ms = postprocess_timer.elapsed_ms()
+    profile_postprocess_ms = postprocess_timer.elapsed_ms()
 
     # The privacy profile masks the user query before it ever reaches the LLM;
     # retrieval still uses the original query to preserve recall.
     prompt_query = query
     query_counts: dict[str, int] = {}
-    if profile_name == "privacy":
+    if profile_name == "privacy" and pseudonymizer is not None:
         query_mask_timer = Timer()
-        prompt_query, query_counts = redact_with_counts(query)
+        prompt_query, query_counts = pseudonymizer.tokenize_text(query)
         privacy_query_mask_ms = query_mask_timer.elapsed_ms()
+        privacy_tokenize_ms = privacy_context_mask_ms + privacy_query_mask_ms
 
     prompt_build_timer = Timer()
     llm = pick_llm(llm_name)
-    prompt = build_prompt(prompt_query, retrieved)
+    prompt = build_prompt(prompt_query, retrieved, suffix=prompt_suffix or "")
     prompt_build_ms = prompt_build_timer.elapsed_ms()
     prompt_chars = len(prompt)
     chunks_sent_to_llm = len(retrieved)
 
     answer, llm_request_ms = llm.generate_with_timing(prompt, retrieved)
     is_mock_answer = answer.startswith("[MOCK ANSWER]")
+    answer_raw = answer
 
     answer_postprocess_ms = 0.0
-    if profile_name == "privacy":
-        answer_mask_timer = Timer()
-        answer, answer_counts = redact_with_counts(answer)
-        privacy_answer_mask_ms = answer_mask_timer.elapsed_ms()
-
-        total_counts: dict[str, int] = {}
-        merge_counts(total_counts, query_counts)
-        merge_counts(total_counts, context_counts)
-        merge_counts(total_counts, answer_counts)
-        masking_summary = {
-            "query": query_counts,
-            "context": context_counts,
-            "answer": answer_counts,
-            "total": total_counts,
-        }
-        answer = f"{answer}\n\n{format_masking_summary(total_counts)}"
+    if profile_name == "privacy" and pseudonymizer is not None:
+        answer, answer_raw, answer_counts, masking_summary, answer_postprocess_ms = finalize_pseudonym_answer(
+            answer,
+            pseudo_mode=pseudo_mode,
+            pseudonymizer=pseudonymizer,
+            query_counts=query_counts,
+            context_counts=context_counts,
+        )
+        if pseudo_mode in ("vault", "fpe"):
+            privacy_detokenize_ms = answer_postprocess_ms
+        else:
+            privacy_answer_mask_ms = answer_postprocess_ms
 
     total_latency = total_timer.elapsed_ms()
     latency_ms = build_latency_payload(
@@ -418,6 +391,8 @@ def run_profile_query(
         llm_request_ms=llm_request_ms,
         answer_postprocess_ms=answer_postprocess_ms,
         privacy_answer_mask_ms=privacy_answer_mask_ms,
+        privacy_tokenize_ms=privacy_tokenize_ms,
+        privacy_detokenize_ms=privacy_detokenize_ms,
         chunks_sent_to_llm=chunks_sent_to_llm,
         prompt_chars=prompt_chars,
     )
@@ -431,11 +406,13 @@ def run_profile_query(
         "answer": answer,
         "top_k": top_k,
         "retrieval_k": retrieval_k,
+        "rerank_mode": rerank_mode if profile_name != "low_latency" else "none",
         "doc_ids": [x.doc_id for x in retrieved],
         "chunk_ids": [x.chunk_id for x in retrieved],
         "scores": [x.score for x in retrieved],
         "source_uris": [x.source_uri for x in retrieved],
         "latency_ms": latency_ms,
+        "pseudonymization_mode": pseudo_mode if profile_name == "privacy" else None,
         "masking_summary": masking_summary,
         "external_sync": external_sync_summary,
     }
@@ -446,11 +423,15 @@ def run_profile_query(
         "llm_mode_requested": llm_name,
         "is_mock_answer": is_mock_answer,
         "query": query,
+        "prompt_query": prompt_query,
         "answer": answer,
+        "answer_raw": answer_raw,
         "top_k": top_k,
         "retrieval_k": retrieval_k,
+        "rerank_mode": rerank_mode if profile_name != "low_latency" else "none",
         "retrieved": [r.__dict__ for r in retrieved],
         "latency_ms": latency_ms,
+        "pseudonymization_mode": pseudo_mode if profile_name == "privacy" else None,
         "masking_summary": masking_summary,
         "external_sync": external_sync_summary,
     }

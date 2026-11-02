@@ -1,14 +1,26 @@
 {
+  "baseline": {
+    "index_dir": "data/index/official",
+    "retrieval_k": 10,
+    "top_k": 5,
+    "rerank": "mmr",
+    "mmr_lambda": 0.7,
+    "policy": [
+      "unified index: AWS + Docker + Google Drive docs",
+      "wide recall retrieval_k then MMR rerank to top_k",
+      "balanced default RAG path"
+    ]
+  },
   "low_latency": {
     "index_dir": "data/index/official",
     "external_sync": {
       "enabled": false,
       "sync_on_query": false
     },
-    "retrieval_k": 6,
-    "top_k": 3,
+    "retrieval_k": 3,
     "policy": [
       "unified index: AWS + Docker + Google Drive docs",
+      "single retrieval_k (search depth = context size; no rerank)",
       "short context budget",
       "fast path first"
     ]
@@ -21,27 +33,14 @@
     },
     "retrieval_k": 5,
     "top_k": 3,
+    "rerank": "dedup_doc",
+    "pseudonymization_mode": "redaction",
+    "pseudonymization_modes_available": ["redaction", "vault", "fpe"],
     "policy": [
-      "PII-like pattern redaction on input query, context, and answer",
-      "type-wise masking summary (email/phone/aws_key/rrn/credit_card/ip)",
-      "minimum context exposure"
-    ]
-  },
-  "freshness_accuracy": {
-    "index_dir": "data/index/official",
-    "docs_dir": "data/docs",
-    "external_sync": {
-      "enabled": false,
-      "sync_on_query": false,
-      "timeout_sec": 15.0,
-      "delay_sec": 0.05
-    },
-    "retrieval_k": 10,
-    "top_k": 4,
-    "policy": [
-      "freshness-aware rerank using content date (falls back to file mtime)",
-      "higher recall retrieval",
-      "external sync disabled (local index only)"
+      "dedup-by-doc rerank before pseudonymization",
+      "reversible pseudonymization: redaction | vault surrogate | FPE (FF1)",
+      "tokenize query+context before LLM; detokenize answer for user",
+      "type-wise summary (email/phone/aws_key/rrn/credit_card/ip)"
     ]
   }
 }

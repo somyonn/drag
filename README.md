@@ -1,6 +1,6 @@
 # Domain-Profile RAG (Capstone)
 
-단일 노드에서 동작하는 **검색 증강 생성(RAG)** 베이스라인과, 동일한 통합 인덱스 위에서 **3개의 도메인 정책 프로파일**(`low_latency` / `privacy` / `freshness_accuracy`)을 비교 실험하는 프로젝트입니다.
+단일 노드에서 동작하는 **검색 증강 생성(RAG)** 베이스라인과, 동일한 통합 인덱스 위에서 **3개의 정책**(`baseline` / `low_latency` / `privacy`)을 비교 실험하는 프로젝트입니다.
 
 - **코퍼스**: AWS · Docker · Google Drive 공식 문서를 수집해 단일 통합 인덱스(`data/index/official`)로 사용
 - **임베딩/검색**: TF-IDF(`ngram 1-2`, max_features=5000) + FAISS(없으면 numpy 폴백)
@@ -14,7 +14,7 @@
 2. 고정 크기 청킹 (size=500, overlap=100, `rag/indexing/chunk.py`)
 3. TF-IDF 임베딩 (`rag/indexing/embed.py`)
 4. 벡터 인덱스 빌드/저장 — FAISS 우선, numpy 폴백 (`rag/indexing/index.py`)
-5. 질의 top-k 검색 (`rag/indexing/retrieve.py`) + 인덱스 인메모리 캐시 (`rag/indexing/cache.py`)
+5. 질의 top-k 검색 (`rag/indexing/retrieve.py`) → 선택적 rerank (`rag/profiles/rerank.py`: MMR / dedup_doc)
 6. 프롬프트 구성 후 LLM 생성 (`rag/llm/generate.py`)
 7. 지연/검색 지표 로깅 (`rag/core/timing.py`, `runs/*.jsonl`)
 
@@ -55,29 +55,54 @@ python run_ingest.py --docs-dir data/docs --index-dir data/index/official
 python run_query.py --index-dir data/index/official --query "How do I use Docker Compose?"
 ```
 
-## 2) 도메인 정책 프로파일 (CLI)
+## 2) 정책 프로파일 (CLI)
 
-도메인별 정책은 `data/config/domain_profiles.json`에 정의되어 있습니다.
+정책은 `data/config/domain_profiles.json`에 정의되어 있습니다.
 
 ```bash
-python scripts/run_domain_demo.py --profile low_latency --query "EC2 instance에서 IAM role 붙이는 방법은?"
-python scripts/run_domain_demo.py --profile privacy --query "로그에서 이메일 주소는 어떻게 다뤄야 해?"
-python scripts/run_domain_demo.py --profile freshness_accuracy --query "What is the current best practice for temporary AWS credentials?"
+python scripts/run_domain_demo.py --policy baseline --query "How do I use Docker Compose?"
+python scripts/run_domain_demo.py --policy low_latency --query "EC2 instance에서 IAM role 붙이는 방법은?"
+python scripts/run_domain_demo.py --policy privacy --query "로그에서 이메일 주소는 어떻게 다뤼야 해?"
 ```
 
-| 프로파일 | 핵심 정책 | retrieval_k / top_k |
-|----------|-----------|---------------------|
-| `low_latency` | 짧은 컨텍스트, 빠른 경로 우선 | 6 / 3 |
-| `privacy` | 입력 질문·컨텍스트·답변 PII 마스킹(이메일/전화/AWS키/주민번호/신용카드/IP) + 유형별 마스킹 요약 | 5 / 3 |
-| `freshness_accuracy` | 본문 날짜 우선(없으면 파일 mtime) freshness 재랭크, 높은 recall | 10 / 4 |
+| 정책 | 핵심 정책 | retrieval / rerank |
+|------|-----------|---------------------|
+| `baseline` | 넓은 recall 후 **MMR rerank** → top_k | retrieve 10 → top-k 5 · `mmr` |
+| `low_latency` | 단일 k, **rerank 없음** | k=3 (검색=컨텍스트) |
+| `privacy` | **dedup_doc rerank** + PII 가명화(redaction/vault/fpe) | retrieve 5 → top-k 3 · `dedup_doc` |
+
+Rerank 모드(`none` / `score` / `mmr` / `dedup_doc`)는 [`rag/profiles/rerank.py`](rag/profiles/rerank.py)에 구현되어 있습니다.
 
 ## 3) Web UI
+
+### Triangle App (사용자용)
+
+삼각형 6포인트 프리셋 — 각 포인트에 retrieval · rerank · 가명화(redaction/vault/fpe)가 묶여 있습니다.
+
+```bash
+python run_app.py
+```
+
+브라우저에서 http://127.0.0.1:8081 접속. 프리셋 정의: [`data/config/ui_presets.json`](data/config/ui_presets.json).
+
+| 라벨 | retrieval | rerank | 가명화 |
+|------|-----------|--------|--------|
+| 저지연 | k=1 | none | Redaction |
+| 정보보호 | 14 / 7 | dedup_doc | FPE |
+| 정확성 | 20 / 10 | mmr | Redaction |
+| 단순 개인정보 처리 | k=1 | none | Vault |
+| 다중 개인정보 처리 | 6 / 3 | dedup_doc | Vault |
+| **균형** (기본) | 14 / 7 | mmr | Redaction |
+
+### Experiment Web (실험용)
+
+기존 3-policy UI (baseline / low_latency / privacy). 스윕·평가 재현용.
 
 ```bash
 python run_web.py
 ```
 
-브라우저에서 http://127.0.0.1:8080 접속. 사이드바에서 프로파일/베이스라인, retrieval_k, top_k를 조절하고 단계별 지연 시간을 확인할 수 있습니다. LLM은 항상 클라우드 우선·Mock 폴백, KB는 항상 `data/index/official`입니다.
+브라우저에서 http://127.0.0.1:8080 접속. 사이드바에서 **Baseline / Low latency / Privacy** 정책을 선택합니다. Privacy 선택 시 **Pseudonymization**(redaction / vault / fpe) 3-way를 고를 수 있습니다. retrieval_k·top_k는 UI에서 조절하지 않으며 config 고정값을 사용합니다.
 
 ## 평가 (Evaluation)
 
@@ -126,7 +151,47 @@ python scripts/run_judge_eval.py --llm cloud --judge-model gpt-4.1   # -> runs/j
 - 채점 축: `answer_relevance`(질문 적합) / `faithfulness`(컨텍스트 근거·환각 여부) / `correctness`(사실 정확). pass = 점수 ≥ 4.
 - 모드별 평균·pass rate와 최저 점수 사례(`lowest_examples`)를 리포트에 기록합니다. 심판 출력은 JSON 강제(`response_format`) + 파싱 재시도로 안정화합니다.
 
-### 프라이버시 마스킹 평가
+### Low Latency retrieval_k × top_k 스윕
+
+`low_latency` 프로파일에서 `(retrieval_k, top_k)` 7조합 × 10질문을 측정합니다. 지연·judge는 **mean / std / median(p50)** 집계.
+
+기본 pairs: `(6,3)`, `(10,5)`, `(14,7)`, `(20,10)`, `(25,12)`, `(30,15)`, `(40,20)`
+
+```bash
+python scripts/run_low_latency_k_sweep.py --llm cloud --judge-model gpt-4.1
+# -> runs/low_latency_k_sweep_report.json · reports/low_latency_k_sweep_summary.md (실험 A 아카이브 + 실험 B 통합)
+# 60조합 variant grid: --variant-grid --k-min 1 --k-max 20
+```
+
+### 프라이버시 가명화 3-way (redaction / vault / FPE)
+
+Privacy 프로파일은 PII를 LLM에 보내기 전 처리하고, vault·FPE 모드는 **답변을 사용자에게 원본으로 복원(detokenize)** 합니다.
+
+| 모드 | LLM이 보는 값 | 사용자 답변 |
+|------|--------------|------------|
+| `redaction` | `[REDACTED_*]` (비가역) | 마스킹 유지 |
+| `vault` | 형식 유지 가짜값 + session vault | detokenize → 원본 |
+| `fpe` | FF1 암호문(숫자형 PII) + email/aws_key는 vault | detokenize → 원본 |
+
+```bash
+# mock (general 10 + privacy 4 queries)
+python scripts/run_pseudonym_eval.py --llm mock --skip-judge
+
+# cloud + judge 실측 (졸업논문용)
+python scripts/run_pseudonym_eval.py --llm cloud --judge-model gpt-4.1 --trials 3
+# -> runs/pseudonym_eval_report.json (by_suite.general / by_suite.privacy / overall)
+
+# privacy 스위트만
+python scripts/run_pseudonym_eval.py --suites privacy --llm cloud --judge-model gpt-4.1
+```
+
+**질의 스위트:** general = `data/queries/pseudonym_kb_eval.jsonl` (official KB 10문항), privacy = `data/queries/privacy_eval_labeled.jsonl` (PII 코퍼스 4문항).
+
+**측정:** LLM-as-judge (primary: tokenized context + pre-detokenize answer), plaintext_no_leak_rate (tokenized query+chunks), detokenize_in_answer_success_rate, latency (tokenize/detokenize/llm/total). Report: `runs/pseudonym_eval_report_cloud_v2.json`.
+
+Web UI: Privacy 프로파일 → **Pseudonymization** 드롭다운. FPE 키: env `FPE_KEY`. 평가 후 `overall.recommended_default_mode` → `domain_profiles.json`의 `pseudonymization_mode`.
+
+### 프라이버시 마스킹 평가 (탐지기 PR)
 
 합성 PII 코퍼스(`data/docs_privacy_test/`)에는 일반 PII와 함께 **난독화 PII(hard positive)** 및 **PII로 오인되기 쉬운 비PII(decoy)** 가 포함됩니다. 정답 라벨은 `data/queries/privacy_pii_truth.jsonl`.
 
@@ -137,15 +202,9 @@ python scripts/run_privacy_eval.py   # 전용 인덱스 자동 빌드, 결과: r
 - **E2E 무결성**: 입력 질문 마스킹 재현율 + 마스킹된 컨텍스트 잔류 PII(누수) 측정
 - **탐지기 PR 곡선**: conservative/balanced/aggressive 3개 operating point의 precision/recall/F1(유형별·micro·macro) + FN/FP 사례. 포맷 기반 탐지의 정밀도-재현율 상충을 드러냅니다.
 
-### 최신성 정렬 평가
+### 최신성 정렬 평가 (deprecated)
 
-```bash
-python scripts/run_freshness_eval.py # 전용 인덱스 자동 빌드, 결과: runs/freshness_eval_report.json
-```
-
-- **통제 정렬(`data/docs_freshness_test/`)**: 유사도를 균등화해 날짜만으로 순위가 정해지는 메커니즘 검증(top1/순서/Kendall tau)
-- **trade-off ablation(`data/docs_freshness_hard/`)**: 가중치 w를 sweep해 **freshness 정렬(tau)** 과 **relevance@k**의 상충을 측정. 재랭크 점수는 `score + w·freshness`이며 `rerank_with_freshness(weight=...)` / 프로파일의 `freshness_weight` 로 조절됩니다.
-- **mtime 폴백 열화(`data/docs_freshness_nodate/`)**: 본문 날짜가 없을 때 mtime 폴백으로 freshness 신호가 사라짐을 정량화
+`freshness_accuracy` 프로파일과 `scripts/run_freshness_eval.py`는 제거되었습니다. Rerank 실험은 `rag/profiles/rerank.py`의 **MMR / dedup_doc** 및 `run_kb_eval.py`를 사용하세요.
 
 ## 외부 문서 수집/동기화
 
@@ -167,7 +226,7 @@ rag/                 # RAG 핵심 패키지 (기능별 서브패키지로 구성
   core/              # 공통 기반: schemas, metrics, timing(단계별 지연 페이로드)
   indexing/          # 색인·검색: ingest, chunk, embed, index, cache(인메모리), lock, retrieve
   llm/               # LLM 클라이언트: generate (OpenAI / Mock / CloudThenMock)
-  profiles/          # 정책 프로파일 질의 로직: query.py (저지연/정보보호/최신성)
+  profiles/          # 정책 질의: query.py · rerank.py (MMR/dedup_doc)
   corpus/            # 코퍼스 수집·동기화: aws_fetch, doc_crawl, doc_sources,
                      #   external_sync, incremental_index, drift
 web/                 # FastAPI 서버 + 정적 프런트엔드
@@ -175,7 +234,8 @@ scripts/             # 실행 진입점 (데모/평가/수집)
   _eval_common.py    # 평가 스크립트 공통 헬퍼(쿼리·라벨 로딩, 리포트 출력, 스레드 안전 로깅)
   run_kb_eval.py     # 지연 분포 + 검색 랭킹 정확도(MRR/nDCG/recall@k)
   run_judge_eval.py  # LLM-as-judge 답변 정확도 평가
-  run_privacy_eval.py / run_freshness_eval.py  # 프라이버시·최신성 전용 평가
+  run_privacy_eval.py  # 프라이버시 전용 평가
+  run_freshness_eval.py  # DEPRECATED (freshness profile removed)
 data/docs/           # 소스 문서 (aws / docker / google_drive)
 data/docs_privacy_test/   # 합성 PII 평가 코퍼스 (일반 + 난독화 + decoy)
 data/docs_freshness_test/ # 통제 최신성 코퍼스 (날짜만 다름)

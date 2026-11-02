@@ -1,0 +1,3138 @@
+{
+  "profile": "low_latency",
+  "parameter_model": "explicit (retrieval_k, top_k) pairs",
+  "pairs": "6:3,10:5,14:7,20:10,25:12,30:15,40:20",
+  "queries_file": "data/queries/kb_eval.txt",
+  "queries_per_combo": 10,
+  "index_dir": "data/index/official",
+  "llm_condition": "cloud",
+  "generator_model": "gpt-4.1-mini",
+  "judge_model": "gpt-4.1",
+  "k_values": [
+    3,
+    5,
+    7,
+    10,
+    12,
+    15,
+    20
+  ],
+  "variants": null,
+  "num_combinations": 7,
+  "scoring": {
+    "quality_weight": 0.35,
+    "latency_weight": 0.65,
+    "latency_metric": "retrieval_ms + generation_ms (mean for composite)",
+    "min_faithfulness_mean": 3.5
+  },
+  "wall_clock_sec": 336.3,
+  "recommended": {
+    "retrieval_k": 14,
+    "top_k": 7,
+    "composite_score": 0.9203
+  },
+  "grid_summaries": [
+    {
+      "retrieval_k": 6,
+      "top_k": 3,
+      "base_k": 3,
+      "variant": "custom",
+      "judge": {
+        "num_queries": 10,
+        "num_judged": 10,
+        "num_judge_errors": 0,
+        "judge_composite_mean": 4.0,
+        "judge_composite_std": 0.843,
+        "judge_composite_median": 4.0,
+        "answer_relevance_mean": 4.6,
+        "answer_relevance_std": 0.663,
+        "answer_relevance_median": 5.0,
+        "answer_relevance_pass_rate": 0.9,
+        "faithfulness_mean": 3.7,
+        "faithfulness_std": 1.005,
+        "faithfulness_median": 3.5,
+        "faithfulness_pass_rate": 0.5,
+        "correctness_mean": 3.7,
+        "correctness_std": 1.005,
+        "correctness_median": 3.5,
+        "correctness_pass_rate": 0.5
+      },
+      "latency": {
+        "total_ms": {
+          "mean_ms": 3035.564,
+          "std_ms": 1632.667,
+          "median_ms": 2440.967,
+          "min_ms": 1373.568,
+          "max_ms": 7109.493
+        },
+        "retrieval_ms": {
+          "mean_ms": 19.571,
+          "std_ms": 10.171,
+          "median_ms": 15.603,
+          "min_ms": 12.548,
+          "max_ms": 48.846
+        },
+        "generation_ms": {
+          "mean_ms": 3015.47,
+          "std_ms": 1623.154,
+          "median_ms": 2425.736,
+          "min_ms": 1357.402,
+          "max_ms": 7060.223
+        },
+        "retrieval_plus_generation_ms": {
+          "mean_ms": 3035.041,
+          "std_ms": 1632.693,
+          "median_ms": 2440.288,
+          "min_ms": 1372.965,
+          "max_ms": 7109.069
+        },
+        "prompt_chars_mean": 2086.8,
+        "prompt_chars_std": 60.352,
+        "prompt_chars_median": 2091.0
+      },
+      "quality_norm": 0.75,
+      "latency_norm": 1.0,
+      "composite_score": 0.9125,
+      "passes_quality_floor": true,
+      "is_recommended": false
+    },
+    {
+      "retrieval_k": 10,
+      "top_k": 5,
+      "base_k": 5,
+      "variant": "custom",
+      "judge": {
+        "num_queries": 10,
+        "num_judged": 10,
+        "num_judge_errors": 0,
+        "judge_composite_mean": 4.0,
+        "judge_composite_std": 1.0,
+        "judge_composite_median": 4.167,
+        "answer_relevance_mean": 4.6,
+        "answer_relevance_std": 0.663,
+        "answer_relevance_median": 5.0,
+        "answer_relevance_pass_rate": 0.9,
+        "faithfulness_mean": 3.6,
+        "faithfulness_std": 1.281,
+        "faithfulness_median": 3.5,
+        "faithfulness_pass_rate": 0.5,
+        "correctness_mean": 3.8,
+        "correctness_std": 1.249,
+        "correctness_median": 4.0,
+        "correctness_pass_rate": 0.5
+      },
+      "latency": {
+        "total_ms": {
+          "mean_ms": 3255.13,
+          "std_ms": 1356.207,
+          "median_ms": 2701.86,
+          "min_ms": 1667.06,
+          "max_ms": 6128.674
+        },
+        "retrieval_ms": {
+          "mean_ms": 46.72,
+          "std_ms": 68.069,
+          "median_ms": 19.283,
+          "min_ms": 15.411,
+          "max_ms": 245.641
+        },
+        "generation_ms": {
+          "mean_ms": 3207.917,
+          "std_ms": 1340.591,
+          "median_ms": 2683.338,
+          "min_ms": 1637.715,
+          "max_ms": 6106.958
+        },
+        "retrieval_plus_generation_ms": {
+          "mean_ms": 3254.637,
+          "std_ms": 1356.173,
+          "median_ms": 2701.31,
+          "min_ms": 1666.568,
+          "max_ms": 6128.09
+        },
+        "prompt_chars_mean": 3302.8,
+        "prompt_chars_std": 105.748,
+        "prompt_chars_median": 3286.5
+      },
+      "quality_norm": 0.75,
+      "latency_norm": 0.603,
+      "composite_score": 0.6545,
+      "passes_quality_floor": true,
+      "is_recommended": false
+    },
+    {
+      "retrieval_k": 14,
+      "top_k": 7,
+      "base_k": 7,
+      "variant": "custom",
+      "judge": {
+        "num_queries": 10,
+        "num_judged": 10,
+        "num_judge_errors": 0,
+        "judge_composite_mean": 4.367,
+        "judge_composite_std": 0.722,
+        "judge_composite_median": 4.667,
+        "answer_relevance_mean": 4.7,
+        "answer_relevance_std": 0.458,
+        "answer_relevance_median": 5.0,
+        "answer_relevance_pass_rate": 1.0,
+        "faithfulness_mean": 4.1,
+        "faithfulness_std": 1.044,
+        "faithfulness_median": 4.5,
+        "faithfulness_pass_rate": 0.7,
+        "correctness_mean": 4.3,
+        "correctness_std": 0.9,
+        "correctness_median": 5.0,
+        "correctness_pass_rate": 0.7
+      },
+      "latency": {
+        "total_ms": {
+          "mean_ms": 3056.178,
+          "std_ms": 1031.097,
+          "median_ms": 2791.675,
+          "min_ms": 2111.821,
+          "max_ms": 5182.966
+        },
+        "retrieval_ms": {
+          "mean_ms": 58.25,
+          "std_ms": 55.075,
+          "median_ms": 30.843,
+          "min_ms": 19.145,
+          "max_ms": 175.998
+        },
+        "generation_ms": {
+          "mean_ms": 2997.46,
+          "std_ms": 1052.452,
+          "median_ms": 2697.655,
+          "min_ms": 2070.557,
+          "max_ms": 5163.355
+        },
+        "retrieval_plus_generation_ms": {
+          "mean_ms": 3055.711,
+          "std_ms": 1031.128,
+          "median_ms": 2791.369,
+          "min_ms": 2111.302,
+          "max_ms": 5182.5
+        },
+        "prompt_chars_mean": 4544.0,
+        "prompt_chars_std": 191.915,
+        "prompt_chars_median": 4548.5
+      },
+      "quality_norm": 0.8417,
+      "latency_norm": 0.9626,
+      "composite_score": 0.9203,
+      "passes_quality_floor": true,
+      "is_recommended": true
+    },
+    {
+      "retrieval_k": 20,
+      "top_k": 10,
+      "base_k": 10,
+      "variant": "custom",
+      "judge": {
+        "num_queries": 10,
+        "num_judged": 8,
+        "num_judge_errors": 2,
+        "judge_composite_mean": 4.458,
+        "judge_composite_std": 0.47,
+        "judge_composite_median": 4.333,
+        "answer_relevance_mean": 5.0,
+        "answer_relevance_std": 0.0,
+        "answer_relevance_median": 5.0,
+        "answer_relevance_pass_rate": 1.0,
+        "faithfulness_mean": 4.125,
+        "faithfulness_std": 0.781,
+        "faithfulness_median": 4.0,
+        "faithfulness_pass_rate": 0.75,
+        "correctness_mean": 4.25,
+        "correctness_std": 0.661,
+        "correctness_median": 4.0,
+        "correctness_pass_rate": 0.875
+      },
+      "latency": {
+        "total_ms": {
+          "mean_ms": 3334.045,
+          "std_ms": 878.374,
+          "median_ms": 3313.746,
+          "min_ms": 1964.977,
+          "max_ms": 4966.273
+        },
+        "retrieval_ms": {
+          "mean_ms": 69.168,
+          "std_ms": 48.737,
+          "median_ms": 67.046,
+          "min_ms": 17.016,
+          "max_ms": 169.859
+        },
+        "generation_ms": {
+          "mean_ms": 3264.339,
+          "std_ms": 891.873,
+          "median_ms": 3207.631,
+          "min_ms": 1876.623,
+          "max_ms": 4938.672
+        },
+        "retrieval_plus_generation_ms": {
+          "mean_ms": 3333.506,
+          "std_ms": 878.393,
+          "median_ms": 3313.029,
+          "min_ms": 1964.502,
+          "max_ms": 4965.827
+        },
+        "prompt_chars_mean": 6400.6,
+        "prompt_chars_std": 255.296,
+        "prompt_chars_median": 6452.0
+      },
+      "quality_norm": 0.8645,
+      "latency_norm": 0.4604,
+      "composite_score": 0.6019,
+      "passes_quality_floor": true,
+      "is_recommended": false
+    },
+    {
+      "retrieval_k": 25,
+      "top_k": 12,
+      "base_k": 12,
+      "variant": "custom",
+      "judge": {
+        "num_queries": 10,
+        "num_judged": 4,
+        "num_judge_errors": 6,
+        "judge_composite_mean": 4.167,
+        "judge_composite_std": 0.553,
+        "judge_composite_median": 4.0,
+        "answer_relevance_mean": 5.0,
+        "answer_relevance_std": 0.0,
+        "answer_relevance_median": 5.0,
+        "answer_relevance_pass_rate": 1.0,
+        "faithfulness_mean": 3.75,
+        "faithfulness_std": 0.829,
+        "faithfulness_median": 3.5,
+        "faithfulness_pass_rate": 0.5,
+        "correctness_mean": 3.75,
+        "correctness_std": 0.829,
+        "correctness_median": 3.5,
+        "correctness_pass_rate": 0.5
+      },
+      "latency": {
+        "total_ms": {
+          "mean_ms": 3407.507,
+          "std_ms": 1576.492,
+          "median_ms": 2972.14,
+          "min_ms": 1337.71,
+          "max_ms": 6327.404
+        },
+        "retrieval_ms": {
+          "mean_ms": 62.308,
+          "std_ms": 84.98,
+          "median_ms": 25.552,
+          "min_ms": 14.969,
+          "max_ms": 302.224
+        },
+        "generation_ms": {
+          "mean_ms": 3344.631,
+          "std_ms": 1608.8,
+          "median_ms": 2928.904,
+          "min_ms": 1221.88,
+          "max_ms": 6304.987
+        },
+        "retrieval_plus_generation_ms": {
+          "mean_ms": 3406.939,
+          "std_ms": 1576.455,
+          "median_ms": 2971.577,
+          "min_ms": 1337.033,
+          "max_ms": 6326.56
+        },
+        "prompt_chars_mean": 7633.7,
+        "prompt_chars_std": 268.072,
+        "prompt_chars_median": 7634.5
+      },
+      "quality_norm": 0.7917,
+      "latency_norm": 0.3277,
+      "composite_score": 0.4901,
+      "passes_quality_floor": true,
+      "is_recommended": false
+    },
+    {
+      "retrieval_k": 30,
+      "top_k": 15,
+      "base_k": 15,
+      "variant": "custom",
+      "judge": {
+        "num_queries": 10,
+        "num_judged": 1,
+        "num_judge_errors": 9,
+        "judge_composite_mean": 3.333,
+        "judge_composite_std": 0.0,
+        "judge_composite_median": 3.333,
+        "answer_relevance_mean": 4.0,
+        "answer_relevance_std": 0.0,
+        "answer_relevance_median": 4.0,
+        "answer_relevance_pass_rate": 1.0,
+        "faithfulness_mean": 3.0,
+        "faithfulness_std": 0.0,
+        "faithfulness_median": 3.0,
+        "faithfulness_pass_rate": 0.0,
+        "correctness_mean": 3.0,
+        "correctness_std": 0.0,
+        "correctness_median": 3.0,
+        "correctness_pass_rate": 0.0
+      },
+      "latency": {
+        "total_ms": {
+          "mean_ms": 3358.308,
+          "std_ms": 1493.612,
+          "median_ms": 3015.436,
+          "min_ms": 1405.746,
+          "max_ms": 5966.858
+        },
+        "retrieval_ms": {
+          "mean_ms": 23.627,
+          "std_ms": 13.969,
+          "median_ms": 17.132,
+          "min_ms": 15.125,
+          "max_ms": 62.421
+        },
+        "generation_ms": {
+          "mean_ms": 3334.093,
+          "std_ms": 1490.768,
+          "median_ms": 2995.491,
+          "min_ms": 1388.973,
+          "max_ms": 5949.074
+        },
+        "retrieval_plus_generation_ms": {
+          "mean_ms": 3357.72,
+          "std_ms": 1493.62,
+          "median_ms": 3014.622,
+          "min_ms": 1405.185,
+          "max_ms": 5966.292
+        },
+        "prompt_chars_mean": 9537.7,
+        "prompt_chars_std": 281.18,
+        "prompt_chars_median": 9496.0
+      },
+      "quality_norm": 0.5833,
+      "latency_norm": 0.4167,
+      "composite_score": 0.475,
+      "passes_quality_floor": false,
+      "is_recommended": false
+    },
+    {
+      "retrieval_k": 40,
+      "top_k": 20,
+      "base_k": 20,
+      "variant": "custom",
+      "judge": {
+        "num_queries": 10,
+        "num_judged": 1,
+        "num_judge_errors": 9,
+        "judge_composite_mean": 4.333,
+        "judge_composite_std": 0.0,
+        "judge_composite_median": 4.333,
+        "answer_relevance_mean": 5.0,
+        "answer_relevance_std": 0.0,
+        "answer_relevance_median": 5.0,
+        "answer_relevance_pass_rate": 1.0,
+        "faithfulness_mean": 4.0,
+        "faithfulness_std": 0.0,
+        "faithfulness_median": 4.0,
+        "faithfulness_pass_rate": 1.0,
+        "correctness_mean": 4.0,
+        "correctness_std": 0.0,
+        "correctness_median": 4.0,
+        "correctness_pass_rate": 1.0
+      },
+      "latency": {
+        "total_ms": {
+          "mean_ms": 3588.815,
+          "std_ms": 1879.277,
+          "median_ms": 2964.861,
+          "min_ms": 1413.334,
+          "max_ms": 7115.061
+        },
+        "retrieval_ms": {
+          "mean_ms": 21.673,
+          "std_ms": 5.524,
+          "median_ms": 20.285,
+          "min_ms": 15.669,
+          "max_ms": 30.127
+        },
+        "generation_ms": {
+          "mean_ms": 3566.532,
+          "std_ms": 1881.218,
+          "median_ms": 2937.689,
+          "min_ms": 1385.106,
+          "max_ms": 7098.754
+        },
+        "retrieval_plus_generation_ms": {
+          "mean_ms": 3588.206,
+          "std_ms": 1879.251,
+          "median_ms": 2964.034,
+          "min_ms": 1412.823,
+          "max_ms": 7114.423
+        },
+        "prompt_chars_mean": 12730.2,
+        "prompt_chars_std": 307.246,
+        "prompt_chars_median": 12641.0
+      },
+      "quality_norm": 0.8333,
+      "latency_norm": 0.0,
+      "composite_score": 0.2916,
+      "passes_quality_floor": true,
+      "is_recommended": false
+    }
+  ],
+  "runs": [
+    {
+      "query": "What do the AutoPlacement and Quantity parameters mean in the EC2 AllocateHosts API?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 1974.08,
+        "index_load_ms": 0.178,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 12.548,
+        "generation": 1961.233,
+        "retrieval_ms": {
+          "total": 12.548,
+          "vector_search_ms": 12.547,
+          "profile_postprocess_ms": 0.001,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1961.233,
+          "prompt_build_ms": 0.077,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 2117
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer correctly states that the context does not provide information about the parameters, but then adds general AWS knowledge not supported by the context, which affects faithfulness and correctness."
+      },
+      "judge_composite": 3.6666666666666665
+    },
+    {
+      "query": "What is the recommended way to attach an IAM role to an EC2 workload according to AWS documentation?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 2445.981,
+        "index_load_ms": 0.444,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 14.745,
+        "generation": 2430.737,
+        "retrieval_ms": {
+          "total": 14.745,
+          "vector_search_ms": 14.742,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2430.737,
+          "prompt_build_ms": 0.034,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 2179
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately summarizes the recommended way to attach an IAM role to an EC2 workload, including both new and existing instances, and is fully supported by the provided context."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "How does AWS documentation describe the difference between S3 bucket policies and IAM policies?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 2564.872,
+        "index_load_ms": 0.49,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 16.31,
+        "generation": 2548.026,
+        "retrieval_ms": {
+          "total": 16.31,
+          "vector_search_ms": 16.307,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2548.026,
+          "prompt_build_ms": 0.028,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 2133
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 4,
+        "rationale": "The answer accurately distinguishes S3 bucket policies as resource-based and IAM policies as identity-based, which is supported by the context, but some details (like attachment to users/groups/roles and policy evaluation logic) are not explicitly stated in the provided context."
+      },
+      "judge_composite": 4.333333333333333
+    },
+    {
+      "query": "What limits or cautions apply when setting environment variables on AWS Lambda functions?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 1914.677,
+        "index_load_ms": 0.47,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 14.779,
+        "generation": 1899.382,
+        "retrieval_ms": {
+          "total": 14.779,
+          "vector_search_ms": 14.776,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1899.382,
+          "prompt_build_ms": 0.03,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 2097
+        }
+      },
+      "judge": {
+        "answer_relevance": 4,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer covers security and evaluation cautions supported by the context, but the claim about version-specific configuration requiring a new version to take effect is not supported by the provided context."
+      },
+      "judge_composite": 3.3333333333333335
+    },
+    {
+      "query": "What is the difference between customer managed keys and AWS managed keys in KMS?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 2175.095,
+        "index_load_ms": 0.375,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 15.643,
+        "generation": 2159.028,
+        "retrieval_ms": {
+          "total": 15.643,
+          "vector_search_ms": 15.64,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2159.028,
+          "prompt_build_ms": 0.034,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 2085
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "What is the basic workflow for defining and running a multi-container app with Docker Compose?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 2435.953,
+        "index_load_ms": 0.8,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 14.358,
+        "generation": 2420.736,
+        "retrieval_ms": {
+          "total": 14.358,
+          "vector_search_ms": 14.354,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2420.736,
+          "prompt_build_ms": 0.039,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 2069
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer outlines a plausible workflow for Docker Compose, but the provided context does not explicitly describe these steps or details about the docker-compose.yml file or commands, so some claims are not directly supported."
+      },
+      "judge_composite": 3.6666666666666665
+    },
+    {
+      "query": "Why use multi-stage builds in a Dockerfile according to Docker documentation?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 1373.568,
+        "index_load_ms": 0.554,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 15.563,
+        "generation": 1357.402,
+        "retrieval_ms": {
+          "total": 15.563,
+          "vector_search_ms": 15.56,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1357.402,
+          "prompt_build_ms": 0.03,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 1996
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer directly addresses the question, accurately summarizes the context, and all claims are supported by the provided documentation."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "How do you search files and folders with the Google Drive API files.list method and query syntax?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 7109.493,
+        "index_load_ms": 0.386,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 48.846,
+        "generation": 7060.223,
+        "retrieval_ms": {
+          "total": 48.846,
+          "vector_search_ms": 48.842,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 7060.223,
+          "prompt_build_ms": 0.027,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 2026
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 4,
+        "rationale": "The answer accurately describes using files.list and the q parameter for searching, but some specific query syntax examples and details (like 'name contains') are not explicitly present in the provided context."
+      },
+      "judge_composite": 4.333333333333333
+    },
+    {
+      "query": "Which method and fields are required to add a permission to a file in the Google Drive API?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 3623.833,
+        "index_load_ms": 0.527,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 19.817,
+        "generation": 3603.441,
+        "retrieval_ms": {
+          "total": 19.817,
+          "vector_search_ms": 19.813,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3603.441,
+          "prompt_build_ms": 0.029,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 2004
+        }
+      },
+      "judge": {
+        "answer_relevance": 4,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer addresses the question and correctly notes the context is insufficient, but it introduces details (method name and fields) not present in the context, which affects faithfulness and correctness."
+      },
+      "judge_composite": 3.3333333333333335
+    },
+    {
+      "query": "Customer email user@example.com appeared in S3 logs; what IAM and S3 access controls minimize exposure?",
+      "retrieval_k": 6,
+      "top_k": 3,
+      "is_mock_answer": false,
+      "num_context_chunks": 3,
+      "latency_ms": {
+        "total": 4738.085,
+        "index_load_ms": 0.449,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 23.105,
+        "generation": 4714.492,
+        "retrieval_ms": {
+          "total": 23.105,
+          "vector_search_ms": 23.102,
+          "profile_postprocess_ms": 0.002,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 4714.492,
+          "prompt_build_ms": 0.022,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 3,
+          "prompt_chars": 2162
+        }
+      },
+      "judge": {
+        "answer_relevance": 3,
+        "faithfulness": 2,
+        "correctness": 2,
+        "rationale": "The answer provides general best practices for IAM and S3 access controls, but most recommendations are not supported by the provided context, which only discusses virtual hosting and CNAME configuration; only the point about matching bucket names to hostnames is contextually supported."
+      },
+      "judge_composite": 2.3333333333333335
+    },
+    {
+      "query": "What do the AutoPlacement and Quantity parameters mean in the EC2 AllocateHosts API?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 1667.06,
+        "index_load_ms": 0.454,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 28.853,
+        "generation": 1637.715,
+        "retrieval_ms": {
+          "total": 28.853,
+          "vector_search_ms": 28.851,
+          "profile_postprocess_ms": 0.002,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1637.715,
+          "prompt_build_ms": 0.023,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3428
+        }
+      },
+      "judge": {
+        "answer_relevance": 4,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer correctly states that the context does not provide information about the parameters, but then adds general definitions not supported by the context, which affects faithfulness and correctness."
+      },
+      "judge_composite": 3.3333333333333335
+    },
+    {
+      "query": "What is the recommended way to attach an IAM role to an EC2 workload according to AWS documentation?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 2694.876,
+        "index_load_ms": 0.723,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 16.061,
+        "generation": 2678.033,
+        "retrieval_ms": {
+          "total": 16.061,
+          "vector_search_ms": 16.057,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2678.033,
+          "prompt_build_ms": 0.035,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3508
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately summarizes the recommended steps from the context, including attaching the role during launch or to an existing instance and ensuring required policies are present."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "How does AWS documentation describe the difference between S3 bucket policies and IAM policies?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 2165.927,
+        "index_load_ms": 0.339,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 69.12,
+        "generation": 2096.403,
+        "retrieval_ms": {
+          "total": 69.12,
+          "vector_search_ms": 69.114,
+          "profile_postprocess_ms": 0.006,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2096.403,
+          "prompt_build_ms": 0.04,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3114
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 5,
+        "rationale": "The answer accurately distinguishes S3 bucket policies as resource-based and IAM policies as identity-based, which is supported by the context, but some details (like both being evaluated together) are only partially implied in the context."
+      },
+      "judge_composite": 4.666666666666667
+    },
+    {
+      "query": "What limits or cautions apply when setting environment variables on AWS Lambda functions?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 2304.218,
+        "index_load_ms": 0.307,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 15.411,
+        "generation": 2288.465,
+        "retrieval_ms": {
+          "total": 15.411,
+          "vector_search_ms": 15.408,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2288.465,
+          "prompt_build_ms": 0.022,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3307
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately lists security recommendations, encryption, read-only access, and the non-evaluation of environment variables, all of which are supported by the provided context."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "What is the difference between customer managed keys and AWS managed keys in KMS?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 4494.19,
+        "index_load_ms": 0.349,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 16.782,
+        "generation": 4477.003,
+        "retrieval_ms": {
+          "total": 16.782,
+          "vector_search_ms": 16.778,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 4477.003,
+          "prompt_build_ms": 0.037,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3372
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "What is the basic workflow for defining and running a multi-container app with Docker Compose?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 2708.843,
+        "index_load_ms": 0.276,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 19.882,
+        "generation": 2688.644,
+        "retrieval_ms": {
+          "total": 19.882,
+          "vector_search_ms": 19.879,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2688.644,
+          "prompt_build_ms": 0.03,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3313
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 2,
+        "correctness": 3,
+        "rationale": "The answer is relevant and mostly correct, but the context does not explicitly support the detailed workflow steps or specific commands like 'docker-compose up'; these details are not present in the provided context."
+      },
+      "judge_composite": 3.3333333333333335
+    },
+    {
+      "query": "Why use multi-stage builds in a Dockerfile according to Docker documentation?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 2057.214,
+        "index_load_ms": 0.419,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 15.635,
+        "generation": 2041.118,
+        "retrieval_ms": {
+          "total": 15.635,
+          "vector_search_ms": 15.633,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2041.118,
+          "prompt_build_ms": 0.028,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3266
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer directly addresses the question, is fully supported by the context, and accurately summarizes the benefits and mechanisms of multi-stage builds as described in the Docker documentation."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "How do you search files and folders with the Google Drive API files.list method and query syntax?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 3788.112,
+        "index_load_ms": 0.595,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 18.684,
+        "generation": 3768.787,
+        "retrieval_ms": {
+          "total": 18.684,
+          "vector_search_ms": 18.68,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3768.787,
+          "prompt_build_ms": 0.033,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3249
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer is relevant and generally correct, but the context does not provide details about the 'q' parameter or query syntax, so those claims are not fully supported by the provided context."
+      },
+      "judge_composite": 3.6666666666666665
+    },
+    {
+      "query": "Which method and fields are required to add a permission to a file in the Google Drive API?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 6128.674,
+        "index_load_ms": 0.462,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 21.132,
+        "generation": 6106.958,
+        "retrieval_ms": {
+          "total": 21.132,
+          "vector_search_ms": 21.128,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 6106.958,
+          "prompt_build_ms": 0.034,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3245
+        }
+      },
+      "judge": {
+        "answer_relevance": 4,
+        "faithfulness": 2,
+        "correctness": 2,
+        "rationale": "The answer gives the likely method and fields but admits the context does not specify them; however, it makes claims not supported by the provided context, which does not mention 'permissions.create' or required fields."
+      },
+      "judge_composite": 2.6666666666666665
+    },
+    {
+      "query": "Customer email user@example.com appeared in S3 logs; what IAM and S3 access controls minimize exposure?",
+      "retrieval_k": 10,
+      "top_k": 5,
+      "is_mock_answer": false,
+      "num_context_chunks": 5,
+      "latency_ms": {
+        "total": 4542.183,
+        "index_load_ms": 0.417,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 245.641,
+        "generation": 4296.04,
+        "retrieval_ms": {
+          "total": 245.641,
+          "vector_search_ms": 245.638,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 4296.04,
+          "prompt_build_ms": 0.047,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 5,
+          "prompt_chars": 3226
+        }
+      },
+      "judge": {
+        "answer_relevance": 3,
+        "faithfulness": 2,
+        "correctness": 2,
+        "rationale": "The answer gives general best practices for IAM and S3 access controls, but the context does not provide any information about IAM, S3 access controls, or logging practices; only Context 3 briefly mentions S3 virtual hosting, which is referenced, but the rest is unsupported."
+      },
+      "judge_composite": 2.3333333333333335
+    },
+    {
+      "query": "What do the AutoPlacement and Quantity parameters mean in the EC2 AllocateHosts API?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 2314.958,
+        "index_load_ms": 0.516,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 175.998,
+        "generation": 2138.333,
+        "retrieval_ms": {
+          "total": 175.998,
+          "vector_search_ms": 175.992,
+          "profile_postprocess_ms": 0.006,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2138.333,
+          "prompt_build_ms": 0.071,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4725
+        }
+      },
+      "judge": {
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer correctly states that the context does not provide information about the parameters and avoids unsupported claims, but includes general knowledge not present in the context."
+      },
+      "judge_composite": 4.666666666666667
+    },
+    {
+      "query": "What is the recommended way to attach an IAM role to an EC2 workload according to AWS documentation?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 2345.679,
+        "index_load_ms": 0.293,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 19.927,
+        "generation": 2325.375,
+        "retrieval_ms": {
+          "total": 19.927,
+          "vector_search_ms": 19.921,
+          "profile_postprocess_ms": 0.006,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2325.375,
+          "prompt_build_ms": 0.062,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4836
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately summarizes the recommended methods for attaching an IAM role to EC2 workloads as described in the context, including both new and existing instances and the required policies."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "How does AWS documentation describe the difference between S3 bucket policies and IAM policies?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 2159.868,
+        "index_load_ms": 0.562,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 56.908,
+        "generation": 2102.298,
+        "retrieval_ms": {
+          "total": 56.908,
+          "vector_search_ms": 56.901,
+          "profile_postprocess_ms": 0.007,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2102.298,
+          "prompt_build_ms": 0.071,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4066
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 5,
+        "rationale": "The answer accurately describes the difference between S3 bucket policies (resource-based) and IAM policies (identity-based) as supported by the context, but some details (like attaching IAM policies to groups) are not explicitly stated in the provided context."
+      },
+      "judge_composite": 4.666666666666667
+    },
+    {
+      "query": "What limits or cautions apply when setting environment variables on AWS Lambda functions?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 2688.779,
+        "index_load_ms": 0.313,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 156.05,
+        "generation": 2532.366,
+        "retrieval_ms": {
+          "total": 156.05,
+          "vector_search_ms": 156.046,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2532.366,
+          "prompt_build_ms": 0.038,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4591
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately summarizes all key cautions and limits from the context, including security recommendations, literal string handling, read-only access, and encryption details, without introducing unsupported claims."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "What is the difference between customer managed keys and AWS managed keys in KMS?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 3065.948,
+        "index_load_ms": 0.463,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 23.122,
+        "generation": 3042.307,
+        "retrieval_ms": {
+          "total": 23.122,
+          "vector_search_ms": 23.119,
+          "profile_postprocess_ms": 0.002,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3042.307,
+          "prompt_build_ms": 0.039,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4647
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "What is the basic workflow for defining and running a multi-container app with Docker Compose?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 2894.571,
+        "index_load_ms": 0.209,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 31.379,
+        "generation": 2862.944,
+        "retrieval_ms": {
+          "total": 31.379,
+          "vector_search_ms": 31.376,
+          "profile_postprocess_ms": 0.002,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2862.944,
+          "prompt_build_ms": 0.03,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4569
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer outlines a plausible workflow for Docker Compose, but the provided context does not explicitly support the detailed steps or commands mentioned, nor does it confirm the specifics about the Compose file or CLI usage."
+      },
+      "judge_composite": 3.6666666666666665
+    },
+    {
+      "query": "Why use multi-stage builds in a Dockerfile according to Docker documentation?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 2111.821,
+        "index_load_ms": 0.46,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 40.745,
+        "generation": 2070.557,
+        "retrieval_ms": {
+          "total": 40.745,
+          "vector_search_ms": 40.741,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2070.557,
+          "prompt_build_ms": 0.043,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4504
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately summarizes the reasons for using multi-stage builds as described in the context, including reducing image size, minimizing attack surface, separating build and runtime environments, and benefits for both compiled and interpreted languages."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "How do you search files and folders with the Google Drive API files.list method and query syntax?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 4841.586,
+        "index_load_ms": 0.292,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 28.92,
+        "generation": 4812.258,
+        "retrieval_ms": {
+          "total": 28.92,
+          "vector_search_ms": 28.912,
+          "profile_postprocess_ms": 0.008,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 4812.258,
+          "prompt_build_ms": 0.096,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4489
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 4,
+        "rationale": "The answer correctly explains using files.list and query syntax to search files and folders, but details like specific query parameter names or example queries are not explicitly supported in the provided context."
+      },
+      "judge_composite": 4.333333333333333
+    },
+    {
+      "query": "Which method and fields are required to add a permission to a file in the Google Drive API?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 2955.609,
+        "index_load_ms": 0.442,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 30.308,
+        "generation": 2924.811,
+        "retrieval_ms": {
+          "total": 30.308,
+          "vector_search_ms": 30.305,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2924.811,
+          "prompt_build_ms": 0.028,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4485
+        }
+      },
+      "judge": {
+        "answer_relevance": 4,
+        "faithfulness": 2,
+        "correctness": 3,
+        "rationale": "The answer is relevant and likely correct, but the provided context does not mention the 'permissions.create' method or required fields, so most details are unsupported by the context."
+      },
+      "judge_composite": 3
+    },
+    {
+      "query": "Customer email user@example.com appeared in S3 logs; what IAM and S3 access controls minimize exposure?",
+      "retrieval_k": 14,
+      "top_k": 7,
+      "is_mock_answer": false,
+      "num_context_chunks": 7,
+      "latency_ms": {
+        "total": 5182.966,
+        "index_load_ms": 0.427,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 19.145,
+        "generation": 5163.355,
+        "retrieval_ms": {
+          "total": 19.145,
+          "vector_search_ms": 19.142,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 5163.355,
+          "prompt_build_ms": 0.026,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 7,
+          "prompt_chars": 4528
+        }
+      },
+      "judge": {
+        "answer_relevance": 4,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer is generally relevant and gives reasonable security recommendations, but only the use of IAM conditions (Context 6) and mention of S3 Access Grants (Context 7) are supported by the context; other suggestions (encryption, logging, masking) are not present in the provided context."
+      },
+      "judge_composite": 3.3333333333333335
+    },
+    {
+      "query": "What do the AutoPlacement and Quantity parameters mean in the EC2 AllocateHosts API?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 1964.977,
+        "index_load_ms": 0.439,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 87.879,
+        "generation": 1876.623,
+        "retrieval_ms": {
+          "total": 87.879,
+          "vector_search_ms": 87.876,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1876.623,
+          "prompt_build_ms": 0.025,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 6707
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 4,
+        "rationale": "The answer correctly states that the context does not provide information about AutoPlacement and Quantity, but then adds general definitions not supported by the context, which is unfaithful and should be penalized."
+      },
+      "judge_composite": 4.333333333333333
+    },
+    {
+      "query": "What is the recommended way to attach an IAM role to an EC2 workload according to AWS documentation?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 3324.756,
+        "index_load_ms": 0.752,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 19.414,
+        "generation": 3304.529,
+        "retrieval_ms": {
+          "total": 19.414,
+          "vector_search_ms": 19.411,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3304.529,
+          "prompt_build_ms": 0.033,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 6592
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately summarizes the recommended steps from the context, including attaching the IAM role during or after launch and ensuring required policies are attached."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "How does AWS documentation describe the difference between S3 bucket policies and IAM policies?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 3139.629,
+        "index_load_ms": 0.486,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 47.475,
+        "generation": 3091.582,
+        "retrieval_ms": {
+          "total": 47.475,
+          "vector_search_ms": 47.471,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3091.582,
+          "prompt_build_ms": 0.056,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 5710
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 4,
+        "rationale": "The answer accurately distinguishes S3 bucket policies as resource-based and IAM policies as identity-based, and notes both are used for access control, which is supported by the context; however, the claim that both are 'types of resource-based policies' is incorrect—only bucket policies are resour"
+      },
+      "judge_composite": 4.333333333333333
+    },
+    {
+      "query": "What limits or cautions apply when setting environment variables on AWS Lambda functions?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 3328.971,
+        "index_load_ms": 0.276,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 118.168,
+        "generation": 3210.42,
+        "retrieval_ms": {
+          "total": 118.168,
+          "vector_search_ms": 118.162,
+          "profile_postprocess_ms": 0.006,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3210.42,
+          "prompt_build_ms": 0.072,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 6474
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 4,
+        "rationale": "The answer covers most key limits and cautions from the context, but includes a minor unsupported claim about reserved words for keys and plaintext exposure outside Lambda, which is not directly stated in the provided context."
+      },
+      "judge_composite": 4.333333333333333
+    },
+    {
+      "query": "What is the difference between customer managed keys and AWS managed keys in KMS?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 3787.18,
+        "index_load_ms": 0.506,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 169.859,
+        "generation": 3616.748,
+        "retrieval_ms": {
+          "total": 169.859,
+          "vector_search_ms": 169.855,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3616.748,
+          "prompt_build_ms": 0.029,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 6553
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims directly supported by the provided context."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "What is the basic workflow for defining and running a multi-container app with Docker Compose?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 3302.736,
+        "index_load_ms": 0.557,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 97.274,
+        "generation": 3204.841,
+        "retrieval_ms": {
+          "total": 97.274,
+          "vector_search_ms": 97.27,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3204.841,
+          "prompt_build_ms": 0.04,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 6430
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 3,
+        "correctness": 4,
+        "rationale": "The answer is relevant and mostly correct, but the context does not explicitly mention the docker-compose.yml file, the specific commands (up/down), or the detailed workflow steps, so some details are not directly supported by the provided context."
+      },
+      "judge_composite": 4
+    },
+    {
+      "query": "Why use multi-stage builds in a Dockerfile according to Docker documentation?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 2100.593,
+        "index_load_ms": 0.543,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 86.618,
+        "generation": 2013.375,
+        "retrieval_ms": {
+          "total": 86.618,
+          "vector_search_ms": 86.615,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2013.375,
+          "prompt_build_ms": 0.035,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 6386
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately summarizes the reasons for using multi-stage builds as described in the context, including reducing image size, improving security, separating build and runtime environments, and optimizing images for deployment."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "How do you search files and folders with the Google Drive API files.list method and query syntax?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 4966.273,
+        "index_load_ms": 0.402,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 27.155,
+        "generation": 4938.672,
+        "retrieval_ms": {
+          "total": 27.155,
+          "vector_search_ms": 27.152,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 4938.672,
+          "prompt_build_ms": 0.028,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 6368
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer is relevant and generally correct about using files.list and query syntax, but specific details like example queries and the 'q' parameter are not explicitly supported by the provided context, so faithfulness and correctness are penalized."
+      },
+      "judge_composite": 3.6666666666666665
+    },
+    {
+      "query": "Which method and fields are required to add a permission to a file in the Google Drive API?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 2962.813,
+        "index_load_ms": 0.374,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 20.817,
+        "generation": 2941.566,
+        "retrieval_ms": {
+          "total": 20.817,
+          "vector_search_ms": 20.813,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2941.566,
+          "prompt_build_ms": 0.039,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 6311
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "Customer email user@example.com appeared in S3 logs; what IAM and S3 access controls minimize exposure?",
+      "retrieval_k": 20,
+      "top_k": 10,
+      "is_mock_answer": false,
+      "num_context_chunks": 10,
+      "latency_ms": {
+        "total": 4462.52,
+        "index_load_ms": 0.411,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 17.016,
+        "generation": 4445.032,
+        "retrieval_ms": {
+          "total": 17.016,
+          "vector_search_ms": 17.013,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 4445.032,
+          "prompt_build_ms": 0.03,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 10,
+          "prompt_chars": 6475
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What do the AutoPlacement and Quantity parameters mean in the EC2 AllocateHosts API?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 1337.71,
+        "index_load_ms": 0.615,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 115.153,
+        "generation": 1221.88,
+        "retrieval_ms": {
+          "total": 115.153,
+          "vector_search_ms": 115.149,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1221.88,
+          "prompt_build_ms": 0.029,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 8025
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What is the recommended way to attach an IAM role to an EC2 workload according to AWS documentation?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 2680.808,
+        "index_load_ms": 0.386,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 26.597,
+        "generation": 2653.762,
+        "retrieval_ms": {
+          "total": 26.597,
+          "vector_search_ms": 26.592,
+          "profile_postprocess_ms": 0.005,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2653.762,
+          "prompt_build_ms": 0.05,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 7901
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "How does AWS documentation describe the difference between S3 bucket policies and IAM policies?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 2806.026,
+        "index_load_ms": 0.362,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 31.171,
+        "generation": 2774.395,
+        "retrieval_ms": {
+          "total": 31.171,
+          "vector_search_ms": 31.166,
+          "profile_postprocess_ms": 0.005,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2774.395,
+          "prompt_build_ms": 0.052,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 7040
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What limits or cautions apply when setting environment variables on AWS Lambda functions?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 2429.355,
+        "index_load_ms": 0.5,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 302.224,
+        "generation": 2126.532,
+        "retrieval_ms": {
+          "total": 302.224,
+          "vector_search_ms": 302.22,
+          "profile_postprocess_ms": 0.005,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2126.532,
+          "prompt_build_ms": 0.08,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 7403
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What is the difference between customer managed keys and AWS managed keys in KMS?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 6327.404,
+        "index_load_ms": 0.765,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 21.573,
+        "generation": 6304.987,
+        "retrieval_ms": {
+          "total": 21.573,
+          "vector_search_ms": 21.569,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 6304.987,
+          "prompt_build_ms": 0.024,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 7850
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What is the basic workflow for defining and running a multi-container app with Docker Compose?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 3138.255,
+        "index_load_ms": 0.609,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 54.176,
+        "generation": 3083.413,
+        "retrieval_ms": {
+          "total": 54.176,
+          "vector_search_ms": 54.173,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3083.413,
+          "prompt_build_ms": 0.031,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 7647
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer outlines a plausible workflow and mentions the Compose file and 'docker compose up', but the provided context does not explicitly describe these workflow steps or commands, so some details are not directly supported."
+      },
+      "judge_composite": 3.6666666666666665
+    },
+    {
+      "query": "Why use multi-stage builds in a Dockerfile according to Docker documentation?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 1539.568,
+        "index_load_ms": 0.415,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 14.969,
+        "generation": 1524.123,
+        "retrieval_ms": {
+          "total": 14.969,
+          "vector_search_ms": 14.965,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1524.123,
+          "prompt_build_ms": 0.035,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 7501
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5,
+        "rationale": "The answer accurately summarizes the reasons for using multi-stage builds as described in the context, including reducing image size, improving security, separating build and runtime environments, and applicability to various languages."
+      },
+      "judge_composite": 5
+    },
+    {
+      "query": "How do you search files and folders with the Google Drive API files.list method and query syntax?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 5363.779,
+        "index_load_ms": 0.455,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 16.435,
+        "generation": 5346.839,
+        "retrieval_ms": {
+          "total": 16.435,
+          "vector_search_ms": 16.432,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 5346.839,
+          "prompt_build_ms": 0.035,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 7622
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer correctly states that files.list is used to search files and folders and mentions query syntax, but details about the query syntax and example queries are not supported by the provided context."
+      },
+      "judge_composite": 3.6666666666666665
+    },
+    {
+      "query": "Which method and fields are required to add a permission to a file in the Google Drive API?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 3369.368,
+        "index_load_ms": 0.472,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 16.277,
+        "generation": 3352.572,
+        "retrieval_ms": {
+          "total": 16.277,
+          "vector_search_ms": 16.273,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3352.572,
+          "prompt_build_ms": 0.031,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 7573
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 4,
+        "rationale": "The answer correctly identifies the method (permissions.create) and the need for file ID and permission details, but the context does not fully confirm the required fields (role, type, emailAddress), so some details are inferred rather than strictly supported."
+      },
+      "judge_composite": 4.333333333333333
+    },
+    {
+      "query": "Customer email user@example.com appeared in S3 logs; what IAM and S3 access controls minimize exposure?",
+      "retrieval_k": 25,
+      "top_k": 12,
+      "is_mock_answer": false,
+      "num_context_chunks": 12,
+      "latency_ms": {
+        "total": 5082.799,
+        "index_load_ms": 0.438,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 24.507,
+        "generation": 5057.807,
+        "retrieval_ms": {
+          "total": 24.507,
+          "vector_search_ms": 24.504,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 5057.807,
+          "prompt_build_ms": 0.03,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 12,
+          "prompt_chars": 7775
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What do the AutoPlacement and Quantity parameters mean in the EC2 AllocateHosts API?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 1405.746,
+        "index_load_ms": 0.497,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 16.212,
+        "generation": 1388.973,
+        "retrieval_ms": {
+          "total": 16.212,
+          "vector_search_ms": 16.207,
+          "profile_postprocess_ms": 0.005,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1388.973,
+          "prompt_build_ms": 0.045,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 10007
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What is the recommended way to attach an IAM role to an EC2 workload according to AWS documentation?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 3222.54,
+        "index_load_ms": 0.897,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 17.045,
+        "generation": 3204.54,
+        "retrieval_ms": {
+          "total": 17.045,
+          "vector_search_ms": 17.041,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3204.54,
+          "prompt_build_ms": 0.033,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 9813
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "How does AWS documentation describe the difference between S3 bucket policies and IAM policies?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 2634.823,
+        "index_load_ms": 0.621,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 16.98,
+        "generation": 2617.164,
+        "retrieval_ms": {
+          "total": 16.98,
+          "vector_search_ms": 16.968,
+          "profile_postprocess_ms": 0.012,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2617.164,
+          "prompt_build_ms": 0.037,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 8989
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What limits or cautions apply when setting environment variables on AWS Lambda functions?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 2224.54,
+        "index_load_ms": 0.434,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 15.125,
+        "generation": 2208.925,
+        "retrieval_ms": {
+          "total": 15.125,
+          "vector_search_ms": 15.121,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2208.925,
+          "prompt_build_ms": 0.037,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 9327
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What is the difference between customer managed keys and AWS managed keys in KMS?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 5590.404,
+        "index_load_ms": 0.378,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 15.708,
+        "generation": 5574.255,
+        "retrieval_ms": {
+          "total": 15.708,
+          "vector_search_ms": 15.703,
+          "profile_postprocess_ms": 0.005,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 5574.255,
+          "prompt_build_ms": 0.041,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 9774
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What is the basic workflow for defining and running a multi-container app with Docker Compose?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 4230.137,
+        "index_load_ms": 0.573,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 62.421,
+        "generation": 4167.093,
+        "retrieval_ms": {
+          "total": 62.421,
+          "vector_search_ms": 62.418,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 4167.093,
+          "prompt_build_ms": 0.026,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 9515
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "Why use multi-stage builds in a Dockerfile according to Docker documentation?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 1509.047,
+        "index_load_ms": 0.376,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 20.214,
+        "generation": 1488.411,
+        "retrieval_ms": {
+          "total": 20.214,
+          "vector_search_ms": 20.21,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1488.411,
+          "prompt_build_ms": 0.033,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 9315
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "How do you search files and folders with the Google Drive API files.list method and query syntax?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 3990.651,
+        "index_load_ms": 0.394,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 34.126,
+        "generation": 3956.053,
+        "retrieval_ms": {
+          "total": 34.126,
+          "vector_search_ms": 34.122,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3956.053,
+          "prompt_build_ms": 0.063,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 9477
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "Which method and fields are required to add a permission to a file in the Google Drive API?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 2808.332,
+        "index_load_ms": 0.616,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 21.218,
+        "generation": 2786.442,
+        "retrieval_ms": {
+          "total": 21.218,
+          "vector_search_ms": 21.213,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2786.442,
+          "prompt_build_ms": 0.041,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 9446
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "Customer email user@example.com appeared in S3 logs; what IAM and S3 access controls minimize exposure?",
+      "retrieval_k": 30,
+      "top_k": 15,
+      "is_mock_answer": false,
+      "num_context_chunks": 15,
+      "latency_ms": {
+        "total": 5966.858,
+        "index_load_ms": 0.507,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 17.218,
+        "generation": 5949.074,
+        "retrieval_ms": {
+          "total": 17.218,
+          "vector_search_ms": 17.214,
+          "profile_postprocess_ms": 0.005,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 5949.074,
+          "prompt_build_ms": 0.037,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 15,
+          "prompt_chars": 9714
+        }
+      },
+      "judge": {
+        "answer_relevance": 4,
+        "faithfulness": 3,
+        "correctness": 3,
+        "rationale": "The answer gives generally correct IAM and S3 access control recommendations and references relevant context (e.g., denying access based on network origin, S3 Access Grants), but some claims (like monitoring with CloudTrail, encryption/masking logs, and least privilege) are not directly supported by"
+      },
+      "judge_composite": 3.3333333333333335
+    },
+    {
+      "query": "What do the AutoPlacement and Quantity parameters mean in the EC2 AllocateHosts API?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 1413.334,
+        "index_load_ms": 0.425,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 27.717,
+        "generation": 1385.106,
+        "retrieval_ms": {
+          "total": 27.717,
+          "vector_search_ms": 27.71,
+          "profile_postprocess_ms": 0.007,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1385.106,
+          "prompt_build_ms": 0.068,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 13263
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What is the recommended way to attach an IAM role to an EC2 workload according to AWS documentation?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 4483.154,
+        "index_load_ms": 0.642,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 16.364,
+        "generation": 4466.055,
+        "retrieval_ms": {
+          "total": 16.364,
+          "vector_search_ms": 16.359,
+          "profile_postprocess_ms": 0.005,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 4466.055,
+          "prompt_build_ms": 0.059,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 13008
+        }
+      },
+      "judge": {
+        "answer_relevance": 5,
+        "faithfulness": 4,
+        "correctness": 4,
+        "rationale": "The answer accurately describes the recommended way to attach an IAM role to an EC2 instance, including both launch-time and post-launch attachment, and mentions required policies; however, the step about storing the CloudWatch agent configuration in Parameter Store, while present in the context, is"
+      },
+      "judge_composite": 4.333333333333333
+    },
+    {
+      "query": "How does AWS documentation describe the difference between S3 bucket policies and IAM policies?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 2205.327,
+        "index_load_ms": 0.367,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 15.8,
+        "generation": 2189.103,
+        "retrieval_ms": {
+          "total": 15.8,
+          "vector_search_ms": 15.796,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2189.103,
+          "prompt_build_ms": 0.043,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 12188
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What limits or cautions apply when setting environment variables on AWS Lambda functions?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 3154.695,
+        "index_load_ms": 0.662,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 22.561,
+        "generation": 3131.417,
+        "retrieval_ms": {
+          "total": 22.561,
+          "vector_search_ms": 22.557,
+          "profile_postprocess_ms": 0.004,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 3131.417,
+          "prompt_build_ms": 0.036,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 12565
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What is the difference between customer managed keys and AWS managed keys in KMS?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 5490.071,
+        "index_load_ms": 0.437,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 16.508,
+        "generation": 5473.045,
+        "retrieval_ms": {
+          "total": 16.508,
+          "vector_search_ms": 16.502,
+          "profile_postprocess_ms": 0.006,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 5473.045,
+          "prompt_build_ms": 0.059,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 12978
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "What is the basic workflow for defining and running a multi-container app with Docker Compose?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 2775.028,
+        "index_load_ms": 0.755,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 30.127,
+        "generation": 2743.962,
+        "retrieval_ms": {
+          "total": 30.127,
+          "vector_search_ms": 30.122,
+          "profile_postprocess_ms": 0.005,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 2743.962,
+          "prompt_build_ms": 0.15,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 12644
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "Why use multi-stage builds in a Dockerfile according to Docker documentation?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 1750.049,
+        "index_load_ms": 0.37,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 18.008,
+        "generation": 1731.622,
+        "retrieval_ms": {
+          "total": 18.008,
+          "vector_search_ms": 18.005,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1731.622,
+          "prompt_build_ms": 0.035,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 12398
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "How do you search files and folders with the Google Drive API files.list method and query syntax?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 5691.956,
+        "index_load_ms": 0.522,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 27.692,
+        "generation": 5663.682,
+        "retrieval_ms": {
+          "total": 27.692,
+          "vector_search_ms": 27.689,
+          "profile_postprocess_ms": 0.003,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 5663.682,
+          "prompt_build_ms": 0.039,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 12635
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "Which method and fields are required to add a permission to a file in the Google Drive API?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 1809.473,
+        "index_load_ms": 0.534,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 26.285,
+        "generation": 1782.579,
+        "retrieval_ms": {
+          "total": 26.285,
+          "vector_search_ms": 26.279,
+          "profile_postprocess_ms": 0.006,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 1782.579,
+          "prompt_build_ms": 0.057,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 12638
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    },
+    {
+      "query": "Customer email user@example.com appeared in S3 logs; what IAM and S3 access controls minimize exposure?",
+      "retrieval_k": 40,
+      "top_k": 20,
+      "is_mock_answer": false,
+      "num_context_chunks": 20,
+      "latency_ms": {
+        "total": 7115.061,
+        "index_load_ms": 0.559,
+        "index_reload_ms": 0.0,
+        "external_sync_ms": 0.0,
+        "retrieval": 15.669,
+        "generation": 7098.754,
+        "retrieval_ms": {
+          "total": 15.669,
+          "vector_search_ms": 15.664,
+          "profile_postprocess_ms": 0.005,
+          "privacy_context_mask_ms": 0.0,
+          "privacy_query_mask_ms": 0.0,
+          "privacy_tokenize_ms": 0.0
+        },
+        "generation_ms": {
+          "llm_request_ms": 7098.754,
+          "prompt_build_ms": 0.046,
+          "answer_postprocess_ms": 0.0,
+          "privacy_answer_mask_ms": 0.0,
+          "privacy_detokenize_ms": 0.0,
+          "chunks_sent_to_llm": 20,
+          "prompt_chars": 12985
+        }
+      },
+      "judge": {
+        "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      },
+      "judge_composite": null
+    }
+  ]
+}

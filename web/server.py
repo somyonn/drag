@@ -19,8 +19,8 @@ from rag.indexing.index import migrate_numpy_index_to_faiss
 from rag.profiles.query import (
     DEFAULT_PROFILES_PATH,
     OFFICIAL_INDEX_DIR,
-    PROFILE_LABELS,
-    PROFILE_NAMES,
+    POLICY_LABELS,
+    UI_POLICIES,
     load_profiles,
     run_profile_query,
 )
@@ -59,15 +59,39 @@ async def _static_no_cache(request, call_next):
 
 class QueryRequest(BaseModel):
     query: str = Field(..., min_length=1, max_length=8000)
-    mode: Literal["domain", "baseline"] = "domain"
-    profile: str = "freshness_accuracy"
-    top_k: int | None = Field(default=None, ge=1, le=20)
-    retrieval_k: int | None = Field(default=None, ge=1, le=50)
+    policy: Literal["baseline", "low_latency", "privacy"] = "baseline"
+    pseudonymization_mode: Literal["redaction", "vault", "fpe"] | None = None
 
 
 def _index_ready(index_dir: str | Path) -> bool:
     p = Path(index_dir)
     return (p / "meta.json").exists() and (p / "chunks.json").exists()
+
+
+def _policy_config(profiles: dict[str, Any], policy: str) -> dict[str, Any]:
+    if policy == "baseline":
+        cfg = profiles.get("baseline", {})
+        return {
+            "id": "baseline",
+            "label": POLICY_LABELS["baseline"],
+            "retrieval_k": cfg.get("retrieval_k"),
+            "top_k": cfg.get("top_k"),
+            "rerank": cfg.get("rerank", "mmr"),
+            "policy": cfg.get("policy", []),
+            "index_ready": _index_ready(OFFICIAL_INDEX),
+        }
+    cfg = profiles[policy]
+    return {
+        "id": policy,
+        "label": POLICY_LABELS[policy],
+        "retrieval_k": cfg.get("retrieval_k"),
+        "top_k": cfg.get("top_k"),
+        "rerank": cfg.get("rerank", "none"),
+        "policy": cfg.get("policy", []),
+        "pseudonymization_mode": cfg.get("pseudonymization_mode"),
+        "pseudonymization_modes_available": cfg.get("pseudonymization_modes_available", []),
+        "index_ready": _index_ready(OFFICIAL_INDEX),
+    }
 
 
 @app.get("/")
@@ -93,19 +117,7 @@ def config() -> dict[str, Any]:
         "index_dir": OFFICIAL_INDEX_DIR,
         "corpus": ["aws", "docker", "google_drive"],
         "llm_mode": "auto",
-        "profiles": [
-            {
-                "id": name,
-                "label": PROFILE_LABELS.get(name, name),
-                "top_k": profiles[name].get("top_k"),
-                "retrieval_k": profiles[name].get("retrieval_k"),
-                "policy": profiles[name].get("policy", []),
-                "index_ready": _index_ready(OFFICIAL_INDEX),
-            }
-            for name in PROFILE_NAMES
-            if name in profiles
-        ],
-        "modes": ["domain", "baseline"],
+        "policies": [_policy_config(profiles, name) for name in UI_POLICIES],
     }
 
 
@@ -125,38 +137,37 @@ def run_query(body: QueryRequest) -> dict[str, Any]:
         )
 
     try:
-        if body.mode == "baseline":
+        profiles = load_profiles(ROOT / DEFAULT_PROFILES_PATH)
+
+        if body.policy == "baseline":
             result = query_pipeline(
                 query=q,
                 index_dir=OFFICIAL_INDEX_DIR,
-                top_k=body.top_k or 3,
-                retrieval_k=body.retrieval_k,
                 log_path=ROOT / "runs/logs.jsonl",
                 llm_client=_LLM,
+                profiles=profiles,
             )
             return {
-                "mode": "baseline",
+                "policy": "baseline",
                 "llm_mode_requested": "auto",
                 "index_dir": OFFICIAL_INDEX_DIR,
                 **result,
             }
 
-        if body.profile not in PROFILE_NAMES:
-            raise HTTPException(status_code=400, detail=f"Unknown profile: {body.profile}")
+        if body.policy not in ("low_latency", "privacy"):
+            raise HTTPException(status_code=400, detail=f"Unknown policy: {body.policy}")
 
-        profiles = load_profiles(ROOT / DEFAULT_PROFILES_PATH)
         result = run_profile_query(
             query=q,
-            profile_name=body.profile,
+            profile_name=body.policy,
             profiles=profiles,
             llm_name="auto",
             log_path=ROOT / "runs/domain_logs.jsonl",
             skip_external_sync=True,
-            top_k=body.top_k,
-            retrieval_k=body.retrieval_k,
+            pseudonymization_mode=body.pseudonymization_mode,
         )
         return {
-            "mode": "domain",
+            "policy": body.policy,
             "llm_mode_requested": "auto",
             "index_dir": OFFICIAL_INDEX_DIR,
             **result,

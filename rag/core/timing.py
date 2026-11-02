@@ -17,6 +17,8 @@ def build_latency_payload(
     profile_postprocess_ms: float = 0.0,
     privacy_context_mask_ms: float = 0.0,
     privacy_query_mask_ms: float = 0.0,
+    privacy_tokenize_ms: float = 0.0,
+    privacy_detokenize_ms: float = 0.0,
     prompt_build_ms: float = 0.0,
     llm_request_ms: float = 0.0,
     answer_postprocess_ms: float = 0.0,
@@ -24,11 +26,11 @@ def build_latency_payload(
     chunks_sent_to_llm: int = 0,
     prompt_chars: int = 0,
 ) -> dict[str, Any]:
+    # privacy_tokenize_ms is the sum of context + query tokenize; do not double-count.
     retrieval_total_ms = (
         vector_search_ms
         + profile_postprocess_ms
-        + privacy_context_mask_ms
-        + privacy_query_mask_ms
+        + (privacy_tokenize_ms or (privacy_context_mask_ms + privacy_query_mask_ms))
     )
     return {
         "total": round_ms(total_ms),
@@ -43,12 +45,14 @@ def build_latency_payload(
             "profile_postprocess_ms": round_ms(profile_postprocess_ms),
             "privacy_context_mask_ms": round_ms(privacy_context_mask_ms),
             "privacy_query_mask_ms": round_ms(privacy_query_mask_ms),
+            "privacy_tokenize_ms": round_ms(privacy_tokenize_ms),
         },
         "generation_ms": {
             "llm_request_ms": round_ms(llm_request_ms),
             "prompt_build_ms": round_ms(prompt_build_ms),
             "answer_postprocess_ms": round_ms(answer_postprocess_ms),
             "privacy_answer_mask_ms": round_ms(privacy_answer_mask_ms),
+            "privacy_detokenize_ms": round_ms(privacy_detokenize_ms),
             "chunks_sent_to_llm": chunks_sent_to_llm,
             "prompt_chars": prompt_chars,
         },

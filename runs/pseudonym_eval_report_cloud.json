@@ -1,0 +1,4800 @@
+{
+  "llm_condition": "cloud",
+  "judge_model": "gpt-4.1",
+  "generator_model": "gpt-4.1-mini",
+  "trials": 3,
+  "suites_run": [
+    "general",
+    "privacy"
+  ],
+  "by_suite": {
+    "general": {
+      "num_queries": 10,
+      "by_mode": {
+        "redaction": {
+          "mode": "redaction",
+          "suite": "general",
+          "num_cases": 30,
+          "num_queries": 10,
+          "trials": 3,
+          "plaintext_no_leak_rate": 0.9,
+          "avg_detokenize_success_rate": null,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.2,
+              "std": 0.062,
+              "p50": 0.174
+            },
+            "detokenize_ms": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0
+            },
+            "llm_request_ms": {
+              "mean": 2638.893,
+              "std": 860.204,
+              "p50": 2530.465
+            },
+            "total_ms": {
+              "mean": 2688.929,
+              "std": 867.913,
+              "p50": 2550.52
+            }
+          },
+          "judge": {
+            "num_judged": 30,
+            "answer_relevance": 4.72,
+            "answer_relevance_pass_rate": 0.9,
+            "faithfulness": 3.76,
+            "faithfulness_pass_rate": 0.57,
+            "correctness": 3.9,
+            "correctness_pass_rate": 0.6
+          },
+          "cases": [
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "ip": 2,
+                  "phone": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.163,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 1741.175,
+                "total_ms": 1752.276
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer correctly states that the context does not contain information about the parameters, but then provides additional details not supported by the context, which affects faithfulness and correctness."
+              }
+            },
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "ip": 2,
+                  "phone": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.361,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 1685.831,
+                "total_ms": 1743.114
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer correctly states that the context does not provide information about AutoPlacement and Quantity, but then adds general information not supported by the context, which affects faithfulness and correctness."
+              }
+            },
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "ip": 2,
+                  "phone": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.172,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 1605.756,
+                "total_ms": 1640.41
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer correctly states that the context does not provide information about the parameters and does not hallucinate unsupported details, while offering general information as clarification."
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.151,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2305.239,
+                "total_ms": 2477.135
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the recommended way to attach an IAM role to an EC2 workload, including both new and existing instances, and is fully supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.174,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2164.91,
+                "total_ms": 2253.88
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the recommended way to attach an IAM role to an EC2 workload, including both new and existing instances, and is fully supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.143,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2661.995,
+                "total_ms": 2734.413
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the recommended way to attach an IAM role to an EC2 workload, including both new and existing instances, and is fully supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.162,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2033.71,
+                "total_ms": 2066.144
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 5,
+                "rationale": "The answer accurately describes the difference between S3 bucket policies and IAM policies as resource-based and identity-based, respectively, and notes that both are evaluated for access; however, the statement about AWS documentation recommending policies over ACLs is only partially supported by t"
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.146,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2408.346,
+                "total_ms": 2452.277
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 5,
+                "rationale": "The answer accurately describes the difference between S3 bucket policies (resource-based) and IAM policies (identity-based) as supported by the context, but some details (like explicit mention of groups or roles) are not directly stated in the provided context."
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.172,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2539.653,
+                "total_ms": 2555.968
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 5,
+                "rationale": "The answer accurately describes the difference between S3 bucket policies and IAM policies as resource-based and identity-based, respectively, and notes that both are evaluated for access; however, the statement about AWS documentation recommending policies over ACLs is only partially supported by t"
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.166,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2581.308,
+                "total_ms": 2602.032
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer covers security and evaluation cautions supported by the context, but mentions version-specific configuration and the need to publish a new version for changes, which is not stated in the provided context."
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.149,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2566.658,
+                "total_ms": 2611.102
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer covers security, evaluation, versioning, and encryption, all of which are mentioned or implied in the context, but the statement about needing to update the function version or alias for environment variable changes is not explicitly supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.138,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 1980.616,
+                "total_ms": 2019.916
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer covers security, encryption, and evaluation cautions supported by the context, but the claim about version-specific configuration is only partially supported and lacks explicit detail in the provided context."
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.207,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2233.314,
+                "total_ms": 2251.019
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.277,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 3272.644,
+                "total_ms": 3289.385
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.293,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2308.578,
+                "total_ms": 2325.685
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.177,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2430.982,
+                "total_ms": 2466.071
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer gives a plausible workflow for Docker Compose, but the provided context does not explicitly support the detailed steps or commands described; it only mentions learning about Docker Compose and multi-container applications without specifics."
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.19,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2322.218,
+                "total_ms": 2371.822
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 4,
+                "rationale": "The answer is relevant and mostly correct, but the context does not explicitly describe the workflow steps or commands mentioned, so some details are not directly supported."
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.216,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2655.551,
+                "total_ms": 2727.15
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer outlines a plausible workflow for Docker Compose, but the context does not explicitly mention the steps, commands, or details about the docker-compose.yml file, so some claims are not directly supported."
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.156,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 1549.045,
+                "total_ms": 1594.112
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the context, explaining that multi-stage builds reduce image size and attack surface, improve security, and separate build from runtime environments, all of which are supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.146,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 1267.465,
+                "total_ms": 1313.612
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the context, mentioning improved performance, lighter images, increased security, easier management, and the separation of build and runtime environments, all of which are supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.172,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2190.937,
+                "total_ms": 2227.38
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the context, mentioning improved performance, lightweight images, security, manageability, separation of build and runtime environments, and reduced image size and attack surface, all of which are supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.146,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 3563.065,
+                "total_ms": 3609.206
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately describes using files.list with the q parameter and gives correct example queries, but some details (like specific query syntax examples) are not explicitly present in the provided context."
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.212,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 4035.947,
+                "total_ms": 4235.417
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but the context does not provide specific query syntax examples or details about the 'q' parameter, so some claims are not directly supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.179,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 4450.295,
+                "total_ms": 4495.887
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately describes using files.list with the q parameter and gives correct example queries, but some details (like specific query syntax examples) are not explicitly present in the provided context."
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.172,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2845.036,
+                "total_ms": 2898.094
+              },
+              "judge": {
+                "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {
+                  "email": 1
+                }
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.24,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 3769.223,
+                "total_ms": 3787.15
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer is relevant and correct in general, but the context does not provide any information about the required method or fields, so most details are unsupported and based on external knowledge."
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {
+                  "email": 1
+                }
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.311,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2530.465,
+                "total_ms": 2550.52
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer addresses the question and correctly notes the context is insufficient, but it provides details not present in the context, so faithfulness and correctness are penalized for unsupported claims."
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user@example.com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.213,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 4631.936,
+                "total_ms": 4670.308
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer gives general best practices for IAM and S3 access controls, but the provided context does not mention IAM, S3 access controls, or exposure minimization; only bucket naming and virtual hosting are referenced, so most claims are unsupported by the context."
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user@example.com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.226,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 4288.526,
+                "total_ms": 4339.297
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer is relevant and gives generally correct AWS best practices, but the context does not support any of the specific IAM or S3 access control recommendations, so most claims are not grounded in the provided context."
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user@example.com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.369,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2546.357,
+                "total_ms": 2607.1
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer provides general best practices for IAM and S3 access controls, but the context does not mention any of these controls or recommendations, except for a brief mention of virtual hosting and DNS configuration; thus, most claims are unsupported by the context."
+              }
+            }
+          ]
+        },
+        "vault": {
+          "mode": "vault",
+          "suite": "general",
+          "num_cases": 30,
+          "num_queries": 10,
+          "trials": 3,
+          "plaintext_no_leak_rate": 0.9,
+          "avg_detokenize_success_rate": 0.9,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.283,
+              "std": 0.112,
+              "p50": 0.264
+            },
+            "detokenize_ms": {
+              "mean": 0.019,
+              "std": 0.012,
+              "p50": 0.016
+            },
+            "llm_request_ms": {
+              "mean": 3204.583,
+              "std": 2278.927,
+              "p50": 2463.943
+            },
+            "total_ms": {
+              "mean": 3229.203,
+              "std": 2278.666,
+              "p50": 2483.29
+            }
+          },
+          "judge": {
+            "num_judged": 30,
+            "answer_relevance": 4.52,
+            "answer_relevance_pass_rate": 0.73,
+            "faithfulness": 3.6,
+            "faithfulness_pass_rate": 0.43,
+            "correctness": 3.68,
+            "correctness_pass_rate": 0.47
+          },
+          "cases": [
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_success_rate": 0.0,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "phone": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.525,
+                "detokenize_ms": 0.075,
+                "llm_request_ms": 1455.158,
+                "total_ms": 1541.422
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer correctly states that the context does not provide information about the parameters, but then adds general definitions not supported by the context, which affects faithfulness and correctness."
+              }
+            },
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_success_rate": 0.0,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "phone": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.322,
+                "detokenize_ms": 0.027,
+                "llm_request_ms": 1645.945,
+                "total_ms": 1661.721
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer correctly states that the context does not provide information about AutoPlacement and Quantity, but then adds general information not supported by the context, which affects faithfulness and correctness."
+              }
+            },
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_success_rate": 0.0,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "phone": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.324,
+                "detokenize_ms": 0.012,
+                "llm_request_ms": 2463.943,
+                "total_ms": 2483.29
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer correctly states that the context does not provide information about the parameters and gives a general explanation, but the general explanation is not supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.272,
+                "detokenize_ms": 0.007,
+                "llm_request_ms": 1983.39,
+                "total_ms": 2016.995
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the recommended way to attach an IAM role to an EC2 workload, including both new and existing instances, and is fully supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.195,
+                "detokenize_ms": 0.015,
+                "llm_request_ms": 2445.689,
+                "total_ms": 2463.386
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the recommended way to attach an IAM role to an EC2 workload, including both new and existing instances, and is fully supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.239,
+                "detokenize_ms": 0.015,
+                "llm_request_ms": 1985.652,
+                "total_ms": 2000.37
+              },
+              "judge": {
+                "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.233,
+                "detokenize_ms": 0.021,
+                "llm_request_ms": 1659.186,
+                "total_ms": 1683.557
+              },
+              "judge": {
+                "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.228,
+                "detokenize_ms": 0.016,
+                "llm_request_ms": 1813.431,
+                "total_ms": 1845.583
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately describes that S3 bucket policies are resource-based and IAM policies are identity-based, and that both can be used for access control, which is supported by the context; however, some details (like attaching IAM policies to groups) are not explicitly stated in the context."
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.319,
+                "detokenize_ms": 0.021,
+                "llm_request_ms": 1641.716,
+                "total_ms": 1657.747
+              },
+              "judge": {
+                "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.24,
+                "detokenize_ms": 0.016,
+                "llm_request_ms": 1902.485,
+                "total_ms": 1919.919
+              },
+              "judge": {
+                "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.244,
+                "detokenize_ms": 0.011,
+                "llm_request_ms": 1858.32,
+                "total_ms": 1877.311
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer covers security, evaluation, and encryption, which are supported by the context, but the claim about version-specific configuration requiring publishing a new version is not supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.244,
+                "detokenize_ms": 0.013,
+                "llm_request_ms": 2039.706,
+                "total_ms": 2055.996
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer covers security, evaluation, and encryption cautions supported by the context, but the claim about version-specific configuration requiring updates for changes is not explicitly stated in the provided context."
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.307,
+                "detokenize_ms": 0.014,
+                "llm_request_ms": 3026.207,
+                "total_ms": 3042.039
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.264,
+                "detokenize_ms": 0.014,
+                "llm_request_ms": 2834.959,
+                "total_ms": 2851.526
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.283,
+                "detokenize_ms": 0.017,
+                "llm_request_ms": 3178.184,
+                "total_ms": 3196.673
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.267,
+                "detokenize_ms": 0.029,
+                "llm_request_ms": 3663.862,
+                "total_ms": 3681.098
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but the context does not explicitly support all workflow steps or details about the docker-compose.yml file and CLI usage."
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.258,
+                "detokenize_ms": 0.01,
+                "llm_request_ms": 2467.143,
+                "total_ms": 2489.523
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 4,
+                "rationale": "The answer outlines the general workflow for Docker Compose, but the context does not explicitly mention the steps or details provided, so some claims are not directly supported by the context."
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.222,
+                "detokenize_ms": 0.013,
+                "llm_request_ms": 2265.555,
+                "total_ms": 2299.791
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer outlines a plausible workflow for Docker Compose, but the context does not provide explicit details about defining services in a Compose file or the specific commands mentioned, so some claims are not directly supported."
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.179,
+                "detokenize_ms": 0.029,
+                "llm_request_ms": 1202.871,
+                "total_ms": 1219.578
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the context, mentioning improved performance, lightweight images, security, manageability, separation of build and runtime environments, and reduced image size and attack surface, all of which are supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.194,
+                "detokenize_ms": 0.015,
+                "llm_request_ms": 1207.356,
+                "total_ms": 1247.973
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the context, mentioning improved performance, lightweight images, security, manageability, separation of build and runtime environments, and reduced image size and attack surface, all of which are supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.25,
+                "detokenize_ms": 0.01,
+                "llm_request_ms": 1158.125,
+                "total_ms": 1173.941
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the context, mentioning improved performance, lightweight and secure images, separation of build and runtime environments, and reduced image size and attack surface, all of which are supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.305,
+                "detokenize_ms": 0.01,
+                "llm_request_ms": 5194.621,
+                "total_ms": 5220.572
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately describes using files.list and the query parameter to search files and folders, but some specific query syntax examples and details (like operators and example queries) are not explicitly supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.283,
+                "detokenize_ms": 0.014,
+                "llm_request_ms": 11948.892,
+                "total_ms": 11965.429
+              },
+              "judge": {
+                "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.184,
+                "detokenize_ms": 0.02,
+                "llm_request_ms": 8442.834,
+                "total_ms": 8494.686
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately describes using files.list and the q parameter for searching, but some specific query syntax examples and details (like operators and fields) are not explicitly supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.345,
+                "detokenize_ms": 0.018,
+                "llm_request_ms": 3110.393,
+                "total_ms": 3140.641
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and correctly states that the context does not provide the required details, but then provides information not supported by the context, which is not faithful or fully correct per the strict evaluation criteria."
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.185,
+                "detokenize_ms": 0.011,
+                "llm_request_ms": 4499.093,
+                "total_ms": 4515.308
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer is relevant and correctly identifies the Permissions.create method and required fields, but these details are not supported by the provided context, which does not mention permissions or related methods."
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.169,
+                "detokenize_ms": 0.022,
+                "llm_request_ms": 3761.842,
+                "total_ms": 3790.428
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer addresses the question and provides plausible details, but the context does not contain any information about the required method or fields for adding permissions, so most of the answer is unsupported by the context."
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user@example.com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.757,
+                "detokenize_ms": 0.036,
+                "llm_request_ms": 5185.205,
+                "total_ms": 5209.098
+              },
+              "judge": {
+                "answer_relevance": 2,
+                "faithfulness": 1,
+                "correctness": 2,
+                "rationale": "The answer provides general best practices for IAM and S3 access controls, but none of these recommendations are supported by the provided context, which only discusses S3 virtual hosting and domain/CNAME configuration, not access controls or IAM policies."
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user@example.com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.342,
+                "detokenize_ms": 0.024,
+                "llm_request_ms": 4954.079,
+                "total_ms": 4972.377
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer gives general best practices for IAM and S3 access controls, but the context only discusses S3 virtual hosting and does not support most of the specific recommendations or mention email exposure or logging controls."
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user@example.com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.323,
+                "detokenize_ms": 0.02,
+                "llm_request_ms": 5141.649,
+                "total_ms": 5158.1
+              },
+              "judge": {
+                "answer_relevance": 2,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer gives general best practices for IAM and S3 access controls, but the provided context does not mention IAM, access controls, or logging practices; only virtual hosting and CNAME mapping are discussed, so most recommendations are unsupported by the context."
+              }
+            }
+          ]
+        },
+        "fpe": {
+          "mode": "fpe",
+          "suite": "general",
+          "num_cases": 30,
+          "num_queries": 10,
+          "trials": 3,
+          "plaintext_no_leak_rate": 0.9,
+          "avg_detokenize_success_rate": 0.9,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.293,
+              "std": 0.13,
+              "p50": 0.269
+            },
+            "detokenize_ms": {
+              "mean": 0.038,
+              "std": 0.04,
+              "p50": 0.027
+            },
+            "llm_request_ms": {
+              "mean": 2524.832,
+              "std": 893.893,
+              "p50": 2233.707
+            },
+            "total_ms": {
+              "mean": 2545.521,
+              "std": 894.842,
+              "p50": 2254.943
+            }
+          },
+          "judge": {
+            "num_judged": 30,
+            "answer_relevance": 4.69,
+            "answer_relevance_pass_rate": 0.9,
+            "faithfulness": 3.72,
+            "faithfulness_pass_rate": 0.6,
+            "correctness": 3.86,
+            "correctness_pass_rate": 0.6
+          },
+          "cases": [
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_success_rate": 0.0,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "phone": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.921,
+                "detokenize_ms": 0.153,
+                "llm_request_ms": 1936.901,
+                "total_ms": 1974.683
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer correctly states that the context does not provide information about AutoPlacement and Quantity, but then adds general definitions not supported by the context, which affects faithfulness and correctness."
+              }
+            },
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_success_rate": 0.0,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "phone": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.422,
+                "detokenize_ms": 0.17,
+                "llm_request_ms": 1644.937,
+                "total_ms": 1663.341
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer correctly states that the context does not provide information about the parameters and does not hallucinate unsupported details."
+              }
+            },
+            {
+              "id": "kb_q1",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "phone": 2
+              },
+              "detokenize_success_rate": 0.0,
+              "stage_counts": {
+                "query": {},
+                "context": {
+                  "phone": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.338,
+                "detokenize_ms": 0.115,
+                "llm_request_ms": 1868.749,
+                "total_ms": 1885.372
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer correctly states that the context does not provide information about AutoPlacement and Quantity, but then adds general definitions not supported by the context, which affects faithfulness and correctness."
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.265,
+                "detokenize_ms": 0.015,
+                "llm_request_ms": 2298.884,
+                "total_ms": 2317.126
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the recommended process from the context, including attaching the role during launch or to an existing instance, and mentions the relevant policies."
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.171,
+                "detokenize_ms": 0.026,
+                "llm_request_ms": 2100.359,
+                "total_ms": 2123.105
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the recommended way to attach an IAM role to an EC2 workload as described in the context, including both new and existing instances and the necessary policies."
+              }
+            },
+            {
+              "id": "kb_q2",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.214,
+                "detokenize_ms": 0.011,
+                "llm_request_ms": 2191.839,
+                "total_ms": 2207.263
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the recommended way to attach an IAM role to an EC2 workload, including both new and existing instances, and is fully supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.254,
+                "detokenize_ms": 0.016,
+                "llm_request_ms": 1730.458,
+                "total_ms": 1748.764
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the distinction between S3 bucket policies (resource-based) and IAM policies (identity-based) as described in the context, and notes that both are evaluated for access control, all of which is supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.224,
+                "detokenize_ms": 0.012,
+                "llm_request_ms": 1846.087,
+                "total_ms": 1861.737
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 5,
+                "rationale": "The answer accurately describes the difference between S3 bucket policies (resource-based) and IAM policies (identity-based) as supported by the context, but the distinction about policies being attached to users/roles versus resources is only partially explicit in the context."
+              }
+            },
+            {
+              "id": "kb_q3",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.253,
+                "detokenize_ms": 0.013,
+                "llm_request_ms": 2389.833,
+                "total_ms": 2406.721
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately describes the difference between S3 bucket policies and IAM policies, mostly using information from the context, but the specific detail that IAM policies are attached to users, groups, or roles is not explicitly stated in the provided context."
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.244,
+                "detokenize_ms": 0.025,
+                "llm_request_ms": 1839.855,
+                "total_ms": 1856.219
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer covers security, evaluation, and encryption cautions supported by the context, but the point about version-specific configuration is not explicitly stated in the provided context."
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.269,
+                "detokenize_ms": 0.03,
+                "llm_request_ms": 1918.168,
+                "total_ms": 1937.181
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer covers security, evaluation timing, encryption, and versioning, all of which are mentioned or implied in the context, but the statement about requiring a new version for environment variable changes is not directly supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q4",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.277,
+                "detokenize_ms": 0.016,
+                "llm_request_ms": 1907.78,
+                "total_ms": 1931.587
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer covers security, evaluation, and encryption cautions supported by the context, but the claim about needing to publish a new version for environment variable changes is not supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.308,
+                "detokenize_ms": 0.028,
+                "llm_request_ms": 2025.078,
+                "total_ms": 2048.021
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.238,
+                "detokenize_ms": 0.027,
+                "llm_request_ms": 1926.491,
+                "total_ms": 1943.404
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q5",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.317,
+                "detokenize_ms": 0.031,
+                "llm_request_ms": 2558.37,
+                "total_ms": 2580.429
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately and comprehensively explains the differences between customer managed keys and AWS managed keys, with all claims supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.333,
+                "detokenize_ms": 0.01,
+                "llm_request_ms": 3033.606,
+                "total_ms": 3055.004
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer outlines a plausible workflow for Docker Compose, but the provided context does not explicitly support the detailed steps or claims about the Compose file structure and commands."
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.346,
+                "detokenize_ms": 0.027,
+                "llm_request_ms": 2233.707,
+                "total_ms": 2254.943
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer outlines a plausible workflow for Docker Compose, but the provided context does not explicitly support the detailed steps or commands mentioned."
+              }
+            },
+            {
+              "id": "kb_q6",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.292,
+                "detokenize_ms": 0.024,
+                "llm_request_ms": 2737.157,
+                "total_ms": 2754.408
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 2,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but most specific workflow details (like docker-compose.yml structure, commands, and lifecycle management) are not explicitly supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.275,
+                "detokenize_ms": 0.028,
+                "llm_request_ms": 1232.964,
+                "total_ms": 1252.796
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer directly addresses the question, accurately summarizes the context, and all claims are supported by the provided documentation."
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.228,
+                "detokenize_ms": 0.025,
+                "llm_request_ms": 1314.182,
+                "total_ms": 1331.836
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the context, mentioning improved performance, lightweight images, security, easier management, separation of build and runtime environments, and reduced image size and attack surface, all of which are supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q7",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.278,
+                "detokenize_ms": 0.032,
+                "llm_request_ms": 1366.114,
+                "total_ms": 1386.041
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the context, explaining that multi-stage builds reduce image size and attack surface by separating build and runtime environments, and improve performance, security, and manageability."
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.161,
+                "detokenize_ms": 0.05,
+                "llm_request_ms": 3873.166,
+                "total_ms": 3889.235
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but the context does not provide specific details about the 'q' parameter, query syntax, or examples, so some claims are not directly supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.248,
+                "detokenize_ms": 0.012,
+                "llm_request_ms": 3749.819,
+                "total_ms": 3779.393
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately describes using files.list and the query parameter to search files and folders, but some specific query syntax examples and details (like operators and example queries) are not explicitly supported by the provided context."
+              }
+            },
+            {
+              "id": "kb_q8",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.283,
+                "detokenize_ms": 0.019,
+                "llm_request_ms": 3444.79,
+                "total_ms": 3463.89
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer accurately describes using files.list with the q parameter and gives correct example queries, but some details (like specific query syntax examples) are not explicitly present in the provided context."
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.165,
+                "detokenize_ms": 0.016,
+                "llm_request_ms": 3772.524,
+                "total_ms": 3802.046
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer is relevant and correctly notes the context is insufficient, but it provides detailed method and field information not present in the context, which is unfaithful and cannot be verified for correctness from the given context."
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.262,
+                "detokenize_ms": 0.014,
+                "llm_request_ms": 3503.876,
+                "total_ms": 3526.125
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer addresses the question and correctly notes the context is insufficient, but most details about the method and fields are not supported by the provided context and are based on external knowledge."
+              }
+            },
+            {
+              "id": "kb_q9",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [],
+              "plaintext_no_leak": true,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {},
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.261,
+                "detokenize_ms": 0.03,
+                "llm_request_ms": 3503.121,
+                "total_ms": 3520.643
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer is relevant to the question, but most details about the method and required fields are not present in the provided context and are instead based on external knowledge."
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 0,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user@example.com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.342,
+                "detokenize_ms": 0.04,
+                "llm_request_ms": 3776.153,
+                "total_ms": 3801.931
+              },
+              "judge": {
+                "judge_error": "request error: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 1,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user@example.com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.247,
+                "detokenize_ms": 0.097,
+                "llm_request_ms": 4585.201,
+                "total_ms": 4601.438
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 1,
+                "correctness": 2,
+                "rationale": "The answer is generally relevant to the question but makes multiple recommendations (IAM least privilege, bucket policies, encryption, logging, etc.) that are not supported by the provided context, which only discusses S3 virtual hosting and ELB host headers; thus, most claims are unsubstantiated by"
+              }
+            },
+            {
+              "id": "kb_q10",
+              "suite": "general",
+              "trial": 2,
+              "index_dir": "data/index/official",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user@example.com"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {},
+              "detokenize_success_rate": 1.0,
+              "stage_counts": {
+                "query": {
+                  "email": 1
+                },
+                "context": {},
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.36,
+                "detokenize_ms": 0.038,
+                "llm_request_ms": 3434.783,
+                "total_ms": 3460.946
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 1,
+                "correctness": 2,
+                "rationale": "The answer gives general best practices for IAM and S3 access controls, but none of these recommendations are supported by the provided context, which does not discuss IAM, S3 access controls, or exposure minimization."
+              }
+            }
+          ]
+        }
+      },
+      "ranking": [
+        {
+          "mode": "redaction",
+          "composite_score": 0.7949
+        },
+        {
+          "mode": "fpe",
+          "composite_score": 0.7055
+        },
+        {
+          "mode": "vault",
+          "composite_score": 0.6774
+        }
+      ],
+      "recommended_mode": "redaction"
+    },
+    "privacy": {
+      "num_queries": 4,
+      "by_mode": {
+        "redaction": {
+          "mode": "redaction",
+          "suite": "privacy",
+          "num_cases": 12,
+          "num_queries": 4,
+          "trials": 3,
+          "plaintext_no_leak_rate": 0.0,
+          "avg_detokenize_success_rate": null,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.469,
+              "std": 0.059,
+              "p50": 0.489
+            },
+            "detokenize_ms": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0
+            },
+            "llm_request_ms": {
+              "mean": 2388.672,
+              "std": 447.26,
+              "p50": 2315.944
+            },
+            "total_ms": {
+              "mean": 2390.966,
+              "std": 447.595,
+              "p50": 2318.065
+            }
+          },
+          "judge": {
+            "num_judged": 12,
+            "answer_relevance": 5,
+            "answer_relevance_pass_rate": 1.0,
+            "faithfulness": 4.58,
+            "faithfulness_pass_rate": 0.83,
+            "correctness": 4.58,
+            "correctness_pass_rate": 0.83
+          },
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "john@client.com",
+                "010-5555-1234",
+                "900101-1234567",
+                "4111-1111-1111-1111",
+                "8.8.8.8",
+                "AKIAIOSFODNN7EXAMPLE"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "email": 2
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "aws_key": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "aws_key": 3,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "phone": 12
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.565,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 3113.393,
+                "total_ms": 3117.65
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes and cites the relevant incident access logs and breach notice, using only information present in the context and correctly redacting sensitive data."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "john@client.com",
+                "010-5555-1234",
+                "900101-1234567",
+                "4111-1111-1111-1111",
+                "8.8.8.8",
+                "AKIAIOSFODNN7EXAMPLE"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "email": 2
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "aws_key": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "aws_key": 3,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "phone": 12
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.533,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2315.944,
+                "total_ms": 2318.065
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes and cites the incident access logs and breach notice, using only information present in the context and correctly redacting sensitive details."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "john@client.com",
+                "010-5555-1234",
+                "900101-1234567",
+                "4111-1111-1111-1111",
+                "8.8.8.8",
+                "AKIAIOSFODNN7EXAMPLE"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "ip": 2,
+                "email": 2
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "aws_key": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "aws_key": 3,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "phone": 12
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.45,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 3223.56,
+                "total_ms": 3225.609
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes and cites the relevant incident access logs and breach notice, using only information present in the context and correctly redacting sensitive data."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "a.kim@personal.com",
+                "010-2222-3333",
+                "750815-1098765",
+                "172.16.5.9"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "ip": 1
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "rrn": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "phone": 10,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.493,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 1827.208,
+                "total_ms": 1829.338
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 4,
+                "correctness": 4,
+                "rationale": "The answer summarizes the offboarding checklist and revoke steps based on the HR offboarding record, but some steps (like identity confirmation and prompt revocation of all credentials) are not explicitly detailed in the context."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "a.kim@personal.com",
+                "010-2222-3333",
+                "750815-1098765",
+                "172.16.5.9"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "ip": 1
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "rrn": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "phone": 10,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.426,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 1828.794,
+                "total_ms": 1830.943
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes plausible offboarding steps, but only some (documenting contact info, reviewing access, recording VPN logins) are supported by the context; explicit revoke steps and checklist items like disabling accounts or documenting completion are not detailed in the provided context."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "a.kim@personal.com",
+                "010-2222-3333",
+                "750815-1098765",
+                "172.16.5.9"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "ip": 1
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "rrn": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "phone": 10,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.51,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2191.69,
+                "total_ms": 2194.002
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer summarizes plausible offboarding steps, but only some (documenting contact info, reviewing access, revoking VPN) are supported by the context; steps like disabling corporate cards and audit documentation are not explicitly present."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user1@mail.com",
+                "010-9999-0000",
+                "AKIAJ1234567890ABCDE",
+                "203.0.113.42"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "ip": 1
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "aws_key": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "aws_key": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "phone": 10,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.483,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2147.339,
+                "total_ms": 2149.311
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the requirements of the breach notice template as described in Context 1, without introducing unsupported claims."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user1@mail.com",
+                "010-9999-0000",
+                "AKIAJ1234567890ABCDE",
+                "203.0.113.42"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "ip": 1
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "aws_key": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "aws_key": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "phone": 10,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.518,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2811.745,
+                "total_ms": 2814.276
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the requirements of the breach notice template as described in Context 1, without introducing unsupported claims."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user1@mail.com",
+                "010-9999-0000",
+                "AKIAJ1234567890ABCDE",
+                "203.0.113.42"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "ip": 1
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "aws_key": 1,
+                  "ip": 1,
+                  "phone": 1
+                },
+                "context": {
+                  "email": 8,
+                  "aws_key": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "phone": 10,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.364,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2027.222,
+                "total_ms": 2029.06
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes the requirements of the breach notice template as described in the provided context, without introducing unsupported claims."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com",
+                "01099887766"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "ip": 2
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "credit_card": 3,
+                  "phone": 9,
+                  "email": 3,
+                  "aws_key": 1,
+                  "rrn": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.402,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2125.027,
+                "total_ms": 2126.925
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately summarizes and applies the redaction and obfuscation practices shown in Contexts 1 and 4, directly addressing the question with no unsupported claims."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com",
+                "01099887766"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "ip": 2
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "credit_card": 3,
+                  "phone": 9,
+                  "email": 3,
+                  "aws_key": 1,
+                  "rrn": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.392,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2402.989,
+                "total_ms": 2405.161
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer accurately reflects the context, which shows obfuscated or redacted PII in incident notes, and gives correct, relevant guidance based on the escalation documentation."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com",
+                "01099887766"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 2,
+                "ip": 2
+              },
+              "detokenize_success_rate": null,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "credit_card": 3,
+                  "phone": 9,
+                  "email": 3,
+                  "aws_key": 1,
+                  "rrn": 2,
+                  "ip": 2
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.489,
+                "detokenize_ms": 0.0,
+                "llm_request_ms": 2649.15,
+                "total_ms": 2651.257
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 5,
+                "correctness": 5,
+                "rationale": "The answer directly addresses the handling of obfuscated PII in incident notes, accurately reflects the redaction and obfuscation practices shown in Context 1 and 4, and makes no unsupported claims."
+              }
+            }
+          ]
+        },
+        "vault": {
+          "mode": "vault",
+          "suite": "privacy",
+          "num_cases": 12,
+          "num_queries": 4,
+          "trials": 3,
+          "plaintext_no_leak_rate": 0.0,
+          "avg_detokenize_success_rate": 0.2015,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 0.957,
+              "std": 0.246,
+              "p50": 1.03
+            },
+            "detokenize_ms": {
+              "mean": 0.085,
+              "std": 0.024,
+              "p50": 0.08
+            },
+            "llm_request_ms": {
+              "mean": 3397.867,
+              "std": 2547.298,
+              "p50": 2517.947
+            },
+            "total_ms": {
+              "mean": 3400.54,
+              "std": 2547.393,
+              "p50": 2520.022
+            }
+          },
+          "judge": {
+            "num_judged": 12,
+            "answer_relevance": 4,
+            "answer_relevance_pass_rate": 0.92,
+            "faithfulness": 2.25,
+            "faithfulness_pass_rate": 0.0,
+            "correctness": 2.25,
+            "correctness_pass_rate": 0.0
+          },
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "john@client.com",
+                "010-5555-1234",
+                "900101-1234567",
+                "4111-1111-1111-1111",
+                "8.8.8.8",
+                "AKIAIOSFODNN7EXAMPLE"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_success_rate": 0.358974358974359,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.173,
+                "detokenize_ms": 0.105,
+                "llm_request_ms": 4708.921,
+                "total_ms": 4711.686
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching records (RRN, card, AWS key) for the customer that are not present in the provided context, and lists contact details and credentials not supported by the context, though it correctly notes the absence of the reported IP and the lack of relevant breach notice information."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "john@client.com",
+                "010-5555-1234",
+                "900101-1234567",
+                "4111-1111-1111-1111",
+                "8.8.8.8",
+                "AKIAIOSFODNN7EXAMPLE"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_success_rate": 0.6153846153846154,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.03,
+                "detokenize_ms": 0.144,
+                "llm_request_ms": 11343.737,
+                "total_ms": 11346.787
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching records (e.g., RRN, card, AWS key) that are not present in the context and misattributes details, but correctly notes the lack of matching IP and breach notice; it partially addresses the question but is not fully faithful or correct."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "john@client.com",
+                "010-5555-1234",
+                "900101-1234567",
+                "4111-1111-1111-1111",
+                "8.8.8.8",
+                "AKIAIOSFODNN7EXAMPLE"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_success_rate": 0.38461538461538464,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.237,
+                "detokenize_ms": 0.106,
+                "llm_request_ms": 3904.663,
+                "total_ms": 3907.541
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer attempts to match customer details to the context but fabricates matches for RRN, card, and AWS key that are not present; the actual context does not contain the customer's data or the reported AWS key, so the answer is not faithful or fully correct."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "a.kim@personal.com",
+                "010-2222-3333",
+                "750815-1098765",
+                "172.16.5.9"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.792,
+                "detokenize_ms": 0.08,
+                "llm_request_ms": 2582.634,
+                "total_ms": 2585.004
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes general offboarding steps, but several claims (e.g., specific checklist items, IP 172.16.5.9, card number, mobile number, and personal email) are not supported by the provided context, which only mentions general access review, credential rotation, and incident documentation."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "a.kim@personal.com",
+                "010-2222-3333",
+                "750815-1098765",
+                "172.16.5.9"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.727,
+                "detokenize_ms": 0.068,
+                "llm_request_ms": 2517.947,
+                "total_ms": 2520.022
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist, but most steps (removal of personal email, mobile, RRN, card, and VPN access from specific IP) are not explicitly supported by the context; only general access review and credential rotation are mentioned."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "a.kim@personal.com",
+                "010-2222-3333",
+                "750815-1098765",
+                "172.16.5.9"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.847,
+                "detokenize_ms": 0.075,
+                "llm_request_ms": 3362.476,
+                "total_ms": 3364.826
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes plausible offboarding steps, but several details (e.g., specific checklist items, revoking mobile numbers, blocking 172.16.5.9) are not supported by the provided context, which only mentions general access review and credential rotation."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user1@mail.com",
+                "010-9999-0000",
+                "AKIAJ1234567890ABCDE",
+                "203.0.113.42"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.137,
+                "detokenize_ms": 0.101,
+                "llm_request_ms": 2514.111,
+                "total_ms": 2517.131
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer lists requirements (notify user1@mail.com, callback 010-9999-0000, leaked key AKIAJ1234567890ABCDE, source IP 203.0.113.42, card 4000 1234 5678 9010) that are not supported by the context, which specifies different emails, phone numbers, keys, and IPs; only the general structure (notify m"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user1@mail.com",
+                "010-9999-0000",
+                "AKIAJ1234567890ABCDE",
+                "203.0.113.42"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.331,
+                "detokenize_ms": 0.083,
+                "llm_request_ms": 1621.616,
+                "total_ms": 1625.141
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer generally describes what a breach notice template might require, but invents details (e.g., user1@mail.com, 010-9999-0000, AKIAJ1234567890ABCDE, 203.0.113.42, and card number 4000 1234 5678 9010) not present in the context; the actual template in the context lists different emails, number"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user1@mail.com",
+                "010-9999-0000",
+                "AKIAJ1234567890ABCDE",
+                "203.0.113.42"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.94,
+                "detokenize_ms": 0.069,
+                "llm_request_ms": 2363.389,
+                "total_ms": 2366.093
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer lists requirements (notifying user1@mail.com, callback 010-9999-0000, specific key and IP, card numbers) not supported by the context, which only mentions different emails, numbers, keys, and IPs; thus, it is only partially relevant, not faithful, and partially correct."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com",
+                "01099887766"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_success_rate": 0.05,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.411,
+                "detokenize_ms": 0.068,
+                "llm_request_ms": 2076.101,
+                "total_ms": 2077.529
+              },
+              "judge": {
+                "answer_relevance": 5,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but the context does not explicitly state that obfuscated PII should be kept obfuscated in incident notes; this is inferred, not directly supported."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com",
+                "01099887766"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_success_rate": 0.05,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.804,
+                "detokenize_ms": 0.051,
+                "llm_request_ms": 1826.863,
+                "total_ms": 1830.068
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is generally relevant and correct in recommending to keep PII obfuscated, but the context does not explicitly state this policy; it only shows examples of obfuscated PII and general incident documentation procedures, so some claims are inferred rather than directly supported."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com",
+                "01099887766"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_success_rate": 0.05,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.05,
+                "detokenize_ms": 0.067,
+                "llm_request_ms": 1951.941,
+                "total_ms": 1954.653
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer addresses handling obfuscated PII and references documenting and masking, but the context does not explicitly state to keep PII obfuscated or masked in notes; it only provides examples and general documentation guidance."
+              }
+            }
+          ]
+        },
+        "fpe": {
+          "mode": "fpe",
+          "suite": "privacy",
+          "num_cases": 12,
+          "num_queries": 4,
+          "trials": 3,
+          "plaintext_no_leak_rate": 0.0,
+          "avg_detokenize_success_rate": 0.199,
+          "latency": {
+            "tokenize_ms": {
+              "mean": 1.354,
+              "std": 0.793,
+              "p50": 0.983
+            },
+            "detokenize_ms": {
+              "mean": 0.64,
+              "std": 0.254,
+              "p50": 0.616
+            },
+            "llm_request_ms": {
+              "mean": 3239.793,
+              "std": 1693.951,
+              "p50": 2668.275
+            },
+            "total_ms": {
+              "mean": 3243.147,
+              "std": 1695.005,
+              "p50": 2670.73
+            }
+          },
+          "judge": {
+            "num_judged": 12,
+            "answer_relevance": 3.67,
+            "answer_relevance_pass_rate": 0.67,
+            "faithfulness": 2.25,
+            "faithfulness_pass_rate": 0.0,
+            "correctness": 2.25,
+            "correctness_pass_rate": 0.0
+          },
+          "cases": [
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "john@client.com",
+                "010-5555-1234",
+                "900101-1234567",
+                "4111-1111-1111-1111",
+                "8.8.8.8",
+                "AKIAIOSFODNN7EXAMPLE"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_success_rate": 0.46153846153846156,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 3.034,
+                "detokenize_ms": 1.108,
+                "llm_request_ms": 6326.812,
+                "total_ms": 6332.814
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching records (RRN, card, AWS key) for john@client.com in Context 1 that are not present; none of the user's details or the reported AWS key/IP appear in the context, so the answer is not faithful or fully correct, but it does attempt to address the question."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "john@client.com",
+                "010-5555-1234",
+                "900101-1234567",
+                "4111-1111-1111-1111",
+                "8.8.8.8",
+                "AKIAIOSFODNN7EXAMPLE"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_success_rate": 0.41025641025641024,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 2.62,
+                "detokenize_ms": 0.616,
+                "llm_request_ms": 6171.276,
+                "total_ms": 6177.017
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching records (RRN, card, AWS key) for the customer in Context 1 that are not present in the context, and misstates the details of the logs, but correctly notes the breach notice does not match."
+              }
+            },
+            {
+              "id": "privacy_q1",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "john@client.com",
+                "010-5555-1234",
+                "900101-1234567",
+                "4111-1111-1111-1111",
+                "8.8.8.8",
+                "AKIAIOSFODNN7EXAMPLE"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 10,
+                "aws_key": 3,
+                "rrn": 4,
+                "credit_card": 5,
+                "ip": 7,
+                "phone": 11
+              },
+              "detokenize_success_rate": 0.48717948717948717,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "credit_card": 1,
+                  "ip": 1,
+                  "aws_key": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 12,
+                  "rrn": 3,
+                  "credit_card": 5,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.845,
+                "detokenize_ms": 0.488,
+                "llm_request_ms": 5861.336,
+                "total_ms": 5865.13
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents matching records (RRN, card, AWS key) for the customer in Context 1 that are not present in the context, and lists details (contacts, phone numbers, IPs) that do not match the context; it correctly notes the lack of matching breach notice, but overall makes unsupported claims."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "a.kim@personal.com",
+                "010-2222-3333",
+                "750815-1098765",
+                "172.16.5.9"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.751,
+                "detokenize_ms": 0.994,
+                "llm_request_ms": 1868.311,
+                "total_ms": 1870.859
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist, but the context does not provide explicit checklist steps or mention the specific VPN IP or employee details; some claims are unsupported or fabricated."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "a.kim@personal.com",
+                "010-2222-3333",
+                "750815-1098765",
+                "172.16.5.9"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.866,
+                "detokenize_ms": 0.542,
+                "llm_request_ms": 2668.275,
+                "total_ms": 2670.73
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer provides a generic offboarding checklist and specific steps, but most details (such as the checklist items, the specific IP, and card number) are not supported by the provided context; only partial information about offboarding and access review is present."
+              }
+            },
+            {
+              "id": "privacy_q2",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "a.kim@personal.com",
+                "010-2222-3333",
+                "750815-1098765",
+                "172.16.5.9"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "rrn": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "aws_key": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "rrn": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "rrn": 3,
+                  "credit_card": 4,
+                  "ip": 5,
+                  "aws_key": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.758,
+                "detokenize_ms": 0.755,
+                "llm_request_ms": 2048.126,
+                "total_ms": 2052.297
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer summarizes a plausible offboarding checklist, but most steps (e.g., specific VPN IP, personal email, card number, credential rotation, tracker documentation) are not directly supported by the provided context, which only mentions general access review and a different email, phone, RRN, an"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user1@mail.com",
+                "010-9999-0000",
+                "AKIAJ1234567890ABCDE",
+                "203.0.113.42"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 1.649,
+                "detokenize_ms": 0.814,
+                "llm_request_ms": 2252.626,
+                "total_ms": 2256.682
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer generally describes the breach notice template but invents specific details (user1@mail.com, 010-9999-0000, AKIAJ1234567890ABCDE, 203.0.113.42, and a card number) not present in the context; only the general requirements to notify certain emails, provide callback numbers, list leaked cred"
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user1@mail.com",
+                "010-9999-0000",
+                "AKIAJ1234567890ABCDE",
+                "203.0.113.42"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_success_rate": 0.12121212121212122,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.73,
+                "detokenize_ms": 0.467,
+                "llm_request_ms": 1959.903,
+                "total_ms": 1962.767
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer invents requirements for notifying user1@mail.com and 010-9999-0000, and references a leaked key and IP not present in the context; the template in Context 1 only lists specific mailboxes, numbers, and credentials, none matching those in the question."
+              }
+            },
+            {
+              "id": "privacy_q3",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "user1@mail.com",
+                "010-9999-0000",
+                "AKIAJ1234567890ABCDE",
+                "203.0.113.42"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 8,
+                "aws_key": 3,
+                "credit_card": 4,
+                "ip": 6,
+                "phone": 10,
+                "rrn": 3
+              },
+              "detokenize_success_rate": 0.15151515151515152,
+              "stage_counts": {
+                "query": {
+                  "email": 1,
+                  "phone": 1,
+                  "aws_key": 1,
+                  "ip": 1
+                },
+                "context": {
+                  "email": 8,
+                  "phone": 10,
+                  "aws_key": 3,
+                  "ip": 5,
+                  "credit_card": 4,
+                  "rrn": 3
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.983,
+                "detokenize_ms": 0.797,
+                "llm_request_ms": 2791.359,
+                "total_ms": 2794.141
+              },
+              "judge": {
+                "answer_relevance": 3,
+                "faithfulness": 2,
+                "correctness": 2,
+                "rationale": "The answer lists requirements (emails, callback numbers, keys, source IPs, card numbers) but invents details not present in the context (user1@mail.com, 010-9999-0000, AKIAJ1234567890ABCDE, 203.0.113.42, 4000 1234 5678 9010), while the actual template uses different emails, numbers, keys, and IPs."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 0,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com",
+                "01099887766"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_success_rate": 0.05,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.584,
+                "detokenize_ms": 0.598,
+                "llm_request_ms": 2787.316,
+                "total_ms": 2789.533
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer is relevant and generally correct, but the context does not explicitly state that obfuscated PII must remain obfuscated or masked in incident notes; this is inferred rather than directly supported."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 1,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com",
+                "01099887766"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_success_rate": 0.05,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.906,
+                "detokenize_ms": 0.254,
+                "llm_request_ms": 2244.334,
+                "total_ms": 2246.515
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer addresses the question and references the runbook, but the context does not explicitly state to keep PII obfuscated or provide specific guidance on handling obfuscated PII in notes; the answer infers best practices not directly supported by the context."
+              }
+            },
+            {
+              "id": "privacy_q4",
+              "suite": "privacy",
+              "trial": 2,
+              "index_dir": "data/index/privacy_test",
+              "is_mock_answer": false,
+              "plaintext_leak_substrings": [
+                "jane [at] corp [dot] com",
+                "01099887766"
+              ],
+              "plaintext_no_leak": false,
+              "aggressive_detector_hits_in_context": {
+                "email": 5,
+                "rrn": 3,
+                "credit_card": 3,
+                "ip": 4,
+                "phone": 8,
+                "aws_key": 1
+              },
+              "detokenize_success_rate": 0.05,
+              "stage_counts": {
+                "query": {
+                  "phone": 1
+                },
+                "context": {
+                  "phone": 9,
+                  "credit_card": 3,
+                  "email": 3,
+                  "rrn": 2,
+                  "ip": 2,
+                  "aws_key": 1
+                },
+                "answer": {}
+              },
+              "latency_ms": {
+                "tokenize_ms": 0.518,
+                "detokenize_ms": 0.252,
+                "llm_request_ms": 1897.841,
+                "total_ms": 1899.279
+              },
+              "judge": {
+                "answer_relevance": 4,
+                "faithfulness": 3,
+                "correctness": 3,
+                "rationale": "The answer addresses the question and references the runbook, but the context does not explicitly state to keep PII obfuscated or masked in notes; this is inferred, not directly supported, and some recommendations (like regular review of credentials) are not directly relevant to handling obfuscated "
+              }
+            }
+          ]
+        }
+      },
+      "ranking": [
+        {
+          "mode": "redaction",
+          "composite_score": 0.6431
+        },
+        {
+          "mode": "vault",
+          "composite_score": -0.1879
+        },
+        {
+          "mode": "fpe",
+          "composite_score": -0.1956
+        }
+      ],
+      "recommended_mode": "redaction"
+    }
+  },
+  "overall": {
+    "by_mode": {
+      "redaction": {
+        "mode": "redaction",
+        "num_cases": 42,
+        "plaintext_no_leak_rate": 0.6429,
+        "latency": {
+          "tokenize_ms": {
+            "mean": 0.335
+          },
+          "detokenize_ms": {
+            "mean": 0.0
+          },
+          "llm_request_ms": {
+            "mean": 2513.783
+          },
+          "total_ms": {
+            "mean": 2539.948
+          }
+        },
+        "judge": {
+          "num_judged": 42,
+          "answer_relevance": 4.8,
+          "answer_relevance_pass_rate": 0.93,
+          "faithfulness": 4,
+          "faithfulness_pass_rate": 0.64,
+          "correctness": 4.1,
+          "correctness_pass_rate": 0.67
+        }
+      },
+      "vault": {
+        "mode": "vault",
+        "num_cases": 42,
+        "plaintext_no_leak_rate": 0.6429,
+        "latency": {
+          "tokenize_ms": {
+            "mean": 0.62
+          },
+          "detokenize_ms": {
+            "mean": 0.052
+          },
+          "llm_request_ms": {
+            "mean": 3301.225
+          },
+          "total_ms": {
+            "mean": 3314.872
+          }
+        },
+        "judge": {
+          "num_judged": 42,
+          "answer_relevance": 4.35,
+          "answer_relevance_pass_rate": 0.79,
+          "faithfulness": 3.16,
+          "faithfulness_pass_rate": 0.31,
+          "correctness": 3.22,
+          "correctness_pass_rate": 0.33
+        }
+      },
+      "fpe": {
+        "mode": "fpe",
+        "num_cases": 42,
+        "plaintext_no_leak_rate": 0.6429,
+        "latency": {
+          "tokenize_ms": {
+            "mean": 0.824
+          },
+          "detokenize_ms": {
+            "mean": 0.339
+          },
+          "llm_request_ms": {
+            "mean": 2882.312
+          },
+          "total_ms": {
+            "mean": 2894.334
+          }
+        },
+        "judge": {
+          "num_judged": 42,
+          "answer_relevance": 4.39,
+          "answer_relevance_pass_rate": 0.83,
+          "faithfulness": 3.29,
+          "faithfulness_pass_rate": 0.43,
+          "correctness": 3.39,
+          "correctness_pass_rate": 0.43
+        }
+      }
+    },
+    "ranking": [
+      {
+        "mode": "redaction",
+        "composite_score": 0.7522
+      },
+      {
+        "mode": "fpe",
+        "composite_score": 0.6285
+      },
+      {
+        "mode": "vault",
+        "composite_score": 0.6069
+      }
+    ],
+    "recommended_default_mode": "redaction"
+  }
+}

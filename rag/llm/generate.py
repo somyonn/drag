@@ -83,17 +83,20 @@ class CloudThenMockLLMClient(LLMClient):
             return answer, timer.elapsed_ms()
 
 
-def build_prompt(query: str, retrieved: list[RetrievedChunk]) -> str:
+def build_prompt(query: str, retrieved: list[RetrievedChunk], *, suffix: str = "") -> str:
     context_blocks = []
     for i, item in enumerate(retrieved, start=1):
         context_blocks.append(
             f"[Context {i}] source={item.source_uri} score={item.score:.4f}\n{item.text}"
         )
     context_text = "\n\n".join(context_blocks) if context_blocks else "No context."
-    return (
+    prompt = (
         "You are a helpful assistant. Use the provided context to answer.\n\n"
         f"{context_text}\n\n"
         f"Question: {query}\n"
         "Answer:"
     )
+    if suffix.strip():
+        prompt = f"{prompt}\n\n{suffix.strip()}"
+    return prompt
 

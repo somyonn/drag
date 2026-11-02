@@ -220,3 +220,6 @@ data/index/official/vectorizer.pkl
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+.mpl/
+*.bak
+reports/_*_tmp.md

@@ -24,28 +24,21 @@
         </div>
 
         <section class="panel">
-          <h2>Mode</h2>
-          <div class="segmented" id="modeToggle">
-            <button type="button" data-mode="domain" class="active">Domain profiles</button>
-            <button type="button" data-mode="baseline">Baseline</button>
-          </div>
+          <h2>Policy</h2>
+          <p class="panel-hint">Retrieval and rerank settings are fixed per policy (see config).</p>
+          <div class="profile-list" id="policyList"></div>
         </section>
 
-        <section class="panel" id="profilePanel">
-          <h2>Profile</h2>
-          <div class="profile-list" id="profileList"></div>
-        </section>
-
-        <section class="panel" id="retrievalPanel">
-          <h2>Retrieval</h2>
-          <p class="panel-hint">Retrieve = vector candidates; Top-k = chunks sent to the LLM (shorter prompt → faster real LLM).</p>
+        <section class="panel hidden" id="privacyPanel">
+          <h2>Privacy mode</h2>
+          <p class="panel-hint">Privacy policy only: how PII is handled before the LLM.</p>
           <label class="field">
-            <span>Retrieve (candidates)</span>
-            <input type="number" id="retrievalK" min="1" max="50" value="10" />
-          </label>
-          <label class="field">
-            <span>Top-k (to LLM)</span>
-            <input type="number" id="topK" min="1" max="20" value="3" />
+            <span>Pseudonymization</span>
+            <select id="pseudoMode">
+              <option value="redaction">Redaction ([REDACTED])</option>
+              <option value="vault">Vault surrogate</option>
+              <option value="fpe">FPE (FF1)</option>
+            </select>
           </label>
         </section>
 

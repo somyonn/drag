@@ -7,12 +7,13 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from rag.profiles.query import DEFAULT_PROFILES_PATH, PROFILE_NAMES, load_profiles, run_profile_query
+from rag.pipeline import query_pipeline
+from rag.profiles.query import DEFAULT_PROFILES_PATH, UI_POLICIES, load_profiles, run_profile_query
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Run RAG query using domain-specific policy profiles.")
-    parser.add_argument("--profile", choices=list(PROFILE_NAMES), required=True)
+    parser = argparse.ArgumentParser(description="Run RAG query using a policy profile.")
+    parser.add_argument("--policy", choices=list(UI_POLICIES), required=True)
     parser.add_argument("--query", required=True)
     parser.add_argument("--profiles-path", default=str(DEFAULT_PROFILES_PATH))
     parser.add_argument("--log-path", default="runs/domain_logs.jsonl")
@@ -30,16 +31,24 @@ def main() -> None:
     load_dotenv()
     args = parse_args()
     profiles = load_profiles(Path(args.profiles_path))
-    result = run_profile_query(
-        query=args.query,
-        profile_name=args.profile,
-        profiles=profiles,
-        llm_name="auto",
-        log_path=Path(args.log_path),
-        skip_external_sync=not args.sync_on_query,
-        sync_timeout_sec=args.sync_timeout_sec,
-        sync_delay_sec=args.sync_delay_sec,
-    )
+
+    if args.policy == "baseline":
+        result = query_pipeline(
+            query=args.query,
+            log_path=Path(args.log_path),
+            profiles=profiles,
+        )
+    else:
+        result = run_profile_query(
+            query=args.query,
+            profile_name=args.policy,
+            profiles=profiles,
+            llm_name="auto",
+            log_path=Path(args.log_path),
+            skip_external_sync=not args.sync_on_query,
+            sync_timeout_sec=args.sync_timeout_sec,
+            sync_delay_sec=args.sync_delay_sec,
+        )
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 
