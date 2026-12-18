@@ -1,0 +1,5367 @@
+{
+ "규칙 기준선(클라우드)": [
+  {
+   "id": "ko5",
+   "type": "PERSON",
+   "value": "류민태",
+   "covered": 0.0
+  },
+  {
+   "id": "ko6",
+   "type": "PERSON",
+   "value": "윤윤연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko15",
+   "type": "PERSON",
+   "value": "황호도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko16",
+   "type": "PERSON",
+   "value": "정유성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko25",
+   "type": "PERSON",
+   "value": "권지혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko26",
+   "type": "PERSON",
+   "value": "송도우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko35",
+   "type": "PERSON",
+   "value": "이예현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko36",
+   "type": "PERSON",
+   "value": "송나수",
+   "covered": 0.0
+  },
+  {
+   "id": "ko45",
+   "type": "PERSON",
+   "value": "정혜재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko46",
+   "type": "PERSON",
+   "value": "박승영",
+   "covered": 0.0
+  },
+  {
+   "id": "ko55",
+   "type": "PERSON",
+   "value": "박나영",
+   "covered": 0.0
+  },
+  {
+   "id": "ko56",
+   "type": "PERSON",
+   "value": "윤승현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko65",
+   "type": "PERSON",
+   "value": "정유은",
+   "covered": 0.0
+  },
+  {
+   "id": "ko66",
+   "type": "PERSON",
+   "value": "황승은",
+   "covered": 0.0
+  },
+  {
+   "id": "ko75",
+   "type": "PERSON",
+   "value": "송윤혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko76",
+   "type": "PERSON",
+   "value": "조승주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko85",
+   "type": "PERSON",
+   "value": "황수예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko86",
+   "type": "PERSON",
+   "value": "최준수",
+   "covered": 0.0
+  },
+  {
+   "id": "ko95",
+   "type": "PERSON",
+   "value": "서서진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko96",
+   "type": "PERSON",
+   "value": "이유혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko105",
+   "type": "PERSON",
+   "value": "최원서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko106",
+   "type": "PERSON",
+   "value": "임지경",
+   "covered": 0.0
+  },
+  {
+   "id": "ko115",
+   "type": "PERSON",
+   "value": "오도민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko116",
+   "type": "PERSON",
+   "value": "이윤재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko125",
+   "type": "PERSON",
+   "value": "한수윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko126",
+   "type": "PERSON",
+   "value": "임주태",
+   "covered": 0.0
+  },
+  {
+   "id": "ko135",
+   "type": "PERSON",
+   "value": "강호진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko136",
+   "type": "PERSON",
+   "value": "신재도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko145",
+   "type": "PERSON",
+   "value": "류민도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko146",
+   "type": "PERSON",
+   "value": "오혜주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko155",
+   "type": "PERSON",
+   "value": "권태지",
+   "covered": 0.0
+  },
+  {
+   "id": "ko156",
+   "type": "PERSON",
+   "value": "이수윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko165",
+   "type": "PERSON",
+   "value": "임우진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko166",
+   "type": "PERSON",
+   "value": "류예승",
+   "covered": 0.0
+  },
+  {
+   "id": "ko175",
+   "type": "PERSON",
+   "value": "신서준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko176",
+   "type": "PERSON",
+   "value": "한나경",
+   "covered": 0.0
+  },
+  {
+   "id": "ko185",
+   "type": "PERSON",
+   "value": "최수민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko186",
+   "type": "PERSON",
+   "value": "송민서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko195",
+   "type": "PERSON",
+   "value": "장혜윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko196",
+   "type": "PERSON",
+   "value": "윤경은",
+   "covered": 0.0
+  },
+  {
+   "id": "en0",
+   "type": "PERSON",
+   "value": "Lucas Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en2",
+   "type": "PERSON",
+   "value": "Grace Carter",
+   "covered": 0.0
+  },
+  {
+   "id": "en3",
+   "type": "ADDRESS",
+   "value": "739 Pine Road, Fairmont",
+   "covered": 0.0
+  },
+  {
+   "id": "en4",
+   "type": "PERSON",
+   "value": "Daniel Carter",
+   "covered": 0.0
+  },
+  {
+   "id": "en5",
+   "type": "PERSON",
+   "value": "Ethan Ward",
+   "covered": 0.0
+  },
+  {
+   "id": "en7",
+   "type": "PERSON",
+   "value": "Chloe Ward",
+   "covered": 0.0
+  },
+  {
+   "id": "en8",
+   "type": "ADDRESS",
+   "value": "646 Elm Drive, Springfield",
+   "covered": 0.0
+  },
+  {
+   "id": "en9",
+   "type": "PERSON",
+   "value": "Olivia Ward",
+   "covered": 0.0
+  },
+  {
+   "id": "en10",
+   "type": "PERSON",
+   "value": "Grace Brooks",
+   "covered": 0.0
+  },
+  {
+   "id": "en12",
+   "type": "PERSON",
+   "value": "Lucas Bennett",
+   "covered": 0.0
+  },
+  {
+   "id": "en13",
+   "type": "ADDRESS",
+   "value": "98 Elm Drive, Lakeview",
+   "covered": 0.0
+  },
+  {
+   "id": "en14",
+   "type": "PERSON",
+   "value": "Daniel Foster",
+   "covered": 0.0
+  },
+  {
+   "id": "en15",
+   "type": "PERSON",
+   "value": "Grace Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en17",
+   "type": "PERSON",
+   "value": "Grace Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en18",
+   "type": "ADDRESS",
+   "value": "878 Maple Ave, Lakeview",
+   "covered": 0.0
+  },
+  {
+   "id": "en19",
+   "type": "PERSON",
+   "value": "Grace Reed",
+   "covered": 0.0
+  },
+  {
+   "id": "en20",
+   "type": "PERSON",
+   "value": "Olivia Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en22",
+   "type": "PERSON",
+   "value": "Ryan Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en23",
+   "type": "ADDRESS",
+   "value": "392 Oak Street, Riverton",
+   "covered": 0.0
+  },
+  {
+   "id": "en24",
+   "type": "PERSON",
+   "value": "Chloe Ward",
+   "covered": 0.0
+  },
+  {
+   "id": "en25",
+   "type": "PERSON",
+   "value": "Lucas Carter",
+   "covered": 0.0
+  },
+  {
+   "id": "en27",
+   "type": "PERSON",
+   "value": "James Hughes",
+   "covered": 0.0
+  },
+  {
+   "id": "en28",
+   "type": "ADDRESS",
+   "value": "155 Maple Ave, Fairmont",
+   "covered": 0.0
+  },
+  {
+   "id": "en29",
+   "type": "PERSON",
+   "value": "Hannah Brooks",
+   "covered": 0.0
+  },
+  {
+   "id": "en30",
+   "type": "PERSON",
+   "value": "James Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en32",
+   "type": "PERSON",
+   "value": "Chloe Bennett",
+   "covered": 0.0
+  },
+  {
+   "id": "en33",
+   "type": "ADDRESS",
+   "value": "374 Pine Road, Lakeview",
+   "covered": 0.0
+  },
+  {
+   "id": "en34",
+   "type": "PERSON",
+   "value": "Hannah Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en35",
+   "type": "PERSON",
+   "value": "Lucas Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en37",
+   "type": "PERSON",
+   "value": "Olivia Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en38",
+   "type": "ADDRESS",
+   "value": "495 Oak Street, Lakeview",
+   "covered": 0.0
+  },
+  {
+   "id": "en39",
+   "type": "PERSON",
+   "value": "Lucas Carter",
+   "covered": 0.0
+  },
+  {
+   "id": "en40",
+   "type": "PERSON",
+   "value": "Olivia Ward",
+   "covered": 0.0
+  },
+  {
+   "id": "en42",
+   "type": "PERSON",
+   "value": "Grace Hayes",
+   "covered": 0.0
+  },
+  {
+   "id": "en43",
+   "type": "ADDRESS",
+   "value": "326 Cedar Lane, Springfield",
+   "covered": 0.0
+  },
+  {
+   "id": "en44",
+   "type": "PERSON",
+   "value": "Chloe Brooks",
+   "covered": 0.0
+  },
+  {
+   "id": "en45",
+   "type": "PERSON",
+   "value": "Grace Carter",
+   "covered": 0.0
+  },
+  {
+   "id": "en47",
+   "type": "PERSON",
+   "value": "Daniel Hughes",
+   "covered": 0.0
+  },
+  {
+   "id": "en48",
+   "type": "ADDRESS",
+   "value": "150 Pine Road, Springfield",
+   "covered": 0.0
+  },
+  {
+   "id": "en49",
+   "type": "PERSON",
+   "value": "Chloe Reed",
+   "covered": 0.0
+  },
+  {
+   "id": "en50",
+   "type": "PERSON",
+   "value": "Chloe Bennett",
+   "covered": 0.0
+  },
+  {
+   "id": "en52",
+   "type": "PERSON",
+   "value": "Daniel Reed",
+   "covered": 0.0
+  },
+  {
+   "id": "en53",
+   "type": "ADDRESS",
+   "value": "665 Oak Street, Springfield",
+   "covered": 0.0
+  },
+  {
+   "id": "en54",
+   "type": "PERSON",
+   "value": "Olivia Reed",
+   "covered": 0.0
+  },
+  {
+   "id": "en55",
+   "type": "PERSON",
+   "value": "Daniel Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en57",
+   "type": "PERSON",
+   "value": "James Bennett",
+   "covered": 0.0
+  },
+  {
+   "id": "en58",
+   "type": "ADDRESS",
+   "value": "454 Pine Road, Fairmont",
+   "covered": 0.0
+  },
+  {
+   "id": "en59",
+   "type": "PERSON",
+   "value": "Ryan Ward",
+   "covered": 0.0
+  },
+  {
+   "id": "en60",
+   "type": "PERSON",
+   "value": "Olivia Hughes",
+   "covered": 0.0
+  },
+  {
+   "id": "en62",
+   "type": "PERSON",
+   "value": "Ryan Bennett",
+   "covered": 0.0
+  },
+  {
+   "id": "en63",
+   "type": "ADDRESS",
+   "value": "804 Oak Street, Springfield",
+   "covered": 0.0
+  },
+  {
+   "id": "en64",
+   "type": "PERSON",
+   "value": "James Brooks",
+   "covered": 0.0
+  },
+  {
+   "id": "en65",
+   "type": "PERSON",
+   "value": "Daniel Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en67",
+   "type": "PERSON",
+   "value": "Emily Hayes",
+   "covered": 0.0
+  },
+  {
+   "id": "en68",
+   "type": "ADDRESS",
+   "value": "994 Elm Drive, Fairmont",
+   "covered": 0.0
+  },
+  {
+   "id": "en69",
+   "type": "PERSON",
+   "value": "Hannah Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en70",
+   "type": "PERSON",
+   "value": "Emily Brooks",
+   "covered": 0.0
+  },
+  {
+   "id": "en72",
+   "type": "PERSON",
+   "value": "Ethan Foster",
+   "covered": 0.0
+  },
+  {
+   "id": "en73",
+   "type": "ADDRESS",
+   "value": "932 Cedar Lane, Riverton",
+   "covered": 0.0
+  },
+  {
+   "id": "en74",
+   "type": "PERSON",
+   "value": "Ryan Hughes",
+   "covered": 0.0
+  },
+  {
+   "id": "en75",
+   "type": "PERSON",
+   "value": "Emily Foster",
+   "covered": 0.0
+  },
+  {
+   "id": "en77",
+   "type": "PERSON",
+   "value": "Hannah Brooks",
+   "covered": 0.0
+  },
+  {
+   "id": "en78",
+   "type": "ADDRESS",
+   "value": "797 Oak Street, Lakeview",
+   "covered": 0.0
+  },
+  {
+   "id": "en79",
+   "type": "PERSON",
+   "value": "Chloe Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "nko0",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko10",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko20",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  }
+ ],
+ "Presidio 그대로(영어 기본)": [
+  {
+   "id": "ko0",
+   "type": "PERSON",
+   "value": "권혜원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko0",
+   "type": "ACCOUNT",
+   "value": "651-696-724360",
+   "covered": 0.71
+  },
+  {
+   "id": "ko1",
+   "type": "PERSON",
+   "value": "장윤원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko1",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 월드컵북로 52",
+   "covered": 0.0
+  },
+  {
+   "id": "ko2",
+   "type": "EMAIL",
+   "value": "park895@corp.example.org",
+   "covered": 0.67
+  },
+  {
+   "id": "ko3",
+   "type": "PERSON",
+   "value": "류현연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko4",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 40",
+   "covered": 0.56
+  },
+  {
+   "id": "ko4",
+   "type": "PERSON",
+   "value": "이우하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko5",
+   "type": "PERSON",
+   "value": "류민태",
+   "covered": 0.0
+  },
+  {
+   "id": "ko6",
+   "type": "PERSON",
+   "value": "윤윤연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko6",
+   "type": "ACCOUNT",
+   "value": "608-5756-977758",
+   "covered": 0.0
+  },
+  {
+   "id": "ko7",
+   "type": "PHONE",
+   "value": "010-1405-5364",
+   "covered": 0.69
+  },
+  {
+   "id": "ko8",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 273",
+   "covered": 0.53
+  },
+  {
+   "id": "ko9",
+   "type": "PERSON",
+   "value": "황경나",
+   "covered": 0.0
+  },
+  {
+   "id": "ko10",
+   "type": "PERSON",
+   "value": "황현윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko10",
+   "type": "PHONE",
+   "value": "01088079601",
+   "covered": 0.0
+  },
+  {
+   "id": "ko10",
+   "type": "ACCOUNT",
+   "value": "136-3190-263084",
+   "covered": 0.4
+  },
+  {
+   "id": "ko11",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 월드컵북로 37",
+   "covered": 0.5
+  },
+  {
+   "id": "ko12",
+   "type": "EMAIL",
+   "value": "help483@example.com",
+   "covered": 0.58
+  },
+  {
+   "id": "ko13",
+   "type": "PERSON",
+   "value": "안경윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko14",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 254",
+   "covered": 0.0
+  },
+  {
+   "id": "ko14",
+   "type": "PHONE",
+   "value": "010-5204-8268",
+   "covered": 0.0
+  },
+  {
+   "id": "ko16",
+   "type": "ACCOUNT",
+   "value": "903-8322-755335-55",
+   "covered": 0.33
+  },
+  {
+   "id": "ko17",
+   "type": "PHONE",
+   "value": "010 7114 8930",
+   "covered": 0.0
+  },
+  {
+   "id": "ko18",
+   "type": "PERSON",
+   "value": "임예유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko18",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 100",
+   "covered": 0.0
+  },
+  {
+   "id": "ko19",
+   "type": "PERSON",
+   "value": "강준원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko20",
+   "type": "PERSON",
+   "value": "신원유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko20",
+   "type": "PHONE",
+   "value": "01010637192",
+   "covered": 0.0
+  },
+  {
+   "id": "ko20",
+   "type": "ACCOUNT",
+   "value": "530-2405-357656-30",
+   "covered": 0.5
+  },
+  {
+   "id": "ko21",
+   "type": "PERSON",
+   "value": "조경은",
+   "covered": 0.0
+  },
+  {
+   "id": "ko21",
+   "type": "ADDRESS",
+   "value": "서울특별시 종로구 올림픽로 231",
+   "covered": 0.0
+  },
+  {
+   "id": "ko22",
+   "type": "EMAIL",
+   "value": "lee851@example.com",
+   "covered": 0.61
+  },
+  {
+   "id": "ko23",
+   "type": "PERSON",
+   "value": "권유나",
+   "covered": 0.0
+  },
+  {
+   "id": "ko24",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 163",
+   "covered": 0.53
+  },
+  {
+   "id": "ko24",
+   "type": "PERSON",
+   "value": "한재연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko24",
+   "type": "PHONE",
+   "value": "010-2668-3307",
+   "covered": 0.0
+  },
+  {
+   "id": "ko25",
+   "type": "PERSON",
+   "value": "권지혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko26",
+   "type": "PERSON",
+   "value": "송도우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko26",
+   "type": "ACCOUNT",
+   "value": "711-8986-950658",
+   "covered": 0.0
+  },
+  {
+   "id": "ko27",
+   "type": "PHONE",
+   "value": "010-3371-7605",
+   "covered": 0.0
+  },
+  {
+   "id": "ko28",
+   "type": "PERSON",
+   "value": "송하유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko28",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 월드컵북로 24",
+   "covered": 0.0
+  },
+  {
+   "id": "ko30",
+   "type": "PERSON",
+   "value": "정호유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko30",
+   "type": "PHONE",
+   "value": "010-8581-2249",
+   "covered": 0.0
+  },
+  {
+   "id": "ko30",
+   "type": "ACCOUNT",
+   "value": "533-9325-191399-31",
+   "covered": 0.33
+  },
+  {
+   "id": "ko31",
+   "type": "PERSON",
+   "value": "안호유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko31",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 258",
+   "covered": 0.0
+  },
+  {
+   "id": "ko33",
+   "type": "PERSON",
+   "value": "신준서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko34",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 해운대로 196",
+   "covered": 0.79
+  },
+  {
+   "id": "ko34",
+   "type": "PERSON",
+   "value": "황재영",
+   "covered": 0.0
+  },
+  {
+   "id": "ko34",
+   "type": "PHONE",
+   "value": "010 3975 8980",
+   "covered": 0.0
+  },
+  {
+   "id": "ko35",
+   "type": "PERSON",
+   "value": "이예현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko36",
+   "type": "ACCOUNT",
+   "value": "391-8154-837501-45",
+   "covered": 0.33
+  },
+  {
+   "id": "ko37",
+   "type": "PHONE",
+   "value": "010 6333 5151",
+   "covered": 0.0
+  },
+  {
+   "id": "ko38",
+   "type": "PERSON",
+   "value": "정태예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko38",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 213",
+   "covered": 0.0
+  },
+  {
+   "id": "ko39",
+   "type": "PERSON",
+   "value": "안주현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko40",
+   "type": "PERSON",
+   "value": "장나도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko40",
+   "type": "PHONE",
+   "value": "01051287499",
+   "covered": 0.0
+  },
+  {
+   "id": "ko41",
+   "type": "PERSON",
+   "value": "신지현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko41",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 286",
+   "covered": 0.42
+  },
+  {
+   "id": "ko42",
+   "type": "EMAIL",
+   "value": "kim781@corp.example.org",
+   "covered": 0.7
+  },
+  {
+   "id": "ko43",
+   "type": "PERSON",
+   "value": "권수하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko44",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 271",
+   "covered": 0.53
+  },
+  {
+   "id": "ko44",
+   "type": "PERSON",
+   "value": "황성원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko44",
+   "type": "PHONE",
+   "value": "010 3913 5478",
+   "covered": 0.0
+  },
+  {
+   "id": "ko45",
+   "type": "PERSON",
+   "value": "정혜재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko46",
+   "type": "PERSON",
+   "value": "박승영",
+   "covered": 0.0
+  },
+  {
+   "id": "ko46",
+   "type": "ACCOUNT",
+   "value": "220-6826-290529-88",
+   "covered": 0.33
+  },
+  {
+   "id": "ko47",
+   "type": "PHONE",
+   "value": "010 6857 6033",
+   "covered": 0.0
+  },
+  {
+   "id": "ko48",
+   "type": "PERSON",
+   "value": "홍은재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko48",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 테헤란로 177",
+   "covered": 0.0
+  },
+  {
+   "id": "ko49",
+   "type": "PERSON",
+   "value": "황유호",
+   "covered": 0.0
+  },
+  {
+   "id": "ko50",
+   "type": "PERSON",
+   "value": "최하진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko50",
+   "type": "PHONE",
+   "value": "010 3041 2109",
+   "covered": 0.0
+  },
+  {
+   "id": "ko50",
+   "type": "ACCOUNT",
+   "value": "704-6791-589023",
+   "covered": 0.4
+  },
+  {
+   "id": "ko51",
+   "type": "PERSON",
+   "value": "서지영",
+   "covered": 0.0
+  },
+  {
+   "id": "ko51",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 231",
+   "covered": 0.26
+  },
+  {
+   "id": "ko52",
+   "type": "EMAIL",
+   "value": "kim392@example.net",
+   "covered": 0.61
+  },
+  {
+   "id": "ko53",
+   "type": "PERSON",
+   "value": "서은도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko54",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 267",
+   "covered": 0.0
+  },
+  {
+   "id": "ko54",
+   "type": "PERSON",
+   "value": "최연하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko54",
+   "type": "PHONE",
+   "value": "010 2865 4459",
+   "covered": 0.0
+  },
+  {
+   "id": "ko55",
+   "type": "PERSON",
+   "value": "박나영",
+   "covered": 0.0
+  },
+  {
+   "id": "ko56",
+   "type": "PERSON",
+   "value": "윤승현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko57",
+   "type": "PHONE",
+   "value": "010 3666 9758",
+   "covered": 0.0
+  },
+  {
+   "id": "ko58",
+   "type": "PERSON",
+   "value": "안혜준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko58",
+   "type": "ADDRESS",
+   "value": "서울특별시 종로구 올림픽로 87",
+   "covered": 0.0
+  },
+  {
+   "id": "ko59",
+   "type": "PERSON",
+   "value": "김성서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko60",
+   "type": "PERSON",
+   "value": "류민우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko60",
+   "type": "PHONE",
+   "value": "01048042077",
+   "covered": 0.0
+  },
+  {
+   "id": "ko60",
+   "type": "ACCOUNT",
+   "value": "180-8261-356319",
+   "covered": 0.4
+  },
+  {
+   "id": "ko61",
+   "type": "PERSON",
+   "value": "강현준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko61",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 270",
+   "covered": 0.0
+  },
+  {
+   "id": "ko63",
+   "type": "PERSON",
+   "value": "한도태",
+   "covered": 0.0
+  },
+  {
+   "id": "ko64",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 올림픽로 258",
+   "covered": 0.0
+  },
+  {
+   "id": "ko64",
+   "type": "PERSON",
+   "value": "황연도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko65",
+   "type": "PERSON",
+   "value": "정유은",
+   "covered": 0.0
+  },
+  {
+   "id": "ko66",
+   "type": "ACCOUNT",
+   "value": "438-5391-156928",
+   "covered": 0.0
+  },
+  {
+   "id": "ko67",
+   "type": "PHONE",
+   "value": "010-6821-5843",
+   "covered": 0.69
+  },
+  {
+   "id": "ko68",
+   "type": "PERSON",
+   "value": "장서혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko68",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 62",
+   "covered": 0.0
+  },
+  {
+   "id": "ko69",
+   "type": "PERSON",
+   "value": "조도서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko70",
+   "type": "PERSON",
+   "value": "신도준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko70",
+   "type": "PHONE",
+   "value": "010 7222 4619",
+   "covered": 0.0
+  },
+  {
+   "id": "ko70",
+   "type": "ACCOUNT",
+   "value": "168-9682-846717-53",
+   "covered": 0.33
+  },
+  {
+   "id": "ko71",
+   "type": "PERSON",
+   "value": "홍서재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko71",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 테헤란로 61",
+   "covered": 0.0
+  },
+  {
+   "id": "ko73",
+   "type": "PERSON",
+   "value": "최윤서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko74",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 47",
+   "covered": 0.0
+  },
+  {
+   "id": "ko74",
+   "type": "PERSON",
+   "value": "황유진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko74",
+   "type": "PHONE",
+   "value": "010-6109-9929",
+   "covered": 0.0
+  },
+  {
+   "id": "ko75",
+   "type": "PERSON",
+   "value": "송윤혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko76",
+   "type": "PERSON",
+   "value": "조승주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko76",
+   "type": "ACCOUNT",
+   "value": "924-4258-968156-33",
+   "covered": 0.33
+  },
+  {
+   "id": "ko78",
+   "type": "PERSON",
+   "value": "오준현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko78",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 158",
+   "covered": 0.53
+  },
+  {
+   "id": "ko80",
+   "type": "PERSON",
+   "value": "조윤태",
+   "covered": 0.0
+  },
+  {
+   "id": "ko80",
+   "type": "PHONE",
+   "value": "01041365389",
+   "covered": 0.0
+  },
+  {
+   "id": "ko80",
+   "type": "ACCOUNT",
+   "value": "851-27-220739-10",
+   "covered": 0.38
+  },
+  {
+   "id": "ko81",
+   "type": "PERSON",
+   "value": "이성성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko81",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 191",
+   "covered": 0.0
+  },
+  {
+   "id": "ko83",
+   "type": "PERSON",
+   "value": "정경성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko84",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 33",
+   "covered": 0.0
+  },
+  {
+   "id": "ko84",
+   "type": "PERSON",
+   "value": "황영하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko85",
+   "type": "PERSON",
+   "value": "황수예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko86",
+   "type": "PERSON",
+   "value": "최준수",
+   "covered": 0.0
+  },
+  {
+   "id": "ko86",
+   "type": "ACCOUNT",
+   "value": "608-3147-112477-25",
+   "covered": 0.33
+  },
+  {
+   "id": "ko87",
+   "type": "PHONE",
+   "value": "010 2516 3928",
+   "covered": 0.0
+  },
+  {
+   "id": "ko88",
+   "type": "PERSON",
+   "value": "김영혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko88",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 226",
+   "covered": 0.0
+  },
+  {
+   "id": "ko89",
+   "type": "PERSON",
+   "value": "윤준민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko90",
+   "type": "PERSON",
+   "value": "한우우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko90",
+   "type": "PHONE",
+   "value": "010-6590-1248",
+   "covered": 0.0
+  },
+  {
+   "id": "ko90",
+   "type": "ACCOUNT",
+   "value": "887-1494-872629-48",
+   "covered": 0.33
+  },
+  {
+   "id": "ko91",
+   "type": "PERSON",
+   "value": "안서서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko91",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 48",
+   "covered": 0.0
+  },
+  {
+   "id": "ko92",
+   "type": "EMAIL",
+   "value": "user113@example.net",
+   "covered": 0.58
+  },
+  {
+   "id": "ko93",
+   "type": "PERSON",
+   "value": "임성민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko94",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 월드컵북로 60",
+   "covered": 0.5
+  },
+  {
+   "id": "ko94",
+   "type": "PERSON",
+   "value": "권호영",
+   "covered": 0.0
+  },
+  {
+   "id": "ko94",
+   "type": "PHONE",
+   "value": "010 6727 5825",
+   "covered": 0.31
+  },
+  {
+   "id": "ko95",
+   "type": "PERSON",
+   "value": "서서진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko96",
+   "type": "PERSON",
+   "value": "이유혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko96",
+   "type": "ACCOUNT",
+   "value": "104-5313-755041",
+   "covered": 0.0
+  },
+  {
+   "id": "ko98",
+   "type": "PERSON",
+   "value": "권연준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko98",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 해운대로 230",
+   "covered": 0.0
+  },
+  {
+   "id": "ko99",
+   "type": "PERSON",
+   "value": "한주원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko100",
+   "type": "PERSON",
+   "value": "조혜성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko100",
+   "type": "ACCOUNT",
+   "value": "350-4850-263619",
+   "covered": 0.4
+  },
+  {
+   "id": "ko101",
+   "type": "PERSON",
+   "value": "정재지",
+   "covered": 0.0
+  },
+  {
+   "id": "ko101",
+   "type": "ADDRESS",
+   "value": "서울특별시 종로구 종로 121",
+   "covered": 0.0
+  },
+  {
+   "id": "ko102",
+   "type": "EMAIL",
+   "value": "park668@corp.example.org",
+   "covered": 0.67
+  },
+  {
+   "id": "ko103",
+   "type": "PERSON",
+   "value": "홍혜준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko104",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 102",
+   "covered": 0.0
+  },
+  {
+   "id": "ko104",
+   "type": "PERSON",
+   "value": "김예수",
+   "covered": 0.0
+  },
+  {
+   "id": "ko105",
+   "type": "PERSON",
+   "value": "최원서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko106",
+   "type": "ACCOUNT",
+   "value": "810-3744-815467",
+   "covered": 0.0
+  },
+  {
+   "id": "ko108",
+   "type": "PERSON",
+   "value": "강우경",
+   "covered": 0.0
+  },
+  {
+   "id": "ko108",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 250",
+   "covered": 0.0
+  },
+  {
+   "id": "ko109",
+   "type": "PERSON",
+   "value": "윤성수",
+   "covered": 0.0
+  },
+  {
+   "id": "ko110",
+   "type": "PERSON",
+   "value": "권민우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko110",
+   "type": "PHONE",
+   "value": "01012081876",
+   "covered": 0.0
+  },
+  {
+   "id": "ko110",
+   "type": "ACCOUNT",
+   "value": "586-6110-479027",
+   "covered": 0.4
+  },
+  {
+   "id": "ko111",
+   "type": "PERSON",
+   "value": "윤영재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko111",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 288",
+   "covered": 0.2
+  },
+  {
+   "id": "ko112",
+   "type": "EMAIL",
+   "value": "user234@example.net",
+   "covered": 0.58
+  },
+  {
+   "id": "ko113",
+   "type": "PERSON",
+   "value": "류호지",
+   "covered": 0.0
+  },
+  {
+   "id": "ko114",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 229",
+   "covered": 0.0
+  },
+  {
+   "id": "ko114",
+   "type": "PERSON",
+   "value": "신재혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko115",
+   "type": "PERSON",
+   "value": "오도민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko116",
+   "type": "PERSON",
+   "value": "이윤재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko116",
+   "type": "ACCOUNT",
+   "value": "460-9047-708899",
+   "covered": 0.0
+  },
+  {
+   "id": "ko118",
+   "type": "PERSON",
+   "value": "홍현성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko118",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 41",
+   "covered": 0.0
+  },
+  {
+   "id": "ko119",
+   "type": "PERSON",
+   "value": "오하민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko120",
+   "type": "PERSON",
+   "value": "이연승",
+   "covered": 0.0
+  },
+  {
+   "id": "ko120",
+   "type": "PHONE",
+   "value": "01099171803",
+   "covered": 0.0
+  },
+  {
+   "id": "ko120",
+   "type": "ACCOUNT",
+   "value": "770-3418-964043-72",
+   "covered": 0.33
+  },
+  {
+   "id": "ko121",
+   "type": "PERSON",
+   "value": "박유서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko121",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 74",
+   "covered": 0.28
+  },
+  {
+   "id": "ko123",
+   "type": "PERSON",
+   "value": "안재민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko124",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 해운대로 137",
+   "covered": 0.53
+  },
+  {
+   "id": "ko124",
+   "type": "PERSON",
+   "value": "이예민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko124",
+   "type": "PHONE",
+   "value": "010 9853 9883",
+   "covered": 0.0
+  },
+  {
+   "id": "ko125",
+   "type": "PERSON",
+   "value": "한수윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko126",
+   "type": "ACCOUNT",
+   "value": "508-2441-467000",
+   "covered": 0.0
+  },
+  {
+   "id": "ko128",
+   "type": "PERSON",
+   "value": "박도서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko128",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 180",
+   "covered": 0.53
+  },
+  {
+   "id": "ko130",
+   "type": "PERSON",
+   "value": "안호진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko130",
+   "type": "PHONE",
+   "value": "01081215258",
+   "covered": 0.0
+  },
+  {
+   "id": "ko130",
+   "type": "ACCOUNT",
+   "value": "266-3629-715398-94",
+   "covered": 0.33
+  },
+  {
+   "id": "ko131",
+   "type": "PERSON",
+   "value": "오현서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko131",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 41",
+   "covered": 0.0
+  },
+  {
+   "id": "ko133",
+   "type": "PERSON",
+   "value": "서윤원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko134",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 35",
+   "covered": 0.0
+  },
+  {
+   "id": "ko134",
+   "type": "PERSON",
+   "value": "이예민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko135",
+   "type": "PERSON",
+   "value": "강호진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko136",
+   "type": "ACCOUNT",
+   "value": "609-7308-855273-82",
+   "covered": 0.33
+  },
+  {
+   "id": "ko137",
+   "type": "PHONE",
+   "value": "010-5787-9165",
+   "covered": 0.0
+  },
+  {
+   "id": "ko138",
+   "type": "PERSON",
+   "value": "신나하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko138",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 44",
+   "covered": 0.0
+  },
+  {
+   "id": "ko140",
+   "type": "PERSON",
+   "value": "홍유예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko140",
+   "type": "PHONE",
+   "value": "010 7650 4382",
+   "covered": 0.0
+  },
+  {
+   "id": "ko140",
+   "type": "ACCOUNT",
+   "value": "453-7796-181477",
+   "covered": 0.4
+  },
+  {
+   "id": "ko141",
+   "type": "PERSON",
+   "value": "윤재호",
+   "covered": 0.0
+  },
+  {
+   "id": "ko141",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 126",
+   "covered": 0.53
+  },
+  {
+   "id": "ko142",
+   "type": "EMAIL",
+   "value": "user829@example.com",
+   "covered": 0.58
+  },
+  {
+   "id": "ko143",
+   "type": "PERSON",
+   "value": "윤은나",
+   "covered": 0.0
+  },
+  {
+   "id": "ko144",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 275",
+   "covered": 0.0
+  },
+  {
+   "id": "ko144",
+   "type": "PHONE",
+   "value": "010-3708-9243",
+   "covered": 0.0
+  },
+  {
+   "id": "ko145",
+   "type": "PERSON",
+   "value": "류민도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko146",
+   "type": "PERSON",
+   "value": "오혜주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko146",
+   "type": "ACCOUNT",
+   "value": "171-1596-199822-78",
+   "covered": 0.33
+  },
+  {
+   "id": "ko148",
+   "type": "PERSON",
+   "value": "장경서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko148",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 64",
+   "covered": 0.0
+  },
+  {
+   "id": "ko150",
+   "type": "PERSON",
+   "value": "임진연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko150",
+   "type": "PHONE",
+   "value": "01026748107",
+   "covered": 0.0
+  },
+  {
+   "id": "ko150",
+   "type": "ACCOUNT",
+   "value": "616-1948-902120-78",
+   "covered": 0.33
+  },
+  {
+   "id": "ko151",
+   "type": "PERSON",
+   "value": "홍수우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko151",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 291",
+   "covered": 0.0
+  },
+  {
+   "id": "ko152",
+   "type": "EMAIL",
+   "value": "park504@example.com",
+   "covered": 0.58
+  },
+  {
+   "id": "ko153",
+   "type": "PERSON",
+   "value": "임주서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko154",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 259",
+   "covered": 0.53
+  },
+  {
+   "id": "ko154",
+   "type": "PERSON",
+   "value": "정승지",
+   "covered": 0.0
+  },
+  {
+   "id": "ko155",
+   "type": "PERSON",
+   "value": "권태지",
+   "covered": 0.0
+  },
+  {
+   "id": "ko156",
+   "type": "PERSON",
+   "value": "이수윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko156",
+   "type": "ACCOUNT",
+   "value": "943-8461-922115-45",
+   "covered": 0.33
+  },
+  {
+   "id": "ko157",
+   "type": "PHONE",
+   "value": "010-1178-9567",
+   "covered": 0.69
+  },
+  {
+   "id": "ko158",
+   "type": "PERSON",
+   "value": "조서우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko158",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 올림픽로 106",
+   "covered": 0.0
+  },
+  {
+   "id": "ko159",
+   "type": "PERSON",
+   "value": "권지유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko160",
+   "type": "PERSON",
+   "value": "오태성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko160",
+   "type": "ACCOUNT",
+   "value": "153-2912-940551-39",
+   "covered": 0.33
+  },
+  {
+   "id": "ko161",
+   "type": "PERSON",
+   "value": "조도진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko161",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 281",
+   "covered": 0.0
+  },
+  {
+   "id": "ko162",
+   "type": "EMAIL",
+   "value": "park585@example.net",
+   "covered": 0.58
+  },
+  {
+   "id": "ko163",
+   "type": "PERSON",
+   "value": "임경윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko164",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 254",
+   "covered": 0.0
+  },
+  {
+   "id": "ko164",
+   "type": "PERSON",
+   "value": "조지준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko164",
+   "type": "PHONE",
+   "value": "010-6316-5856",
+   "covered": 0.0
+  },
+  {
+   "id": "ko165",
+   "type": "PERSON",
+   "value": "임우진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko166",
+   "type": "PERSON",
+   "value": "류예승",
+   "covered": 0.0
+  },
+  {
+   "id": "ko166",
+   "type": "ACCOUNT",
+   "value": "538-5247-342097",
+   "covered": 0.0
+  },
+  {
+   "id": "ko167",
+   "type": "PHONE",
+   "value": "010-1284-4067",
+   "covered": 0.0
+  },
+  {
+   "id": "ko168",
+   "type": "PERSON",
+   "value": "최준주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko168",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 올림픽로 78",
+   "covered": 0.47
+  },
+  {
+   "id": "ko169",
+   "type": "PERSON",
+   "value": "오나예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko170",
+   "type": "PERSON",
+   "value": "강준호",
+   "covered": 0.0
+  },
+  {
+   "id": "ko170",
+   "type": "PHONE",
+   "value": "010-6408-8645",
+   "covered": 0.0
+  },
+  {
+   "id": "ko170",
+   "type": "ACCOUNT",
+   "value": "501-157-945664",
+   "covered": 0.71
+  },
+  {
+   "id": "ko171",
+   "type": "PERSON",
+   "value": "박주준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko171",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 182",
+   "covered": 0.0
+  },
+  {
+   "id": "ko172",
+   "type": "EMAIL",
+   "value": "park144@example.net",
+   "covered": 0.58
+  },
+  {
+   "id": "ko173",
+   "type": "PERSON",
+   "value": "권지승",
+   "covered": 0.0
+  },
+  {
+   "id": "ko174",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 140",
+   "covered": 0.0
+  },
+  {
+   "id": "ko174",
+   "type": "PERSON",
+   "value": "황원원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko175",
+   "type": "PERSON",
+   "value": "신서준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko176",
+   "type": "PERSON",
+   "value": "한나경",
+   "covered": 0.0
+  },
+  {
+   "id": "ko176",
+   "type": "ACCOUNT",
+   "value": "412-386-124401-71",
+   "covered": 0.59
+  },
+  {
+   "id": "ko177",
+   "type": "PHONE",
+   "value": "010 1694 7376",
+   "covered": 0.62
+  },
+  {
+   "id": "ko178",
+   "type": "PERSON",
+   "value": "신하진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko178",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 월드컵북로 250",
+   "covered": 0.0
+  },
+  {
+   "id": "ko179",
+   "type": "PERSON",
+   "value": "최호연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko180",
+   "type": "ACCOUNT",
+   "value": "396-3589-206668-99",
+   "covered": 0.33
+  },
+  {
+   "id": "ko181",
+   "type": "PERSON",
+   "value": "김지하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko181",
+   "type": "ADDRESS",
+   "value": "서울특별시 강남구 테헤란로 110",
+   "covered": 0.0
+  },
+  {
+   "id": "ko183",
+   "type": "PERSON",
+   "value": "윤경주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko184",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 173",
+   "covered": 0.53
+  },
+  {
+   "id": "ko184",
+   "type": "PERSON",
+   "value": "송주민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko184",
+   "type": "PHONE",
+   "value": "010 2178 7958",
+   "covered": 0.31
+  },
+  {
+   "id": "ko185",
+   "type": "PERSON",
+   "value": "최수민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko186",
+   "type": "PERSON",
+   "value": "송민서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko186",
+   "type": "ACCOUNT",
+   "value": "312-4073-469316",
+   "covered": 0.0
+  },
+  {
+   "id": "ko187",
+   "type": "PHONE",
+   "value": "010-8909-5691",
+   "covered": 0.0
+  },
+  {
+   "id": "ko188",
+   "type": "PERSON",
+   "value": "정성연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko188",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 올림픽로 220",
+   "covered": 0.0
+  },
+  {
+   "id": "ko190",
+   "type": "PHONE",
+   "value": "010-9408-2492",
+   "covered": 0.0
+  },
+  {
+   "id": "ko191",
+   "type": "PERSON",
+   "value": "오우예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko191",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 229",
+   "covered": 0.2
+  },
+  {
+   "id": "ko192",
+   "type": "EMAIL",
+   "value": "lee565@example.net",
+   "covered": 0.61
+  },
+  {
+   "id": "ko193",
+   "type": "PERSON",
+   "value": "이경도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko194",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 158",
+   "covered": 0.2
+  },
+  {
+   "id": "ko194",
+   "type": "PERSON",
+   "value": "한유혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko195",
+   "type": "PERSON",
+   "value": "장혜윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko196",
+   "type": "PERSON",
+   "value": "윤경은",
+   "covered": 0.0
+  },
+  {
+   "id": "ko196",
+   "type": "ACCOUNT",
+   "value": "273-55-982038",
+   "covered": 0.0
+  },
+  {
+   "id": "ko197",
+   "type": "PHONE",
+   "value": "010 3585 1945",
+   "covered": 0.31
+  },
+  {
+   "id": "ko198",
+   "type": "PERSON",
+   "value": "오현연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko198",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 285",
+   "covered": 0.0
+  },
+  {
+   "id": "en0",
+   "type": "ACCOUNT",
+   "value": "597-9347-844369-33",
+   "covered": 0.33
+  },
+  {
+   "id": "en3",
+   "type": "ADDRESS",
+   "value": "739 Pine Road, Fairmont",
+   "covered": 0.74
+  },
+  {
+   "id": "en5",
+   "type": "ACCOUNT",
+   "value": "234-2900-835982-85",
+   "covered": 0.33
+  },
+  {
+   "id": "en8",
+   "type": "ADDRESS",
+   "value": "646 Elm Drive, Springfield",
+   "covered": 0.42
+  },
+  {
+   "id": "en10",
+   "type": "ACCOUNT",
+   "value": "767-7230-583121",
+   "covered": 0.4
+  },
+  {
+   "id": "en13",
+   "type": "ADDRESS",
+   "value": "98 Elm Drive, Lakeview",
+   "covered": 0.36
+  },
+  {
+   "id": "en15",
+   "type": "ACCOUNT",
+   "value": "412-2550-889227",
+   "covered": 0.4
+  },
+  {
+   "id": "en18",
+   "type": "ADDRESS",
+   "value": "878 Maple Ave, Lakeview",
+   "covered": 0.74
+  },
+  {
+   "id": "en20",
+   "type": "ACCOUNT",
+   "value": "267-7397-997137-69",
+   "covered": 0.33
+  },
+  {
+   "id": "en23",
+   "type": "ADDRESS",
+   "value": "392 Oak Street, Riverton",
+   "covered": 0.33
+  },
+  {
+   "id": "en25",
+   "type": "ACCOUNT",
+   "value": "470-3715-837607-75",
+   "covered": 0.33
+  },
+  {
+   "id": "en28",
+   "type": "ADDRESS",
+   "value": "155 Maple Ave, Fairmont",
+   "covered": 0.74
+  },
+  {
+   "id": "en30",
+   "type": "ACCOUNT",
+   "value": "703-1400-329147-96",
+   "covered": 0.33
+  },
+  {
+   "id": "en33",
+   "type": "ADDRESS",
+   "value": "374 Pine Road, Lakeview",
+   "covered": 0.35
+  },
+  {
+   "id": "en35",
+   "type": "ACCOUNT",
+   "value": "242-8925-463762-66",
+   "covered": 0.33
+  },
+  {
+   "id": "en38",
+   "type": "ADDRESS",
+   "value": "495 Oak Street, Lakeview",
+   "covered": 0.33
+  },
+  {
+   "id": "en40",
+   "type": "ACCOUNT",
+   "value": "638-6116-582437",
+   "covered": 0.4
+  },
+  {
+   "id": "en43",
+   "type": "ADDRESS",
+   "value": "326 Cedar Lane, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en45",
+   "type": "ACCOUNT",
+   "value": "514-800-860729",
+   "covered": 0.71
+  },
+  {
+   "id": "en48",
+   "type": "ADDRESS",
+   "value": "150 Pine Road, Springfield",
+   "covered": 0.77
+  },
+  {
+   "id": "en53",
+   "type": "ADDRESS",
+   "value": "665 Oak Street, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en55",
+   "type": "ACCOUNT",
+   "value": "855-2848-698991-63",
+   "covered": 0.33
+  },
+  {
+   "id": "en58",
+   "type": "ADDRESS",
+   "value": "454 Pine Road, Fairmont",
+   "covered": 0.74
+  },
+  {
+   "id": "en60",
+   "type": "ACCOUNT",
+   "value": "693-1907-569167-55",
+   "covered": 0.33
+  },
+  {
+   "id": "en63",
+   "type": "ADDRESS",
+   "value": "804 Oak Street, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en65",
+   "type": "ACCOUNT",
+   "value": "963-641-190177",
+   "covered": 0.71
+  },
+  {
+   "id": "en68",
+   "type": "ADDRESS",
+   "value": "994 Elm Drive, Fairmont",
+   "covered": 0.74
+  },
+  {
+   "id": "en70",
+   "type": "ACCOUNT",
+   "value": "189-2145-305206",
+   "covered": 0.4
+  },
+  {
+   "id": "en73",
+   "type": "ADDRESS",
+   "value": "932 Cedar Lane, Riverton",
+   "covered": 0.75
+  },
+  {
+   "id": "en75",
+   "type": "PERSON",
+   "value": "Emily Foster",
+   "covered": 0.0
+  },
+  {
+   "id": "en75",
+   "type": "ACCOUNT",
+   "value": "759-8468-711633",
+   "covered": 0.4
+  },
+  {
+   "id": "en78",
+   "type": "ADDRESS",
+   "value": "797 Oak Street, Lakeview",
+   "covered": 0.33
+  },
+  {
+   "id": "nko0",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko1",
+   "type": "FALSE_ALARM",
+   "value": [
+    "KB-2291-03"
+   ]
+  },
+  {
+   "id": "nko2",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2026-11-30"
+   ]
+  },
+  {
+   "id": "nko4",
+   "type": "FALSE_ALARM",
+   "value": [
+    "9시에"
+   ]
+  },
+  {
+   "id": "nko6",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko8",
+   "type": "FALSE_ALARM",
+   "value": [
+    "정기예금 12개월"
+   ]
+  },
+  {
+   "id": "nko10",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko11",
+   "type": "FALSE_ALARM",
+   "value": [
+    "KB-2291-03"
+   ]
+  },
+  {
+   "id": "nko12",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2026-11-30"
+   ]
+  },
+  {
+   "id": "nko14",
+   "type": "FALSE_ALARM",
+   "value": [
+    "9시에"
+   ]
+  },
+  {
+   "id": "nko16",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko18",
+   "type": "FALSE_ALARM",
+   "value": [
+    "정기예금 12개월"
+   ]
+  },
+  {
+   "id": "nko20",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko21",
+   "type": "FALSE_ALARM",
+   "value": [
+    "KB-2291-03"
+   ]
+  },
+  {
+   "id": "nko22",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2026-11-30"
+   ]
+  },
+  {
+   "id": "nko24",
+   "type": "FALSE_ALARM",
+   "value": [
+    "9시에"
+   ]
+  },
+  {
+   "id": "nko26",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko28",
+   "type": "FALSE_ALARM",
+   "value": [
+    "정기예금 12개월"
+   ]
+  },
+  {
+   "id": "nen0",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen1",
+   "type": "FALSE_ALARM",
+   "value": [
+    "s3",
+    "s3"
+   ]
+  },
+  {
+   "id": "nen2",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Amazon S3",
+    "S3"
+   ]
+  },
+  {
+   "id": "nen3",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Google Drive API",
+    "v3"
+   ]
+  },
+  {
+   "id": "nen4",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2026-11-30T01:00:00Z."
+   ]
+  },
+  {
+   "id": "nen5",
+   "type": "FALSE_ALARM",
+   "value": [
+    "every 90 days"
+   ]
+  },
+  {
+   "id": "nen6",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen7",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  },
+  {
+   "id": "nen8",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen9",
+   "type": "FALSE_ALARM",
+   "value": [
+    "s3",
+    "s3"
+   ]
+  },
+  {
+   "id": "nen10",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Amazon S3",
+    "S3"
+   ]
+  },
+  {
+   "id": "nen11",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Google Drive API",
+    "v3"
+   ]
+  },
+  {
+   "id": "nen12",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2026-11-30T01:00:00Z."
+   ]
+  },
+  {
+   "id": "nen13",
+   "type": "FALSE_ALARM",
+   "value": [
+    "every 90 days"
+   ]
+  },
+  {
+   "id": "nen14",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen15",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  },
+  {
+   "id": "nen16",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen17",
+   "type": "FALSE_ALARM",
+   "value": [
+    "s3",
+    "s3"
+   ]
+  },
+  {
+   "id": "nen18",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Amazon S3",
+    "S3"
+   ]
+  },
+  {
+   "id": "nen19",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Google Drive API",
+    "v3"
+   ]
+  },
+  {
+   "id": "nen20",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2026-11-30T01:00:00Z."
+   ]
+  },
+  {
+   "id": "nen21",
+   "type": "FALSE_ALARM",
+   "value": [
+    "every 90 days"
+   ]
+  },
+  {
+   "id": "nen22",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen23",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  }
+ ],
+ "Presidio 한국어 설정(spaCy sm)": [
+  {
+   "id": "ko1",
+   "type": "PERSON",
+   "value": "장윤원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko1",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 월드컵북로 52",
+   "covered": 0.28
+  },
+  {
+   "id": "ko2",
+   "type": "EMAIL",
+   "value": "park895@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko4",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 40",
+   "covered": 0.22
+  },
+  {
+   "id": "ko4",
+   "type": "PERSON",
+   "value": "이우하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko8",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 273",
+   "covered": 0.21
+  },
+  {
+   "id": "ko10",
+   "type": "PERSON",
+   "value": "황현윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko11",
+   "type": "PERSON",
+   "value": "안예혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko11",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 월드컵북로 37",
+   "covered": 0.78
+  },
+  {
+   "id": "ko12",
+   "type": "EMAIL",
+   "value": "help483@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko14",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 254",
+   "covered": 0.8
+  },
+  {
+   "id": "ko14",
+   "type": "PERSON",
+   "value": "홍지주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko16",
+   "type": "PERSON",
+   "value": "정유성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko18",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 100",
+   "covered": 0.8
+  },
+  {
+   "id": "ko20",
+   "type": "PERSON",
+   "value": "신원유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko21",
+   "type": "PERSON",
+   "value": "조경은",
+   "covered": 0.0
+  },
+  {
+   "id": "ko21",
+   "type": "ADDRESS",
+   "value": "서울특별시 종로구 올림픽로 231",
+   "covered": 0.28
+  },
+  {
+   "id": "ko22",
+   "type": "EMAIL",
+   "value": "lee851@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko24",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 163",
+   "covered": 0.21
+  },
+  {
+   "id": "ko24",
+   "type": "PERSON",
+   "value": "한재연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko25",
+   "type": "PERSON",
+   "value": "권지혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko28",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 월드컵북로 24",
+   "covered": 0.28
+  },
+  {
+   "id": "ko29",
+   "type": "PERSON",
+   "value": "황예예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko30",
+   "type": "PERSON",
+   "value": "정호유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko31",
+   "type": "PERSON",
+   "value": "안호유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko31",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 258",
+   "covered": 0.8
+  },
+  {
+   "id": "ko32",
+   "type": "EMAIL",
+   "value": "cs520@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko33",
+   "type": "PERSON",
+   "value": "신준서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko34",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 해운대로 196",
+   "covered": 0.21
+  },
+  {
+   "id": "ko35",
+   "type": "PERSON",
+   "value": "이예현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko38",
+   "type": "PERSON",
+   "value": "정태예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko38",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 213",
+   "covered": 0.8
+  },
+  {
+   "id": "ko41",
+   "type": "PERSON",
+   "value": "신지현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko41",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 286",
+   "covered": 0.21
+  },
+  {
+   "id": "ko42",
+   "type": "EMAIL",
+   "value": "kim781@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko44",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 271",
+   "covered": 0.21
+  },
+  {
+   "id": "ko44",
+   "type": "PERSON",
+   "value": "황성원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko48",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 테헤란로 177",
+   "covered": 0.72
+  },
+  {
+   "id": "ko50",
+   "type": "PERSON",
+   "value": "최하진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko51",
+   "type": "PERSON",
+   "value": "서지영",
+   "covered": 0.0
+  },
+  {
+   "id": "ko51",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 231",
+   "covered": 0.21
+  },
+  {
+   "id": "ko52",
+   "type": "EMAIL",
+   "value": "kim392@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko54",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 267",
+   "covered": 0.8
+  },
+  {
+   "id": "ko58",
+   "type": "PERSON",
+   "value": "안혜준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko58",
+   "type": "ADDRESS",
+   "value": "서울특별시 종로구 올림픽로 87",
+   "covered": 0.29
+  },
+  {
+   "id": "ko61",
+   "type": "PERSON",
+   "value": "강현준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko61",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 270",
+   "covered": 0.8
+  },
+  {
+   "id": "ko62",
+   "type": "EMAIL",
+   "value": "cs480@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko64",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 올림픽로 258",
+   "covered": 0.44
+  },
+  {
+   "id": "ko64",
+   "type": "PERSON",
+   "value": "황연도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko66",
+   "type": "PERSON",
+   "value": "황승은",
+   "covered": 0.0
+  },
+  {
+   "id": "ko68",
+   "type": "PERSON",
+   "value": "장서혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko68",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 62",
+   "covered": 0.84
+  },
+  {
+   "id": "ko69",
+   "type": "PERSON",
+   "value": "조도서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko70",
+   "type": "PERSON",
+   "value": "신도준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko71",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 테헤란로 61",
+   "covered": 0.29
+  },
+  {
+   "id": "ko72",
+   "type": "EMAIL",
+   "value": "cs298@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko74",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 47",
+   "covered": 0.84
+  },
+  {
+   "id": "ko74",
+   "type": "PERSON",
+   "value": "황유진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko76",
+   "type": "PERSON",
+   "value": "조승주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko78",
+   "type": "PERSON",
+   "value": "오준현",
+   "covered": 0.0
+  },
+  {
+   "id": "ko78",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 158",
+   "covered": 0.0
+  },
+  {
+   "id": "ko80",
+   "type": "PERSON",
+   "value": "조윤태",
+   "covered": 0.0
+  },
+  {
+   "id": "ko81",
+   "type": "PERSON",
+   "value": "이성성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko81",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 191",
+   "covered": 0.8
+  },
+  {
+   "id": "ko82",
+   "type": "EMAIL",
+   "value": "cs941@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko84",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 33",
+   "covered": 0.84
+  },
+  {
+   "id": "ko84",
+   "type": "PERSON",
+   "value": "황영하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko86",
+   "type": "PERSON",
+   "value": "최준수",
+   "covered": 0.0
+  },
+  {
+   "id": "ko88",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 226",
+   "covered": 0.8
+  },
+  {
+   "id": "ko90",
+   "type": "PERSON",
+   "value": "한우우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko91",
+   "type": "PERSON",
+   "value": "안서서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko91",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 48",
+   "covered": 0.84
+  },
+  {
+   "id": "ko92",
+   "type": "EMAIL",
+   "value": "user113@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko94",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 월드컵북로 60",
+   "covered": 0.28
+  },
+  {
+   "id": "ko94",
+   "type": "PERSON",
+   "value": "권호영",
+   "covered": 0.0
+  },
+  {
+   "id": "ko95",
+   "type": "PERSON",
+   "value": "서서진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko96",
+   "type": "PERSON",
+   "value": "이유혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko98",
+   "type": "PERSON",
+   "value": "권연준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko98",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 해운대로 230",
+   "covered": 0.21
+  },
+  {
+   "id": "ko99",
+   "type": "PERSON",
+   "value": "한주원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko100",
+   "type": "PERSON",
+   "value": "조혜성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko101",
+   "type": "PERSON",
+   "value": "정재지",
+   "covered": 0.0
+  },
+  {
+   "id": "ko102",
+   "type": "EMAIL",
+   "value": "park668@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko104",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 102",
+   "covered": 0.8
+  },
+  {
+   "id": "ko106",
+   "type": "PERSON",
+   "value": "임지경",
+   "covered": 0.0
+  },
+  {
+   "id": "ko108",
+   "type": "PERSON",
+   "value": "강우경",
+   "covered": 0.0
+  },
+  {
+   "id": "ko108",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 250",
+   "covered": 0.8
+  },
+  {
+   "id": "ko110",
+   "type": "PERSON",
+   "value": "권민우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko111",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 288",
+   "covered": 0.8
+  },
+  {
+   "id": "ko112",
+   "type": "EMAIL",
+   "value": "user234@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko114",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 229",
+   "covered": 0.8
+  },
+  {
+   "id": "ko114",
+   "type": "PERSON",
+   "value": "신재혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko115",
+   "type": "PERSON",
+   "value": "오도민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko116",
+   "type": "PERSON",
+   "value": "이윤재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko118",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 41",
+   "covered": 0.84
+  },
+  {
+   "id": "ko119",
+   "type": "PERSON",
+   "value": "오하민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko120",
+   "type": "PERSON",
+   "value": "이연승",
+   "covered": 0.0
+  },
+  {
+   "id": "ko121",
+   "type": "PERSON",
+   "value": "박유서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko121",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 74",
+   "covered": 0.22
+  },
+  {
+   "id": "ko122",
+   "type": "EMAIL",
+   "value": "kim383@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko124",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 해운대로 137",
+   "covered": 0.21
+  },
+  {
+   "id": "ko124",
+   "type": "PERSON",
+   "value": "이예민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko125",
+   "type": "PERSON",
+   "value": "한수윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko126",
+   "type": "PERSON",
+   "value": "임주태",
+   "covered": 0.0
+  },
+  {
+   "id": "ko128",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 180",
+   "covered": 0.21
+  },
+  {
+   "id": "ko130",
+   "type": "PERSON",
+   "value": "안호진",
+   "covered": 0.0
+  },
+  {
+   "id": "ko131",
+   "type": "PERSON",
+   "value": "오현서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko131",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 41",
+   "covered": 0.84
+  },
+  {
+   "id": "ko132",
+   "type": "EMAIL",
+   "value": "cs883@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko134",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 35",
+   "covered": 0.84
+  },
+  {
+   "id": "ko134",
+   "type": "PERSON",
+   "value": "이예민",
+   "covered": 0.0
+  },
+  {
+   "id": "ko136",
+   "type": "PERSON",
+   "value": "신재도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko138",
+   "type": "PERSON",
+   "value": "신나하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko138",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 44",
+   "covered": 0.22
+  },
+  {
+   "id": "ko141",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 126",
+   "covered": 0.21
+  },
+  {
+   "id": "ko142",
+   "type": "EMAIL",
+   "value": "user829@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko144",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 275",
+   "covered": 0.8
+  },
+  {
+   "id": "ko144",
+   "type": "PERSON",
+   "value": "장재하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko146",
+   "type": "PERSON",
+   "value": "오혜주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko148",
+   "type": "PERSON",
+   "value": "장경서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko148",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 64",
+   "covered": 0.84
+  },
+  {
+   "id": "ko150",
+   "type": "PERSON",
+   "value": "임진연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko151",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 291",
+   "covered": 0.8
+  },
+  {
+   "id": "ko152",
+   "type": "EMAIL",
+   "value": "park504@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko154",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 259",
+   "covered": 0.37
+  },
+  {
+   "id": "ko154",
+   "type": "PERSON",
+   "value": "정승지",
+   "covered": 0.0
+  },
+  {
+   "id": "ko158",
+   "type": "PERSON",
+   "value": "조서우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko158",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 올림픽로 106",
+   "covered": 0.28
+  },
+  {
+   "id": "ko159",
+   "type": "PERSON",
+   "value": "권지유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko160",
+   "type": "PERSON",
+   "value": "오태성",
+   "covered": 0.0
+  },
+  {
+   "id": "ko161",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 281",
+   "covered": 0.8
+  },
+  {
+   "id": "ko162",
+   "type": "EMAIL",
+   "value": "park585@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko164",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 254",
+   "covered": 0.8
+  },
+  {
+   "id": "ko164",
+   "type": "PERSON",
+   "value": "조지준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko168",
+   "type": "PERSON",
+   "value": "최준주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko168",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 올림픽로 78",
+   "covered": 0.29
+  },
+  {
+   "id": "ko169",
+   "type": "PERSON",
+   "value": "오나예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko171",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 182",
+   "covered": 0.8
+  },
+  {
+   "id": "ko172",
+   "type": "EMAIL",
+   "value": "park144@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko174",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 140",
+   "covered": 0.8
+  },
+  {
+   "id": "ko174",
+   "type": "PERSON",
+   "value": "황원원",
+   "covered": 0.0
+  },
+  {
+   "id": "ko175",
+   "type": "PERSON",
+   "value": "신서준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko178",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 월드컵북로 250",
+   "covered": 0.26
+  },
+  {
+   "id": "ko179",
+   "type": "PERSON",
+   "value": "최호연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko180",
+   "type": "PERSON",
+   "value": "최예윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko181",
+   "type": "ADDRESS",
+   "value": "서울특별시 강남구 테헤란로 110",
+   "covered": 0.72
+  },
+  {
+   "id": "ko184",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 173",
+   "covered": 0.21
+  },
+  {
+   "id": "ko188",
+   "type": "PERSON",
+   "value": "정성연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko188",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 올림픽로 220",
+   "covered": 0.28
+  },
+  {
+   "id": "ko189",
+   "type": "PERSON",
+   "value": "최도나",
+   "covered": 0.0
+  },
+  {
+   "id": "ko191",
+   "type": "PERSON",
+   "value": "오우예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko191",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 229",
+   "covered": 0.8
+  },
+  {
+   "id": "ko192",
+   "type": "EMAIL",
+   "value": "lee565@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko194",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 158",
+   "covered": 0.8
+  },
+  {
+   "id": "ko194",
+   "type": "PERSON",
+   "value": "한유혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko195",
+   "type": "PERSON",
+   "value": "장혜윤",
+   "covered": 0.0
+  },
+  {
+   "id": "ko198",
+   "type": "PERSON",
+   "value": "오현연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko198",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 285",
+   "covered": 0.8
+  },
+  {
+   "id": "ko199",
+   "type": "PERSON",
+   "value": "최영연",
+   "covered": 0.0
+  },
+  {
+   "id": "en0",
+   "type": "PERSON",
+   "value": "Lucas Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en3",
+   "type": "ADDRESS",
+   "value": "739 Pine Road, Fairmont",
+   "covered": 0.0
+  },
+  {
+   "id": "en8",
+   "type": "ADDRESS",
+   "value": "646 Elm Drive, Springfield",
+   "covered": 0.42
+  },
+  {
+   "id": "en9",
+   "type": "PERSON",
+   "value": "Olivia Ward",
+   "covered": 0.0
+  },
+  {
+   "id": "en13",
+   "type": "ADDRESS",
+   "value": "98 Elm Drive, Lakeview",
+   "covered": 0.36
+  },
+  {
+   "id": "en18",
+   "type": "ADDRESS",
+   "value": "878 Maple Ave, Lakeview",
+   "covered": 0.35
+  },
+  {
+   "id": "en19",
+   "type": "PERSON",
+   "value": "Grace Reed",
+   "covered": 0.0
+  },
+  {
+   "id": "en23",
+   "type": "ADDRESS",
+   "value": "392 Oak Street, Riverton",
+   "covered": 0.75
+  },
+  {
+   "id": "en24",
+   "type": "PERSON",
+   "value": "Chloe Ward",
+   "covered": 0.0
+  },
+  {
+   "id": "en28",
+   "type": "ADDRESS",
+   "value": "155 Maple Ave, Fairmont",
+   "covered": 0.0
+  },
+  {
+   "id": "en33",
+   "type": "ADDRESS",
+   "value": "374 Pine Road, Lakeview",
+   "covered": 0.0
+  },
+  {
+   "id": "en35",
+   "type": "PERSON",
+   "value": "Lucas Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en38",
+   "type": "ADDRESS",
+   "value": "495 Oak Street, Lakeview",
+   "covered": 0.33
+  },
+  {
+   "id": "en40",
+   "type": "PERSON",
+   "value": "Olivia Ward",
+   "covered": 0.0
+  },
+  {
+   "id": "en43",
+   "type": "ADDRESS",
+   "value": "326 Cedar Lane, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en48",
+   "type": "ADDRESS",
+   "value": "150 Pine Road, Springfield",
+   "covered": 0.77
+  },
+  {
+   "id": "en49",
+   "type": "PERSON",
+   "value": "Chloe Reed",
+   "covered": 0.0
+  },
+  {
+   "id": "en53",
+   "type": "ADDRESS",
+   "value": "665 Oak Street, Springfield",
+   "covered": 0.78
+  },
+  {
+   "id": "en54",
+   "type": "PERSON",
+   "value": "Olivia Reed",
+   "covered": 0.0
+  },
+  {
+   "id": "en58",
+   "type": "ADDRESS",
+   "value": "454 Pine Road, Fairmont",
+   "covered": 0.0
+  },
+  {
+   "id": "en60",
+   "type": "PERSON",
+   "value": "Olivia Hughes",
+   "covered": 0.0
+  },
+  {
+   "id": "en63",
+   "type": "ADDRESS",
+   "value": "804 Oak Street, Springfield",
+   "covered": 0.78
+  },
+  {
+   "id": "en68",
+   "type": "ADDRESS",
+   "value": "994 Elm Drive, Fairmont",
+   "covered": 0.0
+  },
+  {
+   "id": "en73",
+   "type": "ADDRESS",
+   "value": "932 Cedar Lane, Riverton",
+   "covered": 0.33
+  },
+  {
+   "id": "en78",
+   "type": "ADDRESS",
+   "value": "797 Oak Street, Lakeview",
+   "covered": 0.75
+  },
+  {
+   "id": "nko0",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko1",
+   "type": "FALSE_ALARM",
+   "value": [
+    "상품코드"
+   ]
+  },
+  {
+   "id": "nko4",
+   "type": "FALSE_ALARM",
+   "value": [
+    "강남역"
+   ]
+  },
+  {
+   "id": "nko6",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko7",
+   "type": "FALSE_ALARM",
+   "value": [
+    "서울"
+   ]
+  },
+  {
+   "id": "nko10",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko11",
+   "type": "FALSE_ALARM",
+   "value": [
+    "상품코드"
+   ]
+  },
+  {
+   "id": "nko14",
+   "type": "FALSE_ALARM",
+   "value": [
+    "강남역"
+   ]
+  },
+  {
+   "id": "nko16",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko17",
+   "type": "FALSE_ALARM",
+   "value": [
+    "서울"
+   ]
+  },
+  {
+   "id": "nko20",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko21",
+   "type": "FALSE_ALARM",
+   "value": [
+    "상품코드"
+   ]
+  },
+  {
+   "id": "nko24",
+   "type": "FALSE_ALARM",
+   "value": [
+    "강남역"
+   ]
+  },
+  {
+   "id": "nko26",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko27",
+   "type": "FALSE_ALARM",
+   "value": [
+    "서울"
+   ]
+  },
+  {
+   "id": "nen0",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen6",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker Compose"
+   ]
+  },
+  {
+   "id": "nen7",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  },
+  {
+   "id": "nen8",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen14",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker Compose"
+   ]
+  },
+  {
+   "id": "nen15",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  },
+  {
+   "id": "nen16",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen22",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker Compose"
+   ]
+  },
+  {
+   "id": "nen23",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  }
+ ],
+ "Presidio 한국어 설정(spaCy lg)": [
+  {
+   "id": "ko1",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 월드컵북로 52",
+   "covered": 0.83
+  },
+  {
+   "id": "ko2",
+   "type": "EMAIL",
+   "value": "park895@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko4",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 40",
+   "covered": 0.83
+  },
+  {
+   "id": "ko4",
+   "type": "PERSON",
+   "value": "이우하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko8",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 273",
+   "covered": 0.79
+  },
+  {
+   "id": "ko11",
+   "type": "PERSON",
+   "value": "안예혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko11",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 월드컵북로 37",
+   "covered": 0.83
+  },
+  {
+   "id": "ko12",
+   "type": "EMAIL",
+   "value": "help483@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko14",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 254",
+   "covered": 0.8
+  },
+  {
+   "id": "ko18",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 100",
+   "covered": 0.8
+  },
+  {
+   "id": "ko20",
+   "type": "PERSON",
+   "value": "신원유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko21",
+   "type": "ADDRESS",
+   "value": "서울특별시 종로구 올림픽로 231",
+   "covered": 0.5
+  },
+  {
+   "id": "ko22",
+   "type": "EMAIL",
+   "value": "lee851@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko24",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 163",
+   "covered": 0.79
+  },
+  {
+   "id": "ko24",
+   "type": "PERSON",
+   "value": "한재연",
+   "covered": 0.0
+  },
+  {
+   "id": "ko28",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 월드컵북로 24",
+   "covered": 0.83
+  },
+  {
+   "id": "ko31",
+   "type": "PERSON",
+   "value": "안호유",
+   "covered": 0.0
+  },
+  {
+   "id": "ko31",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 258",
+   "covered": 0.8
+  },
+  {
+   "id": "ko32",
+   "type": "EMAIL",
+   "value": "cs520@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko34",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 해운대로 196",
+   "covered": 0.79
+  },
+  {
+   "id": "ko38",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 213",
+   "covered": 0.8
+  },
+  {
+   "id": "ko41",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 286",
+   "covered": 0.79
+  },
+  {
+   "id": "ko42",
+   "type": "EMAIL",
+   "value": "kim781@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko44",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 271",
+   "covered": 0.79
+  },
+  {
+   "id": "ko48",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 테헤란로 177",
+   "covered": 0.78
+  },
+  {
+   "id": "ko51",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 231",
+   "covered": 0.79
+  },
+  {
+   "id": "ko52",
+   "type": "EMAIL",
+   "value": "kim392@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko54",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 267",
+   "covered": 0.8
+  },
+  {
+   "id": "ko58",
+   "type": "ADDRESS",
+   "value": "서울특별시 종로구 올림픽로 87",
+   "covered": 0.53
+  },
+  {
+   "id": "ko61",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 270",
+   "covered": 0.8
+  },
+  {
+   "id": "ko62",
+   "type": "EMAIL",
+   "value": "cs480@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko64",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 올림픽로 258",
+   "covered": 0.5
+  },
+  {
+   "id": "ko64",
+   "type": "PERSON",
+   "value": "황연도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko68",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 62",
+   "covered": 0.84
+  },
+  {
+   "id": "ko71",
+   "type": "PERSON",
+   "value": "홍서재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko71",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 테헤란로 61",
+   "covered": 0.82
+  },
+  {
+   "id": "ko72",
+   "type": "EMAIL",
+   "value": "cs298@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko74",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 47",
+   "covered": 0.84
+  },
+  {
+   "id": "ko78",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 158",
+   "covered": 0.79
+  },
+  {
+   "id": "ko81",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 191",
+   "covered": 0.8
+  },
+  {
+   "id": "ko82",
+   "type": "EMAIL",
+   "value": "cs941@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko84",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 33",
+   "covered": 0.84
+  },
+  {
+   "id": "ko88",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 226",
+   "covered": 0.8
+  },
+  {
+   "id": "ko91",
+   "type": "PERSON",
+   "value": "안서서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko91",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 48",
+   "covered": 0.84
+  },
+  {
+   "id": "ko92",
+   "type": "EMAIL",
+   "value": "user113@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko94",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 월드컵북로 60",
+   "covered": 0.83
+  },
+  {
+   "id": "ko96",
+   "type": "PERSON",
+   "value": "이유혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko98",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 해운대로 230",
+   "covered": 0.79
+  },
+  {
+   "id": "ko101",
+   "type": "ADDRESS",
+   "value": "서울특별시 종로구 종로 121",
+   "covered": 0.75
+  },
+  {
+   "id": "ko102",
+   "type": "EMAIL",
+   "value": "park668@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko104",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 102",
+   "covered": 0.8
+  },
+  {
+   "id": "ko108",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 250",
+   "covered": 0.8
+  },
+  {
+   "id": "ko111",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 288",
+   "covered": 0.8
+  },
+  {
+   "id": "ko112",
+   "type": "EMAIL",
+   "value": "user234@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko114",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 229",
+   "covered": 0.8
+  },
+  {
+   "id": "ko116",
+   "type": "PERSON",
+   "value": "이윤재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko118",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 41",
+   "covered": 0.84
+  },
+  {
+   "id": "ko121",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 74",
+   "covered": 0.83
+  },
+  {
+   "id": "ko122",
+   "type": "EMAIL",
+   "value": "kim383@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko124",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 해운대로 137",
+   "covered": 0.79
+  },
+  {
+   "id": "ko128",
+   "type": "PERSON",
+   "value": "박도서",
+   "covered": 0.0
+  },
+  {
+   "id": "ko128",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 180",
+   "covered": 0.79
+  },
+  {
+   "id": "ko131",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 41",
+   "covered": 0.84
+  },
+  {
+   "id": "ko132",
+   "type": "EMAIL",
+   "value": "cs883@corp.example.org",
+   "covered": 0.0
+  },
+  {
+   "id": "ko134",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 35",
+   "covered": 0.84
+  },
+  {
+   "id": "ko136",
+   "type": "PERSON",
+   "value": "신재도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko138",
+   "type": "PERSON",
+   "value": "신나하",
+   "covered": 0.0
+  },
+  {
+   "id": "ko138",
+   "type": "ADDRESS",
+   "value": "부산광역시 부산진구 중앙대로 44",
+   "covered": 0.83
+  },
+  {
+   "id": "ko141",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 해운대로 126",
+   "covered": 0.79
+  },
+  {
+   "id": "ko142",
+   "type": "EMAIL",
+   "value": "user829@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko144",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 275",
+   "covered": 0.8
+  },
+  {
+   "id": "ko146",
+   "type": "PERSON",
+   "value": "오혜주",
+   "covered": 0.0
+  },
+  {
+   "id": "ko148",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 64",
+   "covered": 0.84
+  },
+  {
+   "id": "ko151",
+   "type": "PERSON",
+   "value": "홍수우",
+   "covered": 0.0
+  },
+  {
+   "id": "ko151",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 291",
+   "covered": 0.8
+  },
+  {
+   "id": "ko152",
+   "type": "EMAIL",
+   "value": "park504@example.com",
+   "covered": 0.0
+  },
+  {
+   "id": "ko154",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 259",
+   "covered": 0.79
+  },
+  {
+   "id": "ko158",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 올림픽로 106",
+   "covered": 0.5
+  },
+  {
+   "id": "ko161",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 281",
+   "covered": 0.8
+  },
+  {
+   "id": "ko162",
+   "type": "EMAIL",
+   "value": "park585@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko164",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 254",
+   "covered": 0.8
+  },
+  {
+   "id": "ko164",
+   "type": "PERSON",
+   "value": "조지준",
+   "covered": 0.0
+  },
+  {
+   "id": "ko168",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 올림픽로 78",
+   "covered": 0.53
+  },
+  {
+   "id": "ko171",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 182",
+   "covered": 0.8
+  },
+  {
+   "id": "ko172",
+   "type": "EMAIL",
+   "value": "park144@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko174",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 140",
+   "covered": 0.8
+  },
+  {
+   "id": "ko178",
+   "type": "ADDRESS",
+   "value": "서울특별시 송파구 월드컵북로 250",
+   "covered": 0.79
+  },
+  {
+   "id": "ko181",
+   "type": "ADDRESS",
+   "value": "서울특별시 강남구 테헤란로 110",
+   "covered": 0.78
+  },
+  {
+   "id": "ko182",
+   "type": "EMAIL",
+   "value": "cs901@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko184",
+   "type": "ADDRESS",
+   "value": "부산광역시 해운대구 중앙대로 173",
+   "covered": 0.79
+  },
+  {
+   "id": "ko188",
+   "type": "ADDRESS",
+   "value": "서울특별시 마포구 올림픽로 220",
+   "covered": 0.5
+  },
+  {
+   "id": "ko191",
+   "type": "PERSON",
+   "value": "오우예",
+   "covered": 0.0
+  },
+  {
+   "id": "ko191",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 229",
+   "covered": 0.8
+  },
+  {
+   "id": "ko192",
+   "type": "EMAIL",
+   "value": "lee565@example.net",
+   "covered": 0.0
+  },
+  {
+   "id": "ko194",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 판교역로 158",
+   "covered": 0.8
+  },
+  {
+   "id": "ko198",
+   "type": "ADDRESS",
+   "value": "경기도 성남시 분당구 황새울로 285",
+   "covered": 0.8
+  },
+  {
+   "id": "en0",
+   "type": "PERSON",
+   "value": "Lucas Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en3",
+   "type": "ADDRESS",
+   "value": "739 Pine Road, Fairmont",
+   "covered": 0.35
+  },
+  {
+   "id": "en8",
+   "type": "ADDRESS",
+   "value": "646 Elm Drive, Springfield",
+   "covered": 0.42
+  },
+  {
+   "id": "en10",
+   "type": "PERSON",
+   "value": "Grace Brooks",
+   "covered": 0.0
+  },
+  {
+   "id": "en13",
+   "type": "ADDRESS",
+   "value": "98 Elm Drive, Lakeview",
+   "covered": 0.36
+  },
+  {
+   "id": "en15",
+   "type": "PERSON",
+   "value": "Grace Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en18",
+   "type": "ADDRESS",
+   "value": "878 Maple Ave, Lakeview",
+   "covered": 0.35
+  },
+  {
+   "id": "en19",
+   "type": "PERSON",
+   "value": "Grace Reed",
+   "covered": 0.0
+  },
+  {
+   "id": "en23",
+   "type": "ADDRESS",
+   "value": "392 Oak Street, Riverton",
+   "covered": 0.33
+  },
+  {
+   "id": "en28",
+   "type": "ADDRESS",
+   "value": "155 Maple Ave, Fairmont",
+   "covered": 0.35
+  },
+  {
+   "id": "en33",
+   "type": "ADDRESS",
+   "value": "374 Pine Road, Lakeview",
+   "covered": 0.35
+  },
+  {
+   "id": "en35",
+   "type": "PERSON",
+   "value": "Lucas Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en38",
+   "type": "ADDRESS",
+   "value": "495 Oak Street, Lakeview",
+   "covered": 0.33
+  },
+  {
+   "id": "en43",
+   "type": "ADDRESS",
+   "value": "326 Cedar Lane, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en48",
+   "type": "ADDRESS",
+   "value": "150 Pine Road, Springfield",
+   "covered": 0.42
+  },
+  {
+   "id": "en53",
+   "type": "ADDRESS",
+   "value": "665 Oak Street, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en55",
+   "type": "PERSON",
+   "value": "Daniel Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en58",
+   "type": "ADDRESS",
+   "value": "454 Pine Road, Fairmont",
+   "covered": 0.35
+  },
+  {
+   "id": "en60",
+   "type": "PERSON",
+   "value": "Olivia Hughes",
+   "covered": 0.0
+  },
+  {
+   "id": "en63",
+   "type": "ADDRESS",
+   "value": "804 Oak Street, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en68",
+   "type": "ADDRESS",
+   "value": "994 Elm Drive, Fairmont",
+   "covered": 0.35
+  },
+  {
+   "id": "en73",
+   "type": "ADDRESS",
+   "value": "932 Cedar Lane, Riverton",
+   "covered": 0.75
+  },
+  {
+   "id": "en75",
+   "type": "PERSON",
+   "value": "Emily Foster",
+   "covered": 0.0
+  },
+  {
+   "id": "en78",
+   "type": "ADDRESS",
+   "value": "797 Oak Street, Lakeview",
+   "covered": 0.33
+  },
+  {
+   "id": "nko0",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko4",
+   "type": "FALSE_ALARM",
+   "value": [
+    "강남역"
+   ]
+  },
+  {
+   "id": "nko6",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko7",
+   "type": "FALSE_ALARM",
+   "value": [
+    "서울"
+   ]
+  },
+  {
+   "id": "nko10",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko14",
+   "type": "FALSE_ALARM",
+   "value": [
+    "강남역"
+   ]
+  },
+  {
+   "id": "nko16",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko17",
+   "type": "FALSE_ALARM",
+   "value": [
+    "서울"
+   ]
+  },
+  {
+   "id": "nko20",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko24",
+   "type": "FALSE_ALARM",
+   "value": [
+    "강남역"
+   ]
+  },
+  {
+   "id": "nko26",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko27",
+   "type": "FALSE_ALARM",
+   "value": [
+    "서울"
+   ]
+  },
+  {
+   "id": "nen0",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen6",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen7",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  },
+  {
+   "id": "nen8",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen14",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen15",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  },
+  {
+   "id": "nen16",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen22",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen23",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  }
+ ],
+ "규칙 기준선(클라우드) + Presidio 한국어(lg)": [
+  {
+   "id": "ko96",
+   "type": "PERSON",
+   "value": "이유혜",
+   "covered": 0.0
+  },
+  {
+   "id": "ko116",
+   "type": "PERSON",
+   "value": "이윤재",
+   "covered": 0.0
+  },
+  {
+   "id": "ko136",
+   "type": "PERSON",
+   "value": "신재도",
+   "covered": 0.0
+  },
+  {
+   "id": "ko146",
+   "type": "PERSON",
+   "value": "오혜주",
+   "covered": 0.0
+  },
+  {
+   "id": "en0",
+   "type": "PERSON",
+   "value": "Lucas Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en3",
+   "type": "ADDRESS",
+   "value": "739 Pine Road, Fairmont",
+   "covered": 0.35
+  },
+  {
+   "id": "en8",
+   "type": "ADDRESS",
+   "value": "646 Elm Drive, Springfield",
+   "covered": 0.42
+  },
+  {
+   "id": "en10",
+   "type": "PERSON",
+   "value": "Grace Brooks",
+   "covered": 0.0
+  },
+  {
+   "id": "en13",
+   "type": "ADDRESS",
+   "value": "98 Elm Drive, Lakeview",
+   "covered": 0.36
+  },
+  {
+   "id": "en15",
+   "type": "PERSON",
+   "value": "Grace Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en18",
+   "type": "ADDRESS",
+   "value": "878 Maple Ave, Lakeview",
+   "covered": 0.35
+  },
+  {
+   "id": "en19",
+   "type": "PERSON",
+   "value": "Grace Reed",
+   "covered": 0.0
+  },
+  {
+   "id": "en23",
+   "type": "ADDRESS",
+   "value": "392 Oak Street, Riverton",
+   "covered": 0.33
+  },
+  {
+   "id": "en28",
+   "type": "ADDRESS",
+   "value": "155 Maple Ave, Fairmont",
+   "covered": 0.35
+  },
+  {
+   "id": "en33",
+   "type": "ADDRESS",
+   "value": "374 Pine Road, Lakeview",
+   "covered": 0.35
+  },
+  {
+   "id": "en35",
+   "type": "PERSON",
+   "value": "Lucas Parker",
+   "covered": 0.0
+  },
+  {
+   "id": "en38",
+   "type": "ADDRESS",
+   "value": "495 Oak Street, Lakeview",
+   "covered": 0.33
+  },
+  {
+   "id": "en43",
+   "type": "ADDRESS",
+   "value": "326 Cedar Lane, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en48",
+   "type": "ADDRESS",
+   "value": "150 Pine Road, Springfield",
+   "covered": 0.42
+  },
+  {
+   "id": "en53",
+   "type": "ADDRESS",
+   "value": "665 Oak Street, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en55",
+   "type": "PERSON",
+   "value": "Daniel Morgan",
+   "covered": 0.0
+  },
+  {
+   "id": "en58",
+   "type": "ADDRESS",
+   "value": "454 Pine Road, Fairmont",
+   "covered": 0.35
+  },
+  {
+   "id": "en60",
+   "type": "PERSON",
+   "value": "Olivia Hughes",
+   "covered": 0.0
+  },
+  {
+   "id": "en63",
+   "type": "ADDRESS",
+   "value": "804 Oak Street, Springfield",
+   "covered": 0.41
+  },
+  {
+   "id": "en68",
+   "type": "ADDRESS",
+   "value": "994 Elm Drive, Fairmont",
+   "covered": 0.35
+  },
+  {
+   "id": "en73",
+   "type": "ADDRESS",
+   "value": "932 Cedar Lane, Riverton",
+   "covered": 0.75
+  },
+  {
+   "id": "en75",
+   "type": "PERSON",
+   "value": "Emily Foster",
+   "covered": 0.0
+  },
+  {
+   "id": "en78",
+   "type": "ADDRESS",
+   "value": "797 Oak Street, Lakeview",
+   "covered": 0.33
+  },
+  {
+   "id": "nko0",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471",
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko4",
+   "type": "FALSE_ALARM",
+   "value": [
+    "강남역"
+   ]
+  },
+  {
+   "id": "nko6",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko7",
+   "type": "FALSE_ALARM",
+   "value": [
+    "서울"
+   ]
+  },
+  {
+   "id": "nko10",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471",
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko14",
+   "type": "FALSE_ALARM",
+   "value": [
+    "강남역"
+   ]
+  },
+  {
+   "id": "nko16",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko17",
+   "type": "FALSE_ALARM",
+   "value": [
+    "서울"
+   ]
+  },
+  {
+   "id": "nko20",
+   "type": "FALSE_ALARM",
+   "value": [
+    "2025-1130-4471",
+    "2025-1130-4471"
+   ]
+  },
+  {
+   "id": "nko24",
+   "type": "FALSE_ALARM",
+   "value": [
+    "강남역"
+   ]
+  },
+  {
+   "id": "nko26",
+   "type": "FALSE_ALARM",
+   "value": [
+    "김치냉장고"
+   ]
+  },
+  {
+   "id": "nko27",
+   "type": "FALSE_ALARM",
+   "value": [
+    "서울"
+   ]
+  },
+  {
+   "id": "nen0",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen6",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen7",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  },
+  {
+   "id": "nen8",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen14",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen15",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  },
+  {
+   "id": "nen16",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen22",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Docker"
+   ]
+  },
+  {
+   "id": "nen23",
+   "type": "FALSE_ALARM",
+   "value": [
+    "Jordan"
+   ]
+  }
+ ]
+}

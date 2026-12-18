@@ -1,0 +1,334 @@
+{"id": "ko0", "lang": "ko", "text": "권혜원 고객님이 01084029320로 연락 주셨습니다. 계좌 651-696-724360 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 49, "ACCOUNT"]]}
+{"id": "ko1", "lang": "ko", "text": "상담 메모: 장윤원님 주민번호 960213-1887707, 주소 서울특별시 마포구 월드컵북로 52로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 54, "ADDRESS"]]}
+{"id": "ko2", "lang": "ko", "text": "고객 이메일 park895@corp.example.org로 대출 안내 메일을 보냈습니다.", "spans": [[7, 31, "EMAIL"]]}
+{"id": "ko3", "lang": "ko", "text": "류현연 님 카드번호 4084-3646-9748-2124 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko4", "lang": "ko", "text": "부산광역시 해운대구 중앙대로 40 거주 이우하님, 연락처 01096993155.", "spans": [[0, 18, "ADDRESS"], [22, 25, "PERSON"], [32, 43, "PHONE"]]}
+{"id": "ko5", "lang": "ko", "text": "담당자 류민태 대리가 처리함. 문의는 help720@corp.example.org 또는 02-854-2893.", "spans": [[4, 7, "PERSON"], [21, 45, "EMAIL"], [49, 60, "PHONE"]]}
+{"id": "ko6", "lang": "ko", "text": "윤윤연의 급여 계좌는 608-5756-977758이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 27, "ACCOUNT"]]}
+{"id": "ko7", "lang": "ko", "text": "본인 확인: 631104-2114315 일치, 휴대폰 010-1405-5364 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko8", "lang": "ko", "text": "송경호 고객 요청으로 우편물 주소를 부산광역시 해운대구 해운대로 273로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 39, "ADDRESS"]]}
+{"id": "ko9", "lang": "ko", "text": "어제 황경나씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko10", "lang": "ko", "text": "황현윤 고객님이 01088079601로 연락 주셨습니다. 계좌 136-3190-263084 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 50, "ACCOUNT"]]}
+{"id": "ko11", "lang": "ko", "text": "상담 메모: 안예혜님 주민번호 710620-2933906, 주소 서울특별시 송파구 월드컵북로 37로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 54, "ADDRESS"]]}
+{"id": "ko12", "lang": "ko", "text": "고객 이메일 help483@example.com로 대출 안내 메일을 보냈습니다.", "spans": [[7, 26, "EMAIL"]]}
+{"id": "ko13", "lang": "ko", "text": "안경윤 님 카드번호 4471-0590-3445-3694 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko14", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 254 거주 홍지주님, 연락처 010-5204-8268.", "spans": [[0, 20, "ADDRESS"], [24, 27, "PERSON"], [34, 47, "PHONE"]]}
+{"id": "ko15", "lang": "ko", "text": "담당자 황호도 대리가 처리함. 문의는 help409@example.com 또는 02-227-1229.", "spans": [[4, 7, "PERSON"], [21, 40, "EMAIL"], [44, 55, "PHONE"]]}
+{"id": "ko16", "lang": "ko", "text": "정유성의 급여 계좌는 903-8322-755335-55이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 30, "ACCOUNT"]]}
+{"id": "ko17", "lang": "ko", "text": "본인 확인: 730611-2781007 일치, 휴대폰 010 7114 8930 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko18", "lang": "ko", "text": "임예유 고객 요청으로 우편물 주소를 경기도 성남시 분당구 황새울로 100로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 40, "ADDRESS"]]}
+{"id": "ko19", "lang": "ko", "text": "어제 강준원씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko20", "lang": "ko", "text": "신원유 고객님이 01010637192로 연락 주셨습니다. 계좌 530-2405-357656-30 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 53, "ACCOUNT"]]}
+{"id": "ko21", "lang": "ko", "text": "상담 메모: 조경은님 주민번호 710513-1954915, 주소 서울특별시 종로구 올림픽로 231로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 54, "ADDRESS"]]}
+{"id": "ko22", "lang": "ko", "text": "고객 이메일 lee851@example.com로 대출 안내 메일을 보냈습니다.", "spans": [[7, 25, "EMAIL"]]}
+{"id": "ko23", "lang": "ko", "text": "권유나 님 카드번호 4349 1703 9246 8453 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko24", "lang": "ko", "text": "부산광역시 해운대구 중앙대로 163 거주 한재연님, 연락처 010-2668-3307.", "spans": [[0, 19, "ADDRESS"], [23, 26, "PERSON"], [33, 46, "PHONE"]]}
+{"id": "ko25", "lang": "ko", "text": "담당자 권지혜 대리가 처리함. 문의는 cs934@example.net 또는 02-540-5808.", "spans": [[4, 7, "PERSON"], [21, 38, "EMAIL"], [42, 53, "PHONE"]]}
+{"id": "ko26", "lang": "ko", "text": "송도우의 급여 계좌는 711-8986-950658이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 27, "ACCOUNT"]]}
+{"id": "ko27", "lang": "ko", "text": "본인 확인: 900614-2788231 일치, 휴대폰 010-3371-7605 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko28", "lang": "ko", "text": "송하유 고객 요청으로 우편물 주소를 서울특별시 송파구 월드컵북로 24로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 38, "ADDRESS"]]}
+{"id": "ko29", "lang": "ko", "text": "어제 황예예씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko30", "lang": "ko", "text": "정호유 고객님이 010-8581-2249로 연락 주셨습니다. 계좌 533-9325-191399-31 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 22, "PHONE"], [37, 55, "ACCOUNT"]]}
+{"id": "ko31", "lang": "ko", "text": "상담 메모: 안호유님 주민번호 671014-1700909, 주소 경기도 성남시 분당구 황새울로 258로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 56, "ADDRESS"]]}
+{"id": "ko32", "lang": "ko", "text": "고객 이메일 cs520@example.com로 대출 안내 메일을 보냈습니다.", "spans": [[7, 24, "EMAIL"]]}
+{"id": "ko33", "lang": "ko", "text": "신준서 님 카드번호 4690 5992 7636 6034 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko34", "lang": "ko", "text": "부산광역시 부산진구 해운대로 196 거주 황재영님, 연락처 010 3975 8980.", "spans": [[0, 19, "ADDRESS"], [23, 26, "PERSON"], [33, 46, "PHONE"]]}
+{"id": "ko35", "lang": "ko", "text": "담당자 이예현 대리가 처리함. 문의는 help571@example.net 또는 02-413-6116.", "spans": [[4, 7, "PERSON"], [21, 40, "EMAIL"], [44, 55, "PHONE"]]}
+{"id": "ko36", "lang": "ko", "text": "송나수의 급여 계좌는 391-8154-837501-45이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 30, "ACCOUNT"]]}
+{"id": "ko37", "lang": "ko", "text": "본인 확인: 620611-2593196 일치, 휴대폰 010 6333 5151 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko38", "lang": "ko", "text": "정태예 고객 요청으로 우편물 주소를 경기도 성남시 분당구 황새울로 213로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 40, "ADDRESS"]]}
+{"id": "ko39", "lang": "ko", "text": "어제 안주현씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko40", "lang": "ko", "text": "장나도 고객님이 01051287499로 연락 주셨습니다. 계좌 848-8832-940583-25 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 53, "ACCOUNT"]]}
+{"id": "ko41", "lang": "ko", "text": "상담 메모: 신지현님 주민번호 771113-2337791, 주소 부산광역시 부산진구 중앙대로 286로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 55, "ADDRESS"]]}
+{"id": "ko42", "lang": "ko", "text": "고객 이메일 kim781@corp.example.org로 대출 안내 메일을 보냈습니다.", "spans": [[7, 30, "EMAIL"]]}
+{"id": "ko43", "lang": "ko", "text": "권수하 님 카드번호 4122 5526 0068 0610 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko44", "lang": "ko", "text": "부산광역시 해운대구 해운대로 271 거주 황성원님, 연락처 010 3913 5478.", "spans": [[0, 19, "ADDRESS"], [23, 26, "PERSON"], [33, 46, "PHONE"]]}
+{"id": "ko45", "lang": "ko", "text": "담당자 정혜재 대리가 처리함. 문의는 user123@example.com 또는 02-392-8683.", "spans": [[4, 7, "PERSON"], [21, 40, "EMAIL"], [44, 55, "PHONE"]]}
+{"id": "ko46", "lang": "ko", "text": "박승영의 급여 계좌는 220-6826-290529-88이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 30, "ACCOUNT"]]}
+{"id": "ko47", "lang": "ko", "text": "본인 확인: 641207-2912731 일치, 휴대폰 010 6857 6033 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko48", "lang": "ko", "text": "홍은재 고객 요청으로 우편물 주소를 서울특별시 송파구 테헤란로 177로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 38, "ADDRESS"]]}
+{"id": "ko49", "lang": "ko", "text": "어제 황유호씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko50", "lang": "ko", "text": "최하진 고객님이 010 3041 2109로 연락 주셨습니다. 계좌 704-6791-589023 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 22, "PHONE"], [37, 52, "ACCOUNT"]]}
+{"id": "ko51", "lang": "ko", "text": "상담 메모: 서지영님 주민번호 790207-2562800, 주소 부산광역시 부산진구 중앙대로 231로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 55, "ADDRESS"]]}
+{"id": "ko52", "lang": "ko", "text": "고객 이메일 kim392@example.net로 대출 안내 메일을 보냈습니다.", "spans": [[7, 25, "EMAIL"]]}
+{"id": "ko53", "lang": "ko", "text": "서은도 님 카드번호 4093 9807 6512 1721 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko54", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 267 거주 최연하님, 연락처 010 2865 4459.", "spans": [[0, 20, "ADDRESS"], [24, 27, "PERSON"], [34, 47, "PHONE"]]}
+{"id": "ko55", "lang": "ko", "text": "담당자 박나영 대리가 처리함. 문의는 park396@example.com 또는 02-947-7730.", "spans": [[4, 7, "PERSON"], [21, 40, "EMAIL"], [44, 55, "PHONE"]]}
+{"id": "ko56", "lang": "ko", "text": "윤승현의 급여 계좌는 472-1794-925833-47이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 30, "ACCOUNT"]]}
+{"id": "ko57", "lang": "ko", "text": "본인 확인: 790114-2683485 일치, 휴대폰 010 3666 9758 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko58", "lang": "ko", "text": "안혜준 고객 요청으로 우편물 주소를 서울특별시 종로구 올림픽로 87로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 37, "ADDRESS"]]}
+{"id": "ko59", "lang": "ko", "text": "어제 김성서씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko60", "lang": "ko", "text": "류민우 고객님이 01048042077로 연락 주셨습니다. 계좌 180-8261-356319 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 50, "ACCOUNT"]]}
+{"id": "ko61", "lang": "ko", "text": "상담 메모: 강현준님 주민번호 810305-1842611, 주소 경기도 성남시 분당구 황새울로 270로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 56, "ADDRESS"]]}
+{"id": "ko62", "lang": "ko", "text": "고객 이메일 cs480@example.net로 대출 안내 메일을 보냈습니다.", "spans": [[7, 24, "EMAIL"]]}
+{"id": "ko63", "lang": "ko", "text": "한도태 님 카드번호 4927 8842 5389 6251 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko64", "lang": "ko", "text": "서울특별시 송파구 올림픽로 258 거주 황연도님, 연락처 01085731923.", "spans": [[0, 18, "ADDRESS"], [22, 25, "PERSON"], [32, 43, "PHONE"]]}
+{"id": "ko65", "lang": "ko", "text": "담당자 정유은 대리가 처리함. 문의는 kim989@corp.example.org 또는 02-380-2927.", "spans": [[4, 7, "PERSON"], [21, 44, "EMAIL"], [48, 59, "PHONE"]]}
+{"id": "ko66", "lang": "ko", "text": "황승은의 급여 계좌는 438-5391-156928이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 27, "ACCOUNT"]]}
+{"id": "ko67", "lang": "ko", "text": "본인 확인: 860414-1828015 일치, 휴대폰 010-6821-5843 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko68", "lang": "ko", "text": "장서혜 고객 요청으로 우편물 주소를 경기도 성남시 분당구 황새울로 62로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 39, "ADDRESS"]]}
+{"id": "ko69", "lang": "ko", "text": "어제 조도서씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko70", "lang": "ko", "text": "신도준 고객님이 010 7222 4619로 연락 주셨습니다. 계좌 168-9682-846717-53 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 22, "PHONE"], [37, 55, "ACCOUNT"]]}
+{"id": "ko71", "lang": "ko", "text": "상담 메모: 홍서재님 주민번호 780614-1078996, 주소 서울특별시 마포구 테헤란로 61로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 53, "ADDRESS"]]}
+{"id": "ko72", "lang": "ko", "text": "고객 이메일 cs298@corp.example.org로 대출 안내 메일을 보냈습니다.", "spans": [[7, 29, "EMAIL"]]}
+{"id": "ko73", "lang": "ko", "text": "최윤서 님 카드번호 4250 7438 0535 0349 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko74", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 47 거주 황유진님, 연락처 010-6109-9929.", "spans": [[0, 19, "ADDRESS"], [23, 26, "PERSON"], [33, 46, "PHONE"]]}
+{"id": "ko75", "lang": "ko", "text": "담당자 송윤혜 대리가 처리함. 문의는 lee827@example.net 또는 02-239-5741.", "spans": [[4, 7, "PERSON"], [21, 39, "EMAIL"], [43, 54, "PHONE"]]}
+{"id": "ko76", "lang": "ko", "text": "조승주의 급여 계좌는 924-4258-968156-33이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 30, "ACCOUNT"]]}
+{"id": "ko77", "lang": "ko", "text": "본인 확인: 970704-2051116 일치, 휴대폰 01011151964 인증 완료.", "spans": [[7, 21, "RRN"], [30, 41, "PHONE"]]}
+{"id": "ko78", "lang": "ko", "text": "오준현 고객 요청으로 우편물 주소를 부산광역시 해운대구 중앙대로 158로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 39, "ADDRESS"]]}
+{"id": "ko79", "lang": "ko", "text": "어제 류연하씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko80", "lang": "ko", "text": "조윤태 고객님이 01041365389로 연락 주셨습니다. 계좌 851-27-220739-10 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 51, "ACCOUNT"]]}
+{"id": "ko81", "lang": "ko", "text": "상담 메모: 이성성님 주민번호 630604-1145835, 주소 경기도 성남시 분당구 판교역로 191로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 56, "ADDRESS"]]}
+{"id": "ko82", "lang": "ko", "text": "고객 이메일 cs941@corp.example.org로 대출 안내 메일을 보냈습니다.", "spans": [[7, 29, "EMAIL"]]}
+{"id": "ko83", "lang": "ko", "text": "정경성 님 카드번호 4119 2357 2904 0529 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko84", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 33 거주 황영하님, 연락처 01078464415.", "spans": [[0, 19, "ADDRESS"], [23, 26, "PERSON"], [33, 44, "PHONE"]]}
+{"id": "ko85", "lang": "ko", "text": "담당자 황수예 대리가 처리함. 문의는 lee673@example.net 또는 02-430-5060.", "spans": [[4, 7, "PERSON"], [21, 39, "EMAIL"], [43, 54, "PHONE"]]}
+{"id": "ko86", "lang": "ko", "text": "최준수의 급여 계좌는 608-3147-112477-25이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 30, "ACCOUNT"]]}
+{"id": "ko87", "lang": "ko", "text": "본인 확인: 790619-2940731 일치, 휴대폰 010 2516 3928 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko88", "lang": "ko", "text": "김영혜 고객 요청으로 우편물 주소를 경기도 성남시 분당구 황새울로 226로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 40, "ADDRESS"]]}
+{"id": "ko89", "lang": "ko", "text": "어제 윤준민씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko90", "lang": "ko", "text": "한우우 고객님이 010-6590-1248로 연락 주셨습니다. 계좌 887-1494-872629-48 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 22, "PHONE"], [37, 55, "ACCOUNT"]]}
+{"id": "ko91", "lang": "ko", "text": "상담 메모: 안서서님 주민번호 641028-2074759, 주소 경기도 성남시 분당구 황새울로 48로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 55, "ADDRESS"]]}
+{"id": "ko92", "lang": "ko", "text": "고객 이메일 user113@example.net로 대출 안내 메일을 보냈습니다.", "spans": [[7, 26, "EMAIL"]]}
+{"id": "ko93", "lang": "ko", "text": "임성민 님 카드번호 4521 9671 7248 8126 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko94", "lang": "ko", "text": "서울특별시 마포구 월드컵북로 60 거주 권호영님, 연락처 010 6727 5825.", "spans": [[0, 18, "ADDRESS"], [22, 25, "PERSON"], [32, 45, "PHONE"]]}
+{"id": "ko95", "lang": "ko", "text": "담당자 서서진 대리가 처리함. 문의는 kim664@example.com 또는 02-798-8322.", "spans": [[4, 7, "PERSON"], [21, 39, "EMAIL"], [43, 54, "PHONE"]]}
+{"id": "ko96", "lang": "ko", "text": "이유혜의 급여 계좌는 104-5313-755041이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 27, "ACCOUNT"]]}
+{"id": "ko97", "lang": "ko", "text": "본인 확인: 800117-2436811 일치, 휴대폰 01042059696 인증 완료.", "spans": [[7, 21, "RRN"], [30, 41, "PHONE"]]}
+{"id": "ko98", "lang": "ko", "text": "권연준 고객 요청으로 우편물 주소를 부산광역시 부산진구 해운대로 230로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 39, "ADDRESS"]]}
+{"id": "ko99", "lang": "ko", "text": "어제 한주원씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko100", "lang": "ko", "text": "조혜성 고객님이 010-8591-1484로 연락 주셨습니다. 계좌 350-4850-263619 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 22, "PHONE"], [37, 52, "ACCOUNT"]]}
+{"id": "ko101", "lang": "ko", "text": "상담 메모: 정재지님 주민번호 960727-2003784, 주소 서울특별시 종로구 종로 121로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 52, "ADDRESS"]]}
+{"id": "ko102", "lang": "ko", "text": "고객 이메일 park668@corp.example.org로 대출 안내 메일을 보냈습니다.", "spans": [[7, 31, "EMAIL"]]}
+{"id": "ko103", "lang": "ko", "text": "홍혜준 님 카드번호 4701-9962-7121-8169 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko104", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 102 거주 김예수님, 연락처 01025713224.", "spans": [[0, 20, "ADDRESS"], [24, 27, "PERSON"], [34, 45, "PHONE"]]}
+{"id": "ko105", "lang": "ko", "text": "담당자 최원서 대리가 처리함. 문의는 lee382@example.com 또는 02-268-2639.", "spans": [[4, 7, "PERSON"], [21, 39, "EMAIL"], [43, 54, "PHONE"]]}
+{"id": "ko106", "lang": "ko", "text": "임지경의 급여 계좌는 810-3744-815467이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 27, "ACCOUNT"]]}
+{"id": "ko107", "lang": "ko", "text": "본인 확인: 690916-2651454 일치, 휴대폰 01090749997 인증 완료.", "spans": [[7, 21, "RRN"], [30, 41, "PHONE"]]}
+{"id": "ko108", "lang": "ko", "text": "강우경 고객 요청으로 우편물 주소를 경기도 성남시 분당구 판교역로 250로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 40, "ADDRESS"]]}
+{"id": "ko109", "lang": "ko", "text": "어제 윤성수씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko110", "lang": "ko", "text": "권민우 고객님이 01012081876로 연락 주셨습니다. 계좌 586-6110-479027 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 50, "ACCOUNT"]]}
+{"id": "ko111", "lang": "ko", "text": "상담 메모: 윤영재님 주민번호 660104-1045738, 주소 경기도 성남시 분당구 판교역로 288로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 56, "ADDRESS"]]}
+{"id": "ko112", "lang": "ko", "text": "고객 이메일 user234@example.net로 대출 안내 메일을 보냈습니다.", "spans": [[7, 26, "EMAIL"]]}
+{"id": "ko113", "lang": "ko", "text": "류호지 님 카드번호 4717-3083-7809-9280 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko114", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 229 거주 신재혜님, 연락처 01042752366.", "spans": [[0, 20, "ADDRESS"], [24, 27, "PERSON"], [34, 45, "PHONE"]]}
+{"id": "ko115", "lang": "ko", "text": "담당자 오도민 대리가 처리함. 문의는 lee80@example.net 또는 02-340-2231.", "spans": [[4, 7, "PERSON"], [21, 38, "EMAIL"], [42, 53, "PHONE"]]}
+{"id": "ko116", "lang": "ko", "text": "이윤재의 급여 계좌는 460-9047-708899이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 27, "ACCOUNT"]]}
+{"id": "ko117", "lang": "ko", "text": "본인 확인: 700722-1304329 일치, 휴대폰 01059626928 인증 완료.", "spans": [[7, 21, "RRN"], [30, 41, "PHONE"]]}
+{"id": "ko118", "lang": "ko", "text": "홍현성 고객 요청으로 우편물 주소를 경기도 성남시 분당구 황새울로 41로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 39, "ADDRESS"]]}
+{"id": "ko119", "lang": "ko", "text": "어제 오하민씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko120", "lang": "ko", "text": "이연승 고객님이 01099171803로 연락 주셨습니다. 계좌 770-3418-964043-72 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 53, "ACCOUNT"]]}
+{"id": "ko121", "lang": "ko", "text": "상담 메모: 박유서님 주민번호 860311-1956509, 주소 부산광역시 부산진구 중앙대로 74로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 54, "ADDRESS"]]}
+{"id": "ko122", "lang": "ko", "text": "고객 이메일 kim383@corp.example.org로 대출 안내 메일을 보냈습니다.", "spans": [[7, 30, "EMAIL"]]}
+{"id": "ko123", "lang": "ko", "text": "안재민 님 카드번호 4883-2734-5481-5025 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko124", "lang": "ko", "text": "부산광역시 부산진구 해운대로 137 거주 이예민님, 연락처 010 9853 9883.", "spans": [[0, 19, "ADDRESS"], [23, 26, "PERSON"], [33, 46, "PHONE"]]}
+{"id": "ko125", "lang": "ko", "text": "담당자 한수윤 대리가 처리함. 문의는 user581@example.com 또는 02-589-6295.", "spans": [[4, 7, "PERSON"], [21, 40, "EMAIL"], [44, 55, "PHONE"]]}
+{"id": "ko126", "lang": "ko", "text": "임주태의 급여 계좌는 508-2441-467000이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 27, "ACCOUNT"]]}
+{"id": "ko127", "lang": "ko", "text": "본인 확인: 690313-2658412 일치, 휴대폰 01074321857 인증 완료.", "spans": [[7, 21, "RRN"], [30, 41, "PHONE"]]}
+{"id": "ko128", "lang": "ko", "text": "박도서 고객 요청으로 우편물 주소를 부산광역시 해운대구 해운대로 180로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 39, "ADDRESS"]]}
+{"id": "ko129", "lang": "ko", "text": "어제 황영승씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko130", "lang": "ko", "text": "안호진 고객님이 01081215258로 연락 주셨습니다. 계좌 266-3629-715398-94 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 53, "ACCOUNT"]]}
+{"id": "ko131", "lang": "ko", "text": "상담 메모: 오현서님 주민번호 920109-2086325, 주소 경기도 성남시 분당구 판교역로 41로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 55, "ADDRESS"]]}
+{"id": "ko132", "lang": "ko", "text": "고객 이메일 cs883@corp.example.org로 대출 안내 메일을 보냈습니다.", "spans": [[7, 29, "EMAIL"]]}
+{"id": "ko133", "lang": "ko", "text": "서윤원 님 카드번호 4946-7417-3414-0500 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko134", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 35 거주 이예민님, 연락처 01093317222.", "spans": [[0, 19, "ADDRESS"], [23, 26, "PERSON"], [33, 44, "PHONE"]]}
+{"id": "ko135", "lang": "ko", "text": "담당자 강호진 대리가 처리함. 문의는 help33@corp.example.org 또는 02-827-2490.", "spans": [[4, 7, "PERSON"], [21, 44, "EMAIL"], [48, 59, "PHONE"]]}
+{"id": "ko136", "lang": "ko", "text": "신재도의 급여 계좌는 609-7308-855273-82이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 30, "ACCOUNT"]]}
+{"id": "ko137", "lang": "ko", "text": "본인 확인: 801213-1759121 일치, 휴대폰 010-5787-9165 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko138", "lang": "ko", "text": "신나하 고객 요청으로 우편물 주소를 부산광역시 부산진구 중앙대로 44로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 38, "ADDRESS"]]}
+{"id": "ko139", "lang": "ko", "text": "어제 박은태씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko140", "lang": "ko", "text": "홍유예 고객님이 010 7650 4382로 연락 주셨습니다. 계좌 453-7796-181477 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 22, "PHONE"], [37, 52, "ACCOUNT"]]}
+{"id": "ko141", "lang": "ko", "text": "상담 메모: 윤재호님 주민번호 741228-1463077, 주소 부산광역시 해운대구 해운대로 126로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 55, "ADDRESS"]]}
+{"id": "ko142", "lang": "ko", "text": "고객 이메일 user829@example.com로 대출 안내 메일을 보냈습니다.", "spans": [[7, 26, "EMAIL"]]}
+{"id": "ko143", "lang": "ko", "text": "윤은나 님 카드번호 4706-3720-4369-7756 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko144", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 275 거주 장재하님, 연락처 010-3708-9243.", "spans": [[0, 20, "ADDRESS"], [24, 27, "PERSON"], [34, 47, "PHONE"]]}
+{"id": "ko145", "lang": "ko", "text": "담당자 류민도 대리가 처리함. 문의는 cs144@corp.example.org 또는 02-717-1365.", "spans": [[4, 7, "PERSON"], [21, 43, "EMAIL"], [47, 58, "PHONE"]]}
+{"id": "ko146", "lang": "ko", "text": "오혜주의 급여 계좌는 171-1596-199822-78이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 30, "ACCOUNT"]]}
+{"id": "ko147", "lang": "ko", "text": "본인 확인: 980909-1646665 일치, 휴대폰 01066785771 인증 완료.", "spans": [[7, 21, "RRN"], [30, 41, "PHONE"]]}
+{"id": "ko148", "lang": "ko", "text": "장경서 고객 요청으로 우편물 주소를 경기도 성남시 분당구 판교역로 64로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 39, "ADDRESS"]]}
+{"id": "ko149", "lang": "ko", "text": "어제 신우예씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko150", "lang": "ko", "text": "임진연 고객님이 01026748107로 연락 주셨습니다. 계좌 616-1948-902120-78 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 53, "ACCOUNT"]]}
+{"id": "ko151", "lang": "ko", "text": "상담 메모: 홍수우님 주민번호 951121-2722929, 주소 경기도 성남시 분당구 황새울로 291로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 56, "ADDRESS"]]}
+{"id": "ko152", "lang": "ko", "text": "고객 이메일 park504@example.com로 대출 안내 메일을 보냈습니다.", "spans": [[7, 26, "EMAIL"]]}
+{"id": "ko153", "lang": "ko", "text": "임주서 님 카드번호 4314 8919 3179 8610 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko154", "lang": "ko", "text": "부산광역시 해운대구 중앙대로 259 거주 정승지님, 연락처 01034154432.", "spans": [[0, 19, "ADDRESS"], [23, 26, "PERSON"], [33, 44, "PHONE"]]}
+{"id": "ko155", "lang": "ko", "text": "담당자 권태지 대리가 처리함. 문의는 help181@example.net 또는 02-770-1988.", "spans": [[4, 7, "PERSON"], [21, 40, "EMAIL"], [44, 55, "PHONE"]]}
+{"id": "ko156", "lang": "ko", "text": "이수윤의 급여 계좌는 943-8461-922115-45이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 30, "ACCOUNT"]]}
+{"id": "ko157", "lang": "ko", "text": "본인 확인: 890227-1339370 일치, 휴대폰 010-1178-9567 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko158", "lang": "ko", "text": "조서우 고객 요청으로 우편물 주소를 서울특별시 송파구 올림픽로 106로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 38, "ADDRESS"]]}
+{"id": "ko159", "lang": "ko", "text": "어제 권지유씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko160", "lang": "ko", "text": "오태성 고객님이 01021283454로 연락 주셨습니다. 계좌 153-2912-940551-39 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 20, "PHONE"], [35, 53, "ACCOUNT"]]}
+{"id": "ko161", "lang": "ko", "text": "상담 메모: 조도진님 주민번호 690304-1318609, 주소 경기도 성남시 분당구 황새울로 281로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 56, "ADDRESS"]]}
+{"id": "ko162", "lang": "ko", "text": "고객 이메일 park585@example.net로 대출 안내 메일을 보냈습니다.", "spans": [[7, 26, "EMAIL"]]}
+{"id": "ko163", "lang": "ko", "text": "임경윤 님 카드번호 4830-5513-0208-9032 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko164", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 254 거주 조지준님, 연락처 010-6316-5856.", "spans": [[0, 20, "ADDRESS"], [24, 27, "PERSON"], [34, 47, "PHONE"]]}
+{"id": "ko165", "lang": "ko", "text": "담당자 임우진 대리가 처리함. 문의는 help146@example.com 또는 02-563-7873.", "spans": [[4, 7, "PERSON"], [21, 40, "EMAIL"], [44, 55, "PHONE"]]}
+{"id": "ko166", "lang": "ko", "text": "류예승의 급여 계좌는 538-5247-342097이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 27, "ACCOUNT"]]}
+{"id": "ko167", "lang": "ko", "text": "본인 확인: 800806-1640267 일치, 휴대폰 010-1284-4067 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko168", "lang": "ko", "text": "최준주 고객 요청으로 우편물 주소를 서울특별시 마포구 올림픽로 78로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 37, "ADDRESS"]]}
+{"id": "ko169", "lang": "ko", "text": "어제 오나예씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko170", "lang": "ko", "text": "강준호 고객님이 010-6408-8645로 연락 주셨습니다. 계좌 501-157-945664 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 22, "PHONE"], [37, 51, "ACCOUNT"]]}
+{"id": "ko171", "lang": "ko", "text": "상담 메모: 박주준님 주민번호 871201-2822474, 주소 경기도 성남시 분당구 황새울로 182로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 56, "ADDRESS"]]}
+{"id": "ko172", "lang": "ko", "text": "고객 이메일 park144@example.net로 대출 안내 메일을 보냈습니다.", "spans": [[7, 26, "EMAIL"]]}
+{"id": "ko173", "lang": "ko", "text": "권지승 님 카드번호 4870-5765-3889-0334 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko174", "lang": "ko", "text": "경기도 성남시 분당구 황새울로 140 거주 황원원님, 연락처 01078765976.", "spans": [[0, 20, "ADDRESS"], [24, 27, "PERSON"], [34, 45, "PHONE"]]}
+{"id": "ko175", "lang": "ko", "text": "담당자 신서준 대리가 처리함. 문의는 lee681@corp.example.org 또는 02-203-4824.", "spans": [[4, 7, "PERSON"], [21, 44, "EMAIL"], [48, 59, "PHONE"]]}
+{"id": "ko176", "lang": "ko", "text": "한나경의 급여 계좌는 412-386-124401-71이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 29, "ACCOUNT"]]}
+{"id": "ko177", "lang": "ko", "text": "본인 확인: 610823-1779481 일치, 휴대폰 010 1694 7376 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko178", "lang": "ko", "text": "신하진 고객 요청으로 우편물 주소를 서울특별시 송파구 월드컵북로 250로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 39, "ADDRESS"]]}
+{"id": "ko179", "lang": "ko", "text": "어제 최호연씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko180", "lang": "ko", "text": "최예윤 고객님이 010-1650-4246로 연락 주셨습니다. 계좌 396-3589-206668-99 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 22, "PHONE"], [37, 55, "ACCOUNT"]]}
+{"id": "ko181", "lang": "ko", "text": "상담 메모: 김지하님 주민번호 951024-2745355, 주소 서울특별시 강남구 테헤란로 110로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 54, "ADDRESS"]]}
+{"id": "ko182", "lang": "ko", "text": "고객 이메일 cs901@example.net로 대출 안내 메일을 보냈습니다.", "spans": [[7, 24, "EMAIL"]]}
+{"id": "ko183", "lang": "ko", "text": "윤경주 님 카드번호 4110-9089-7954-9410 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko184", "lang": "ko", "text": "부산광역시 해운대구 중앙대로 173 거주 송주민님, 연락처 010 2178 7958.", "spans": [[0, 19, "ADDRESS"], [23, 26, "PERSON"], [33, 46, "PHONE"]]}
+{"id": "ko185", "lang": "ko", "text": "담당자 최수민 대리가 처리함. 문의는 cs488@example.net 또는 02-845-5408.", "spans": [[4, 7, "PERSON"], [21, 38, "EMAIL"], [42, 53, "PHONE"]]}
+{"id": "ko186", "lang": "ko", "text": "송민서의 급여 계좌는 312-4073-469316이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 27, "ACCOUNT"]]}
+{"id": "ko187", "lang": "ko", "text": "본인 확인: 680921-2501375 일치, 휴대폰 010-8909-5691 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko188", "lang": "ko", "text": "정성연 고객 요청으로 우편물 주소를 서울특별시 마포구 올림픽로 220로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 38, "ADDRESS"]]}
+{"id": "ko189", "lang": "ko", "text": "어제 최도나씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "ko190", "lang": "ko", "text": "윤경예 고객님이 010-9408-2492로 연락 주셨습니다. 계좌 492-7611-921429-21 이체 한도 문의입니다.", "spans": [[0, 3, "PERSON"], [9, 22, "PHONE"], [37, 55, "ACCOUNT"]]}
+{"id": "ko191", "lang": "ko", "text": "상담 메모: 오우예님 주민번호 750714-2482593, 주소 경기도 성남시 분당구 판교역로 229로 카드 재발급 요청.", "spans": [[7, 10, "PERSON"], [17, 31, "RRN"], [36, 56, "ADDRESS"]]}
+{"id": "ko192", "lang": "ko", "text": "고객 이메일 lee565@example.net로 대출 안내 메일을 보냈습니다.", "spans": [[7, 25, "EMAIL"]]}
+{"id": "ko193", "lang": "ko", "text": "이경도 님 카드번호 4245-5724-8347-7555 분실 신고 접수했습니다.", "spans": [[0, 3, "PERSON"], [11, 30, "CARD"]]}
+{"id": "ko194", "lang": "ko", "text": "경기도 성남시 분당구 판교역로 158 거주 한유혜님, 연락처 01042775218.", "spans": [[0, 20, "ADDRESS"], [24, 27, "PERSON"], [34, 45, "PHONE"]]}
+{"id": "ko195", "lang": "ko", "text": "담당자 장혜윤 대리가 처리함. 문의는 help940@example.net 또는 02-592-2301.", "spans": [[4, 7, "PERSON"], [21, 40, "EMAIL"], [44, 55, "PHONE"]]}
+{"id": "ko196", "lang": "ko", "text": "윤경은의 급여 계좌는 273-55-982038이고 자동이체가 3건 있습니다.", "spans": [[0, 3, "PERSON"], [12, 25, "ACCOUNT"]]}
+{"id": "ko197", "lang": "ko", "text": "본인 확인: 770505-1372413 일치, 휴대폰 010 3585 1945 인증 완료.", "spans": [[7, 21, "RRN"], [30, 43, "PHONE"]]}
+{"id": "ko198", "lang": "ko", "text": "오현연 고객 요청으로 우편물 주소를 경기도 성남시 분당구 황새울로 285로 바꿨습니다.", "spans": [[0, 3, "PERSON"], [20, 40, "ADDRESS"]]}
+{"id": "ko199", "lang": "ko", "text": "어제 최영연씨가 지점에 와서 통장을 새로 만들었습니다.", "spans": [[3, 6, "PERSON"]]}
+{"id": "en0", "lang": "en", "text": "Customer Lucas Parker called from (555) 380-1548 about account 597-9347-844369-33.", "spans": [[9, 21, "PERSON"], [34, 48, "PHONE"], [63, 81, "ACCOUNT"]]}
+{"id": "en1", "lang": "en", "text": "Please send the invoice to park817@corp.example.org by Friday.", "spans": [[27, 51, "EMAIL"]]}
+{"id": "en2", "lang": "en", "text": "Grace Carter reported card 4946-3860-5668-9112 as lost.", "spans": [[0, 12, "PERSON"], [27, 46, "CARD"]]}
+{"id": "en3", "lang": "en", "text": "Ship the replacement device to 739 Pine Road, Fairmont.", "spans": [[31, 54, "ADDRESS"]]}
+{"id": "en4", "lang": "en", "text": "Contact Daniel Carter (kim18@corp.example.org) if the backup job fails.", "spans": [[8, 21, "PERSON"], [23, 45, "EMAIL"]]}
+{"id": "en5", "lang": "en", "text": "Customer Ethan Ward called from 555-826-4003 about account 234-2900-835982-85.", "spans": [[9, 19, "PERSON"], [32, 44, "PHONE"], [59, 77, "ACCOUNT"]]}
+{"id": "en6", "lang": "en", "text": "Please send the invoice to lee521@example.net by Friday.", "spans": [[27, 45, "EMAIL"]]}
+{"id": "en7", "lang": "en", "text": "Chloe Ward reported card 4149-7452-4900-0294 as lost.", "spans": [[0, 10, "PERSON"], [25, 44, "CARD"]]}
+{"id": "en8", "lang": "en", "text": "Ship the replacement device to 646 Elm Drive, Springfield.", "spans": [[31, 57, "ADDRESS"]]}
+{"id": "en9", "lang": "en", "text": "Contact Olivia Ward (help789@corp.example.org) if the backup job fails.", "spans": [[8, 19, "PERSON"], [21, 45, "EMAIL"]]}
+{"id": "en10", "lang": "en", "text": "Customer Grace Brooks called from (555) 518-4525 about account 767-7230-583121.", "spans": [[9, 21, "PERSON"], [34, 48, "PHONE"], [63, 78, "ACCOUNT"]]}
+{"id": "en11", "lang": "en", "text": "Please send the invoice to kim657@example.com by Friday.", "spans": [[27, 45, "EMAIL"]]}
+{"id": "en12", "lang": "en", "text": "Lucas Bennett reported card 4886 4129 3291 6859 as lost.", "spans": [[0, 13, "PERSON"], [28, 47, "CARD"]]}
+{"id": "en13", "lang": "en", "text": "Ship the replacement device to 98 Elm Drive, Lakeview.", "spans": [[31, 53, "ADDRESS"]]}
+{"id": "en14", "lang": "en", "text": "Contact Daniel Foster (user519@corp.example.org) if the backup job fails.", "spans": [[8, 21, "PERSON"], [23, 47, "EMAIL"]]}
+{"id": "en15", "lang": "en", "text": "Customer Grace Morgan called from (555) 221-9202 about account 412-2550-889227.", "spans": [[9, 21, "PERSON"], [34, 48, "PHONE"], [63, 78, "ACCOUNT"]]}
+{"id": "en16", "lang": "en", "text": "Please send the invoice to help369@corp.example.org by Friday.", "spans": [[27, 51, "EMAIL"]]}
+{"id": "en17", "lang": "en", "text": "Grace Parker reported card 4312-1494-9313-1650 as lost.", "spans": [[0, 12, "PERSON"], [27, 46, "CARD"]]}
+{"id": "en18", "lang": "en", "text": "Ship the replacement device to 878 Maple Ave, Lakeview.", "spans": [[31, 54, "ADDRESS"]]}
+{"id": "en19", "lang": "en", "text": "Contact Grace Reed (lee461@corp.example.org) if the backup job fails.", "spans": [[8, 18, "PERSON"], [20, 43, "EMAIL"]]}
+{"id": "en20", "lang": "en", "text": "Customer Olivia Parker called from (555) 613-3168 about account 267-7397-997137-69.", "spans": [[9, 22, "PERSON"], [35, 49, "PHONE"], [64, 82, "ACCOUNT"]]}
+{"id": "en21", "lang": "en", "text": "Please send the invoice to user241@example.net by Friday.", "spans": [[27, 46, "EMAIL"]]}
+{"id": "en22", "lang": "en", "text": "Ryan Parker reported card 4049 8196 9404 6408 as lost.", "spans": [[0, 11, "PERSON"], [26, 45, "CARD"]]}
+{"id": "en23", "lang": "en", "text": "Ship the replacement device to 392 Oak Street, Riverton.", "spans": [[31, 55, "ADDRESS"]]}
+{"id": "en24", "lang": "en", "text": "Contact Chloe Ward (lee316@example.com) if the backup job fails.", "spans": [[8, 18, "PERSON"], [20, 38, "EMAIL"]]}
+{"id": "en25", "lang": "en", "text": "Customer Lucas Carter called from 555-622-7484 about account 470-3715-837607-75.", "spans": [[9, 21, "PERSON"], [34, 46, "PHONE"], [61, 79, "ACCOUNT"]]}
+{"id": "en26", "lang": "en", "text": "Please send the invoice to cs249@example.net by Friday.", "spans": [[27, 44, "EMAIL"]]}
+{"id": "en27", "lang": "en", "text": "James Hughes reported card 4074 6768 1108 4201 as lost.", "spans": [[0, 12, "PERSON"], [27, 46, "CARD"]]}
+{"id": "en28", "lang": "en", "text": "Ship the replacement device to 155 Maple Ave, Fairmont.", "spans": [[31, 54, "ADDRESS"]]}
+{"id": "en29", "lang": "en", "text": "Contact Hannah Brooks (park52@example.net) if the backup job fails.", "spans": [[8, 21, "PERSON"], [23, 41, "EMAIL"]]}
+{"id": "en30", "lang": "en", "text": "Customer James Morgan called from 555-915-5191 about account 703-1400-329147-96.", "spans": [[9, 21, "PERSON"], [34, 46, "PHONE"], [61, 79, "ACCOUNT"]]}
+{"id": "en31", "lang": "en", "text": "Please send the invoice to cs67@example.net by Friday.", "spans": [[27, 43, "EMAIL"]]}
+{"id": "en32", "lang": "en", "text": "Chloe Bennett reported card 4240 4659 1423 0955 as lost.", "spans": [[0, 13, "PERSON"], [28, 47, "CARD"]]}
+{"id": "en33", "lang": "en", "text": "Ship the replacement device to 374 Pine Road, Lakeview.", "spans": [[31, 54, "ADDRESS"]]}
+{"id": "en34", "lang": "en", "text": "Contact Hannah Morgan (kim172@example.com) if the backup job fails.", "spans": [[8, 21, "PERSON"], [23, 41, "EMAIL"]]}
+{"id": "en35", "lang": "en", "text": "Customer Lucas Parker called from (555) 963-2964 about account 242-8925-463762-66.", "spans": [[9, 21, "PERSON"], [34, 48, "PHONE"], [63, 81, "ACCOUNT"]]}
+{"id": "en36", "lang": "en", "text": "Please send the invoice to park664@corp.example.org by Friday.", "spans": [[27, 51, "EMAIL"]]}
+{"id": "en37", "lang": "en", "text": "Olivia Morgan reported card 4713 7336 3962 1438 as lost.", "spans": [[0, 13, "PERSON"], [28, 47, "CARD"]]}
+{"id": "en38", "lang": "en", "text": "Ship the replacement device to 495 Oak Street, Lakeview.", "spans": [[31, 55, "ADDRESS"]]}
+{"id": "en39", "lang": "en", "text": "Contact Lucas Carter (help629@example.net) if the backup job fails.", "spans": [[8, 20, "PERSON"], [22, 41, "EMAIL"]]}
+{"id": "en40", "lang": "en", "text": "Customer Olivia Ward called from 555-834-6262 about account 638-6116-582437.", "spans": [[9, 20, "PERSON"], [33, 45, "PHONE"], [60, 75, "ACCOUNT"]]}
+{"id": "en41", "lang": "en", "text": "Please send the invoice to user208@example.net by Friday.", "spans": [[27, 46, "EMAIL"]]}
+{"id": "en42", "lang": "en", "text": "Grace Hayes reported card 4268-9145-6510-6482 as lost.", "spans": [[0, 11, "PERSON"], [26, 45, "CARD"]]}
+{"id": "en43", "lang": "en", "text": "Ship the replacement device to 326 Cedar Lane, Springfield.", "spans": [[31, 58, "ADDRESS"]]}
+{"id": "en44", "lang": "en", "text": "Contact Chloe Brooks (lee342@example.net) if the backup job fails.", "spans": [[8, 20, "PERSON"], [22, 40, "EMAIL"]]}
+{"id": "en45", "lang": "en", "text": "Customer Grace Carter called from 555-318-7029 about account 514-800-860729.", "spans": [[9, 21, "PERSON"], [34, 46, "PHONE"], [61, 75, "ACCOUNT"]]}
+{"id": "en46", "lang": "en", "text": "Please send the invoice to lee301@example.net by Friday.", "spans": [[27, 45, "EMAIL"]]}
+{"id": "en47", "lang": "en", "text": "Daniel Hughes reported card 4141-6335-2477-4429 as lost.", "spans": [[0, 13, "PERSON"], [28, 47, "CARD"]]}
+{"id": "en48", "lang": "en", "text": "Ship the replacement device to 150 Pine Road, Springfield.", "spans": [[31, 57, "ADDRESS"]]}
+{"id": "en49", "lang": "en", "text": "Contact Chloe Reed (lee142@corp.example.org) if the backup job fails.", "spans": [[8, 18, "PERSON"], [20, 43, "EMAIL"]]}
+{"id": "en50", "lang": "en", "text": "Customer Chloe Bennett called from 555-989-8465 about account 586-1932-223748.", "spans": [[9, 22, "PERSON"], [35, 47, "PHONE"], [62, 77, "ACCOUNT"]]}
+{"id": "en51", "lang": "en", "text": "Please send the invoice to lee749@example.com by Friday.", "spans": [[27, 45, "EMAIL"]]}
+{"id": "en52", "lang": "en", "text": "Daniel Reed reported card 4548-0796-8229-8687 as lost.", "spans": [[0, 11, "PERSON"], [26, 45, "CARD"]]}
+{"id": "en53", "lang": "en", "text": "Ship the replacement device to 665 Oak Street, Springfield.", "spans": [[31, 58, "ADDRESS"]]}
+{"id": "en54", "lang": "en", "text": "Contact Olivia Reed (user157@example.com) if the backup job fails.", "spans": [[8, 19, "PERSON"], [21, 40, "EMAIL"]]}
+{"id": "en55", "lang": "en", "text": "Customer Daniel Morgan called from (555) 413-3129 about account 855-2848-698991-63.", "spans": [[9, 22, "PERSON"], [35, 49, "PHONE"], [64, 82, "ACCOUNT"]]}
+{"id": "en56", "lang": "en", "text": "Please send the invoice to cs738@corp.example.org by Friday.", "spans": [[27, 49, "EMAIL"]]}
+{"id": "en57", "lang": "en", "text": "James Bennett reported card 4766-7264-4835-0955 as lost.", "spans": [[0, 13, "PERSON"], [28, 47, "CARD"]]}
+{"id": "en58", "lang": "en", "text": "Ship the replacement device to 454 Pine Road, Fairmont.", "spans": [[31, 54, "ADDRESS"]]}
+{"id": "en59", "lang": "en", "text": "Contact Ryan Ward (user824@example.net) if the backup job fails.", "spans": [[8, 17, "PERSON"], [19, 38, "EMAIL"]]}
+{"id": "en60", "lang": "en", "text": "Customer Olivia Hughes called from (555) 926-2825 about account 693-1907-569167-55.", "spans": [[9, 22, "PERSON"], [35, 49, "PHONE"], [64, 82, "ACCOUNT"]]}
+{"id": "en61", "lang": "en", "text": "Please send the invoice to user285@example.net by Friday.", "spans": [[27, 46, "EMAIL"]]}
+{"id": "en62", "lang": "en", "text": "Ryan Bennett reported card 4001 7117 1514 3692 as lost.", "spans": [[0, 12, "PERSON"], [27, 46, "CARD"]]}
+{"id": "en63", "lang": "en", "text": "Ship the replacement device to 804 Oak Street, Springfield.", "spans": [[31, 58, "ADDRESS"]]}
+{"id": "en64", "lang": "en", "text": "Contact James Brooks (park721@example.com) if the backup job fails.", "spans": [[8, 20, "PERSON"], [22, 41, "EMAIL"]]}
+{"id": "en65", "lang": "en", "text": "Customer Daniel Parker called from (555) 660-7258 about account 963-641-190177.", "spans": [[9, 22, "PERSON"], [35, 49, "PHONE"], [64, 78, "ACCOUNT"]]}
+{"id": "en66", "lang": "en", "text": "Please send the invoice to kim101@corp.example.org by Friday.", "spans": [[27, 50, "EMAIL"]]}
+{"id": "en67", "lang": "en", "text": "Emily Hayes reported card 4276-5697-1422-0616 as lost.", "spans": [[0, 11, "PERSON"], [26, 45, "CARD"]]}
+{"id": "en68", "lang": "en", "text": "Ship the replacement device to 994 Elm Drive, Fairmont.", "spans": [[31, 54, "ADDRESS"]]}
+{"id": "en69", "lang": "en", "text": "Contact Hannah Morgan (lee804@example.com) if the backup job fails.", "spans": [[8, 21, "PERSON"], [23, 41, "EMAIL"]]}
+{"id": "en70", "lang": "en", "text": "Customer Emily Brooks called from (555) 327-7746 about account 189-2145-305206.", "spans": [[9, 21, "PERSON"], [34, 48, "PHONE"], [63, 78, "ACCOUNT"]]}
+{"id": "en71", "lang": "en", "text": "Please send the invoice to user69@example.com by Friday.", "spans": [[27, 45, "EMAIL"]]}
+{"id": "en72", "lang": "en", "text": "Ethan Foster reported card 4040-1596-8221-7847 as lost.", "spans": [[0, 12, "PERSON"], [27, 46, "CARD"]]}
+{"id": "en73", "lang": "en", "text": "Ship the replacement device to 932 Cedar Lane, Riverton.", "spans": [[31, 55, "ADDRESS"]]}
+{"id": "en74", "lang": "en", "text": "Contact Ryan Hughes (cs664@example.com) if the backup job fails.", "spans": [[8, 19, "PERSON"], [21, 38, "EMAIL"]]}
+{"id": "en75", "lang": "en", "text": "Customer Emily Foster called from 555-354-9162 about account 759-8468-711633.", "spans": [[9, 21, "PERSON"], [34, 46, "PHONE"], [61, 76, "ACCOUNT"]]}
+{"id": "en76", "lang": "en", "text": "Please send the invoice to cs655@corp.example.org by Friday.", "spans": [[27, 49, "EMAIL"]]}
+{"id": "en77", "lang": "en", "text": "Hannah Brooks reported card 4187 6297 0269 7957 as lost.", "spans": [[0, 13, "PERSON"], [28, 47, "CARD"]]}
+{"id": "en78", "lang": "en", "text": "Ship the replacement device to 797 Oak Street, Lakeview.", "spans": [[31, 55, "ADDRESS"]]}
+{"id": "en79", "lang": "en", "text": "Contact Chloe Morgan (help596@example.net) if the backup job fails.", "spans": [[8, 20, "PERSON"], [22, 41, "EMAIL"]]}
+{"id": "nko0", "lang": "ko", "text": "주문번호 2025-1130-4471 처리 완료.", "spans": []}
+{"id": "nko1", "lang": "ko", "text": "상품코드 KB-2291-03 판매 중지.", "spans": []}
+{"id": "nko2", "lang": "ko", "text": "2026-11-30 14:00 상담 예약이 있습니다.", "spans": []}
+{"id": "nko3", "lang": "ko", "text": "금리 3.25% 적용, 한도 5,000만 원입니다.", "spans": []}
+{"id": "nko4", "lang": "ko", "text": "강남역 지점은 9시에 엽니다.", "spans": []}
+{"id": "nko5", "lang": "ko", "text": "버전 3.11.2 배포 후 점검했습니다.", "spans": []}
+{"id": "nko6", "lang": "ko", "text": "김치냉장고 할부 상품 문의가 늘었습니다.", "spans": []}
+{"id": "nko7", "lang": "ko", "text": "서울 지역 영업점 12곳의 실적을 비교했습니다.", "spans": []}
+{"id": "nko8", "lang": "ko", "text": "정기예금 12개월, 우대금리 0.3%p.", "spans": []}
+{"id": "nko9", "lang": "ko", "text": "콜센터 대표번호는 1588-0000입니다.", "spans": []}
+{"id": "nko10", "lang": "ko", "text": "주문번호 2025-1130-4471 처리 완료.", "spans": []}
+{"id": "nko11", "lang": "ko", "text": "상품코드 KB-2291-03 판매 중지.", "spans": []}
+{"id": "nko12", "lang": "ko", "text": "2026-11-30 14:00 상담 예약이 있습니다.", "spans": []}
+{"id": "nko13", "lang": "ko", "text": "금리 3.25% 적용, 한도 5,000만 원입니다.", "spans": []}
+{"id": "nko14", "lang": "ko", "text": "강남역 지점은 9시에 엽니다.", "spans": []}
+{"id": "nko15", "lang": "ko", "text": "버전 3.11.2 배포 후 점검했습니다.", "spans": []}
+{"id": "nko16", "lang": "ko", "text": "김치냉장고 할부 상품 문의가 늘었습니다.", "spans": []}
+{"id": "nko17", "lang": "ko", "text": "서울 지역 영업점 12곳의 실적을 비교했습니다.", "spans": []}
+{"id": "nko18", "lang": "ko", "text": "정기예금 12개월, 우대금리 0.3%p.", "spans": []}
+{"id": "nko19", "lang": "ko", "text": "콜센터 대표번호는 1588-0000입니다.", "spans": []}
+{"id": "nko20", "lang": "ko", "text": "주문번호 2025-1130-4471 처리 완료.", "spans": []}
+{"id": "nko21", "lang": "ko", "text": "상품코드 KB-2291-03 판매 중지.", "spans": []}
+{"id": "nko22", "lang": "ko", "text": "2026-11-30 14:00 상담 예약이 있습니다.", "spans": []}
+{"id": "nko23", "lang": "ko", "text": "금리 3.25% 적용, 한도 5,000만 원입니다.", "spans": []}
+{"id": "nko24", "lang": "ko", "text": "강남역 지점은 9시에 엽니다.", "spans": []}
+{"id": "nko25", "lang": "ko", "text": "버전 3.11.2 배포 후 점검했습니다.", "spans": []}
+{"id": "nko26", "lang": "ko", "text": "김치냉장고 할부 상품 문의가 늘었습니다.", "spans": []}
+{"id": "nko27", "lang": "ko", "text": "서울 지역 영업점 12곳의 실적을 비교했습니다.", "spans": []}
+{"id": "nko28", "lang": "ko", "text": "정기예금 12개월, 우대금리 0.3%p.", "spans": []}
+{"id": "nko29", "lang": "ko", "text": "콜센터 대표번호는 1588-0000입니다.", "spans": []}
+{"id": "nen0", "lang": "en", "text": "Set the port to 8080 and restart Docker 24.0.7.", "spans": []}
+{"id": "nen1", "lang": "en", "text": "Run aws s3 cp s3://bucket/key ./ --region us-east-1.", "spans": []}
+{"id": "nen2", "lang": "en", "text": "Amazon S3 stores objects in buckets.", "spans": []}
+{"id": "nen3", "lang": "en", "text": "Google Drive API v3 returns 404 when the file is missing.", "spans": []}
+{"id": "nen4", "lang": "en", "text": "The instance i-0abcd1234ef567890 is running since 2026-11-30T01:00:00Z.", "spans": []}
+{"id": "nen5", "lang": "en", "text": "Use SHA-256 and rotate keys every 90 days.", "spans": []}
+{"id": "nen6", "lang": "en", "text": "Docker Compose reads docker-compose.yml from the current folder.", "spans": []}
+{"id": "nen7", "lang": "en", "text": "Jordan is a region name in the sample dataset.", "spans": []}
+{"id": "nen8", "lang": "en", "text": "Set the port to 8080 and restart Docker 24.0.7.", "spans": []}
+{"id": "nen9", "lang": "en", "text": "Run aws s3 cp s3://bucket/key ./ --region us-east-1.", "spans": []}
+{"id": "nen10", "lang": "en", "text": "Amazon S3 stores objects in buckets.", "spans": []}
+{"id": "nen11", "lang": "en", "text": "Google Drive API v3 returns 404 when the file is missing.", "spans": []}
+{"id": "nen12", "lang": "en", "text": "The instance i-0abcd1234ef567890 is running since 2026-11-30T01:00:00Z.", "spans": []}
+{"id": "nen13", "lang": "en", "text": "Use SHA-256 and rotate keys every 90 days.", "spans": []}
+{"id": "nen14", "lang": "en", "text": "Docker Compose reads docker-compose.yml from the current folder.", "spans": []}
+{"id": "nen15", "lang": "en", "text": "Jordan is a region name in the sample dataset.", "spans": []}
+{"id": "nen16", "lang": "en", "text": "Set the port to 8080 and restart Docker 24.0.7.", "spans": []}
+{"id": "nen17", "lang": "en", "text": "Run aws s3 cp s3://bucket/key ./ --region us-east-1.", "spans": []}
+{"id": "nen18", "lang": "en", "text": "Amazon S3 stores objects in buckets.", "spans": []}
+{"id": "nen19", "lang": "en", "text": "Google Drive API v3 returns 404 when the file is missing.", "spans": []}
+{"id": "nen20", "lang": "en", "text": "The instance i-0abcd1234ef567890 is running since 2026-11-30T01:00:00Z.", "spans": []}
+{"id": "nen21", "lang": "en", "text": "Use SHA-256 and rotate keys every 90 days.", "spans": []}
+{"id": "nen22", "lang": "en", "text": "Docker Compose reads docker-compose.yml from the current folder.", "spans": []}
+{"id": "nen23", "lang": "en", "text": "Jordan is a region name in the sample dataset.", "spans": []}
