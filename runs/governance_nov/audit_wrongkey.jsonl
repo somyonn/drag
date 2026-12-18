@@ -1,0 +1,1 @@
+{"customer": "C-G01", "event": "restore_allowed", "hash": "8ccb577826d791f6136f211e11b2e640b8ad8d8a34782a101c339a6602086dc3", "prev": "0000000000000000000000000000000000000000000000000000000000000000", "purpose": "wrong key test", "reason": "purpose recorded", "role": "privacy_officer", "token": "[CUST01_EMAIL]", "ts": "2026-11-15T22:04:27", "user": "officer"}
