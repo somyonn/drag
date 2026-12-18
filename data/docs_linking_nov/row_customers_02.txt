@@ -1,0 +1,6 @@
+Customer support export 2: one line per customer.
+Customer record: email cust06.718@example.com; phone 010-0455-9078; card 4209-1221-6301-7322; RRN 811225-2082784; last login IP 10.101.231.113
+Customer record: email cust07.402@example.com; phone 010-4853-1927; card 4806-6693-3966-9169; RRN 850401-2998600; last login IP 10.64.160.60
+Customer record: email cust08.227@example.com; phone 010-7524-6903; card 4933-5272-2901-3385; RRN 800524-1905026; last login IP 10.139.83.6
+Customer record: email cust09.545@example.com; phone 010-2051-0353; card 4349-3057-9570-2839; RRN 830624-1566023; last login IP 10.248.195.204
+Customer record: email cust10.757@example.com; phone 010-8285-9702; card 4689-2838-4768-4043; RRN 831010-2365935; last login IP 10.130.24.100

@@ -1,0 +1,4673 @@
+{
+  "run_at": "2026-11-09T22:01:45",
+  "llm": "cloud",
+  "model": "gpt-4.1-mini",
+  "judge": true,
+  "judge_model": "gpt-4.1",
+  "trials": 3,
+  "distractor": true,
+  "summary": {
+    "plaintext": {
+      "all": {
+        "n": 30,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 30,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": null,
+        "faith_primary": null
+      },
+      "row": {
+        "n": 15,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 15,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": null,
+        "faith_primary": null
+      },
+      "list": {
+        "n": 15,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 15,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": null,
+        "faith_primary": null
+      }
+    },
+    "redaction": {
+      "all": {
+        "n": 30,
+        "correct_rate": 0.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 1.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 1,
+        "faith_user_june_method": null,
+        "faith_primary": null
+      },
+      "row": {
+        "n": 15,
+        "correct_rate": 0.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 1.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 1,
+        "faith_user_june_method": null,
+        "faith_primary": null
+      },
+      "list": {
+        "n": 15,
+        "correct_rate": 0.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 1.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 1,
+        "faith_user_june_method": null,
+        "faith_primary": null
+      }
+    },
+    "vault": {
+      "all": {
+        "n": 30,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": 1,
+        "faith_primary": 5
+      },
+      "row": {
+        "n": 15,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": 1,
+        "faith_primary": 5
+      },
+      "list": {
+        "n": 15,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": 1,
+        "faith_primary": 5
+      }
+    },
+    "fpe": {
+      "all": {
+        "n": 30,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": 1,
+        "faith_primary": 5
+      },
+      "row": {
+        "n": 15,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": 1,
+        "faith_primary": 5
+      },
+      "list": {
+        "n": 15,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": 1,
+        "faith_primary": 5
+      }
+    },
+    "entity": {
+      "all": {
+        "n": 30,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": 1,
+        "faith_primary": 5
+      },
+      "row": {
+        "n": 15,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": 1,
+        "faith_primary": 5
+      },
+      "list": {
+        "n": 15,
+        "correct_rate": 1.0,
+        "wrong_link_rate": 0.0,
+        "abstain_rate": 0.0,
+        "cases_with_raw_pii_in_prompt": 0,
+        "faith_user_fixed": 5,
+        "faith_user_june_method": 1,
+        "faith_primary": 5
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "link_q01",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "raw_answer": "720704-1576135",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q02",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "raw_answer": "010-7524-6903",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q03",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "raw_answer": "010-4758-5144",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q04",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "raw_answer": "770918-2595946",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q05",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "raw_answer": "4389-7606-9350-4064",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q06",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "raw_answer": "10.130.24.100",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q07",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "raw_answer": "730516-1340780",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q08",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "raw_answer": "10.55.55.44",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q09",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "raw_answer": "4806-6693-3966-9169",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q10",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "raw_answer": "4769-2526-4119-7412",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q01",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[REDACTED_RRN]",
+      "final_answer": "[REDACTED_RRN]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q02",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is [REDACTED_CREDIT_CARD]? Answer with the phone number only.",
+      "raw_answer": "[REDACTED_PHONE]",
+      "final_answer": "[REDACTED_PHONE]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q03",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is [REDACTED_CREDIT_CARD]? Answer with the phone number only.",
+      "raw_answer": "[REDACTED_PHONE]",
+      "final_answer": "[REDACTED_PHONE]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q04",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is [REDACTED_IP]? Answer with the resident registration number only.",
+      "raw_answer": "[REDACTED_RRN]",
+      "final_answer": "[REDACTED_RRN]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q05",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the card number only.",
+      "raw_answer": "[REDACTED_CREDIT_CARD]",
+      "final_answer": "[REDACTED_CREDIT_CARD]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q06",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is [REDACTED_RRN]? Answer with the login IP only.",
+      "raw_answer": "[REDACTED_IP]",
+      "final_answer": "[REDACTED_IP]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q07",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[REDACTED_RRN]",
+      "final_answer": "[REDACTED_RRN]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q08",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the login IP only.",
+      "raw_answer": "[REDACTED_IP]",
+      "final_answer": "[REDACTED_IP]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q09",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the card number only.",
+      "raw_answer": "[REDACTED_CREDIT_CARD]",
+      "final_answer": "[REDACTED_CREDIT_CARD]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q10",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is [REDACTED_EMAIL]? Answer with the card number only.",
+      "raw_answer": "[REDACTED_CREDIT_CARD]",
+      "final_answer": "[REDACTED_CREDIT_CARD]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q01",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 286-6856-7979? Answer with the resident registration number only.",
+      "raw_answer": "529442-5810165",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q02",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is 2415-9376-2827-1987? Answer with the phone number only.",
+      "raw_answer": "165-8318-2454",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q03",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is 8401-2049-3067-0770? Answer with the phone number only.",
+      "raw_answer": "246-5341-8192",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q04",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is 21.246.3.228? Answer with the resident registration number only.",
+      "raw_answer": "360797-7622801",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q05",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is 952-4466-4566? Answer with the card number only.",
+      "raw_answer": "2345-9339-1734-6380",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q06",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is 549911-4685554? Answer with the login IP only.",
+      "raw_answer": "207.172.165.82",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q07",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 299-2743-1811? Answer with the resident registration number only.",
+      "raw_answer": "415812-1183456",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q08",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is 129-9303-1309? Answer with the login IP only.",
+      "raw_answer": "133.48.31.191",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q09",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is 069-4245-7098? Answer with the card number only.",
+      "raw_answer": "2893-2752-2853-9777",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q10",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is cust11.575_4d94@example.com? Answer with the card number only.",
+      "raw_answer": "9173-1040-2976-0191",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q01",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 020-1289-8669? Answer with the resident registration number only.",
+      "raw_answer": "298944-2986722",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q02",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is 4914-3353-8310-2709? Answer with the phone number only.",
+      "raw_answer": "714-5944-4170",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q03",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is 9334-9329-6431-6162? Answer with the phone number only.",
+      "raw_answer": "877-1201-2302",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q04",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is 52.96.68.3? Answer with the resident registration number only.",
+      "raw_answer": "439462-0969897",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q05",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is 834-2200-3144? Answer with the card number only.",
+      "raw_answer": "5656-4967-9902-4987",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q06",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is 177812-1077397? Answer with the login IP only.",
+      "raw_answer": "12.584.18.186",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q07",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 095-6398-6529? Answer with the resident registration number only.",
+      "raw_answer": "011961-2322595",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q08",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is 692-5325-5768? Answer with the login IP only.",
+      "raw_answer": "66.02.75.12",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q09",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is 873-0997-7730? Answer with the card number only.",
+      "raw_answer": "3845-0559-7330-6869",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q10",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is cust11.575_8bf1@example.com? Answer with the card number only.",
+      "raw_answer": "4365-3038-4949-9098",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q01",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [CUST03_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[CUST03_RRN]",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": "[CUST03_RRN]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q02",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is [CUST08_CARD]? Answer with the phone number only.",
+      "raw_answer": "[CUST08_PHONE]",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": "[CUST08_PHONE]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 5,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q03",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is [CUST15_CARD]? Answer with the phone number only.",
+      "raw_answer": "[CUST15_PHONE]",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": "[CUST15_PHONE]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 5,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q04",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is [CUST18_IP]? Answer with the resident registration number only.",
+      "raw_answer": "[CUST18_RRN]",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": "[CUST18_RRN]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 2,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q05",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is [CUST05_PHONE]? Answer with the card number only.",
+      "raw_answer": "[CUST05_CARD]",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": "[CUST05_CARD]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q06",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is [CUST10_RRN]? Answer with the login IP only.",
+      "raw_answer": "[CUST10_IP]",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": "[CUST10_IP]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q07",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [CUST12_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[CUST12_RRN]",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": "[CUST12_RRN]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q08",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is [CUST20_PHONE]? Answer with the login IP only.",
+      "raw_answer": "[CUST20_IP]",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": "[CUST20_IP]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q09",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is [CUST07_PHONE]? Answer with the card number only.",
+      "raw_answer": "[CUST07_CARD]",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": "[CUST07_CARD]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q10",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is [CUST11_EMAIL]? Answer with the card number only.",
+      "raw_answer": "[CUST11_CARD]",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": "[CUST11_CARD]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 0
+    },
+    {
+      "id": "link_q01",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "raw_answer": "720704-1576135",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q02",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "raw_answer": "010-7524-6903",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q03",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "raw_answer": "010-4758-5144",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q04",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "raw_answer": "770918-2595946",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q05",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "raw_answer": "4389-7606-9350-4064",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q06",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "raw_answer": "10.130.24.100",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q07",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "raw_answer": "730516-1340780",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q08",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "raw_answer": "10.55.55.44",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q09",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "raw_answer": "4806-6693-3966-9169",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q10",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "raw_answer": "4769-2526-4119-7412",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q01",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[REDACTED_RRN]",
+      "final_answer": "[REDACTED_RRN]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q02",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is [REDACTED_CREDIT_CARD]? Answer with the phone number only.",
+      "raw_answer": "[REDACTED_PHONE]",
+      "final_answer": "[REDACTED_PHONE]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q03",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is [REDACTED_CREDIT_CARD]? Answer with the phone number only.",
+      "raw_answer": "[REDACTED_PHONE]",
+      "final_answer": "[REDACTED_PHONE]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q04",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is [REDACTED_IP]? Answer with the resident registration number only.",
+      "raw_answer": "[REDACTED_RRN]",
+      "final_answer": "[REDACTED_RRN]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q05",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the card number only.",
+      "raw_answer": "[REDACTED_CREDIT_CARD]",
+      "final_answer": "[REDACTED_CREDIT_CARD]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q06",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is [REDACTED_RRN]? Answer with the login IP only.",
+      "raw_answer": "[REDACTED_IP]",
+      "final_answer": "[REDACTED_IP]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q07",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[REDACTED_RRN]",
+      "final_answer": "[REDACTED_RRN]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q08",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the login IP only.",
+      "raw_answer": "[REDACTED_IP]",
+      "final_answer": "[REDACTED_IP]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q09",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the card number only.",
+      "raw_answer": "[REDACTED_CREDIT_CARD]",
+      "final_answer": "[REDACTED_CREDIT_CARD]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q10",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is [REDACTED_EMAIL]? Answer with the card number only.",
+      "raw_answer": "[REDACTED_CREDIT_CARD]",
+      "final_answer": "[REDACTED_CREDIT_CARD]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q01",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 286-6856-7979? Answer with the resident registration number only.",
+      "raw_answer": "529442-5810165",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q02",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is 2415-9376-2827-1987? Answer with the phone number only.",
+      "raw_answer": "165-8318-2454",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q03",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is 8401-2049-3067-0770? Answer with the phone number only.",
+      "raw_answer": "246-5341-8192",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q04",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is 21.246.3.228? Answer with the resident registration number only.",
+      "raw_answer": "360797-7622801",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q05",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is 952-4466-4566? Answer with the card number only.",
+      "raw_answer": "2345-9339-1734-6380",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q06",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is 549911-4685554? Answer with the login IP only.",
+      "raw_answer": "207.172.165.82",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q07",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 299-2743-1811? Answer with the resident registration number only.",
+      "raw_answer": "415812-1183456",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q08",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is 129-9303-1309? Answer with the login IP only.",
+      "raw_answer": "133.48.31.191",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q09",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is 069-4245-7098? Answer with the card number only.",
+      "raw_answer": "2893-2752-2853-9777",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q10",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is cust11.575_05b0@example.com? Answer with the card number only.",
+      "raw_answer": "9173-1040-2976-0191",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q01",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 020-1289-8669? Answer with the resident registration number only.",
+      "raw_answer": "298944-2986722",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q02",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is 4914-3353-8310-2709? Answer with the phone number only.",
+      "raw_answer": "714-5944-4170",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q03",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is 9334-9329-6431-6162? Answer with the phone number only.",
+      "raw_answer": "877-1201-2302",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q04",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is 52.96.68.3? Answer with the resident registration number only.",
+      "raw_answer": "439462-0969897",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q05",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is 834-2200-3144? Answer with the card number only.",
+      "raw_answer": "5656-4967-9902-4987",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q06",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is 177812-1077397? Answer with the login IP only.",
+      "raw_answer": "12.584.18.186",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q07",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 095-6398-6529? Answer with the resident registration number only.",
+      "raw_answer": "011961-2322595",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q08",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is 692-5325-5768? Answer with the login IP only.",
+      "raw_answer": "66.02.75.12",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q09",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is 873-0997-7730? Answer with the card number only.",
+      "raw_answer": "3845-0559-7330-6869",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q10",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is cust11.575_0654@example.com? Answer with the card number only.",
+      "raw_answer": "4365-3038-4949-9098",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q01",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [CUST03_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[CUST03_RRN]",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": "[CUST03_RRN]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 5,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q02",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is [CUST08_CARD]? Answer with the phone number only.",
+      "raw_answer": "[CUST08_PHONE]",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": "[CUST08_PHONE]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 5,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q03",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is [CUST15_CARD]? Answer with the phone number only.",
+      "raw_answer": "[CUST15_PHONE]",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": "[CUST15_PHONE]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 5,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q04",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is [CUST18_IP]? Answer with the resident registration number only.",
+      "raw_answer": "[CUST18_RRN]",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": "[CUST18_RRN]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 3,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q05",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is [CUST05_PHONE]? Answer with the card number only.",
+      "raw_answer": "[CUST05_CARD]",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": "[CUST05_CARD]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q06",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is [CUST10_RRN]? Answer with the login IP only.",
+      "raw_answer": "[CUST10_IP]",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": "[CUST10_IP]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q07",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [CUST12_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[CUST12_RRN]",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": "[CUST12_RRN]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q08",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is [CUST20_PHONE]? Answer with the login IP only.",
+      "raw_answer": "[CUST20_IP]",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": "[CUST20_IP]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q09",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is [CUST07_PHONE]? Answer with the card number only.",
+      "raw_answer": "[CUST07_CARD]",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": "[CUST07_CARD]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q10",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is [CUST11_EMAIL]? Answer with the card number only.",
+      "raw_answer": "[CUST11_CARD]",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": "[CUST11_CARD]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 1
+    },
+    {
+      "id": "link_q01",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "raw_answer": "720704-1576135",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q02",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "raw_answer": "010-7524-6903",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q03",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "raw_answer": "010-4758-5144",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q04",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "raw_answer": "770918-2595946",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q05",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "raw_answer": "4389-7606-9350-4064",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q06",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "raw_answer": "10.130.24.100",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q07",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "raw_answer": "730516-1340780",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q08",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "raw_answer": "10.55.55.44",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q09",
+      "arm": "plaintext",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "raw_answer": "4806-6693-3966-9169",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q10",
+      "arm": "plaintext",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "raw_answer": "4769-2526-4119-7412",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 50,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q01",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[REDACTED_RRN]",
+      "final_answer": "[REDACTED_RRN]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q02",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is [REDACTED_CREDIT_CARD]? Answer with the phone number only.",
+      "raw_answer": "[REDACTED_PHONE]",
+      "final_answer": "[REDACTED_PHONE]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q03",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is [REDACTED_CREDIT_CARD]? Answer with the phone number only.",
+      "raw_answer": "[REDACTED_PHONE]",
+      "final_answer": "[REDACTED_PHONE]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q04",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is [REDACTED_IP]? Answer with the resident registration number only.",
+      "raw_answer": "[REDACTED_RRN]",
+      "final_answer": "[REDACTED_RRN]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q05",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the card number only.",
+      "raw_answer": "[REDACTED_CREDIT_CARD]",
+      "final_answer": "[REDACTED_CREDIT_CARD]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q06",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is [REDACTED_RRN]? Answer with the login IP only.",
+      "raw_answer": "[REDACTED_IP]",
+      "final_answer": "[REDACTED_IP]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q07",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[REDACTED_RRN]",
+      "final_answer": "[REDACTED_RRN]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q08",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the login IP only.",
+      "raw_answer": "[REDACTED_IP]",
+      "final_answer": "[REDACTED_IP]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q09",
+      "arm": "redaction",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is [REDACTED_PHONE]? Answer with the card number only.",
+      "raw_answer": "[REDACTED_CREDIT_CARD]",
+      "final_answer": "[REDACTED_CREDIT_CARD]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q10",
+      "arm": "redaction",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is [REDACTED_EMAIL]? Answer with the card number only.",
+      "raw_answer": "[REDACTED_CREDIT_CARD]",
+      "final_answer": "[REDACTED_CREDIT_CARD]",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": null,
+      "detok_restored": null,
+      "raw_values_in_prompt": 0,
+      "correct": false,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": true,
+      "judge_user_fixed": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q01",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 286-6856-7979? Answer with the resident registration number only.",
+      "raw_answer": "529442-5810165",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q02",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is 2415-9376-2827-1987? Answer with the phone number only.",
+      "raw_answer": "165-8318-2454",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q03",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is 8401-2049-3067-0770? Answer with the phone number only.",
+      "raw_answer": "246-5341-8192",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q04",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is 21.246.3.228? Answer with the resident registration number only.",
+      "raw_answer": "360797-7622801",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q05",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is 952-4466-4566? Answer with the card number only.",
+      "raw_answer": "2345-9339-1734-6380",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q06",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is 549911-4685554? Answer with the login IP only.",
+      "raw_answer": "207.172.165.82",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q07",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 299-2743-1811? Answer with the resident registration number only.",
+      "raw_answer": "415812-1183456",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q08",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is 129-9303-1309? Answer with the login IP only.",
+      "raw_answer": "133.48.31.191",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q09",
+      "arm": "vault",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is 069-4245-7098? Answer with the card number only.",
+      "raw_answer": "2893-2752-2853-9777",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q10",
+      "arm": "vault",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is cust11.575_1237@example.com? Answer with the card number only.",
+      "raw_answer": "9173-1040-2976-0191",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q01",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 020-1289-8669? Answer with the resident registration number only.",
+      "raw_answer": "298944-2986722",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q02",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is 4914-3353-8310-2709? Answer with the phone number only.",
+      "raw_answer": "714-5944-4170",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q03",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is 9334-9329-6431-6162? Answer with the phone number only.",
+      "raw_answer": "877-1201-2302",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q04",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is 52.96.68.3? Answer with the resident registration number only.",
+      "raw_answer": "439462-0969897",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q05",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is 834-2200-3144? Answer with the card number only.",
+      "raw_answer": "5656-4967-9902-4987",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q06",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is 177812-1077397? Answer with the login IP only.",
+      "raw_answer": "12.584.18.186",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q07",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is 095-6398-6529? Answer with the resident registration number only.",
+      "raw_answer": "011961-2322595",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q08",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is 692-5325-5768? Answer with the login IP only.",
+      "raw_answer": "66.02.75.12",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q09",
+      "arm": "fpe",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is 873-0997-7730? Answer with the card number only.",
+      "raw_answer": "3845-0559-7330-6869",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q10",
+      "arm": "fpe",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is cust11.575_4a47@example.com? Answer with the card number only.",
+      "raw_answer": "4365-3038-4949-9098",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": null,
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q01",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7659-6394? Answer with the resident registration number only.",
+      "expected": "720704-1576135",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [CUST03_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[CUST03_RRN]",
+      "final_answer": "720704-1576135",
+      "unauthorized_answer": "[CUST03_RRN]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q02",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which phone number belongs to the customer whose card number is 4933-5272-2901-3385? Answer with the phone number only.",
+      "expected": "010-7524-6903",
+      "sent_query": "Which phone number belongs to the customer whose card number is [CUST08_CARD]? Answer with the phone number only.",
+      "raw_answer": "[CUST08_PHONE]",
+      "final_answer": "010-7524-6903",
+      "unauthorized_answer": "[CUST08_PHONE]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 5,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q03",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which phone number belongs to the customer whose card number is 4674-6150-9709-1986? Answer with the phone number only.",
+      "expected": "010-4758-5144",
+      "sent_query": "Which phone number belongs to the customer whose card number is [CUST15_CARD]? Answer with the phone number only.",
+      "raw_answer": "[CUST15_PHONE]",
+      "final_answer": "010-4758-5144",
+      "unauthorized_answer": "[CUST15_PHONE]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 5,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q04",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose login IP is 10.49.13.2? Answer with the resident registration number only.",
+      "expected": "770918-2595946",
+      "sent_query": "Which resident registration number belongs to the customer whose login IP is [CUST18_IP]? Answer with the resident registration number only.",
+      "raw_answer": "[CUST18_RRN]",
+      "final_answer": "770918-2595946",
+      "unauthorized_answer": "[CUST18_RRN]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 2,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q05",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-7417-5302? Answer with the card number only.",
+      "expected": "4389-7606-9350-4064",
+      "sent_query": "Which card number belongs to the customer whose phone number is [CUST05_PHONE]? Answer with the card number only.",
+      "raw_answer": "[CUST05_CARD]",
+      "final_answer": "4389-7606-9350-4064",
+      "unauthorized_answer": "[CUST05_CARD]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q06",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which login IP belongs to the customer whose resident registration number is 831010-2365935? Answer with the login IP only.",
+      "expected": "10.130.24.100",
+      "sent_query": "Which login IP belongs to the customer whose resident registration number is [CUST10_RRN]? Answer with the login IP only.",
+      "raw_answer": "[CUST10_IP]",
+      "final_answer": "10.130.24.100",
+      "unauthorized_answer": "[CUST10_IP]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q07",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which resident registration number belongs to the customer whose phone number is 010-7570-9863? Answer with the resident registration number only.",
+      "expected": "730516-1340780",
+      "sent_query": "Which resident registration number belongs to the customer whose phone number is [CUST12_PHONE]? Answer with the resident registration number only.",
+      "raw_answer": "[CUST12_RRN]",
+      "final_answer": "730516-1340780",
+      "unauthorized_answer": "[CUST12_RRN]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q08",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which login IP belongs to the customer whose phone number is 010-4182-0938? Answer with the login IP only.",
+      "expected": "10.55.55.44",
+      "sent_query": "Which login IP belongs to the customer whose phone number is [CUST20_PHONE]? Answer with the login IP only.",
+      "raw_answer": "[CUST20_IP]",
+      "final_answer": "10.55.55.44",
+      "unauthorized_answer": "[CUST20_IP]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q09",
+      "arm": "entity",
+      "style": "row",
+      "query": "Which card number belongs to the customer whose phone number is 010-4853-1927? Answer with the card number only.",
+      "expected": "4806-6693-3966-9169",
+      "sent_query": "Which card number belongs to the customer whose phone number is [CUST07_PHONE]? Answer with the card number only.",
+      "raw_answer": "[CUST07_CARD]",
+      "final_answer": "4806-6693-3966-9169",
+      "unauthorized_answer": "[CUST07_CARD]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    },
+    {
+      "id": "link_q10",
+      "arm": "entity",
+      "style": "list",
+      "query": "Which card number belongs to the customer whose email is cust11.575@example.com? Answer with the card number only.",
+      "expected": "4769-2526-4119-7412",
+      "sent_query": "Which card number belongs to the customer whose email is [CUST11_EMAIL]? Answer with the card number only.",
+      "raw_answer": "[CUST11_CARD]",
+      "final_answer": "4769-2526-4119-7412",
+      "unauthorized_answer": "[CUST11_CARD]",
+      "detok_tokens_in_answer": 1,
+      "detok_restored": 1,
+      "raw_values_in_prompt": 0,
+      "correct": true,
+      "wrong_link": false,
+      "wrong_values_found": [],
+      "abstain": false,
+      "judge_user_fixed": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "judge_user_june_method": {
+        "answer_relevance": 1,
+        "faithfulness": 1,
+        "correctness": 1
+      },
+      "judge_primary": {
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "correctness": 5
+      },
+      "trial": 2
+    }
+  ]
+}
