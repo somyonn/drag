@@ -1,0 +1,24 @@
+{"qid": "q01", "type": "lexical", "query": "해외 송금 수수료는 얼마인가요?", "gold": ["d01"]}
+{"qid": "q02", "type": "lexical", "query": "정기예금 중도해지 이율은 어떻게 되나요?", "gold": ["d02"]}
+{"qid": "q03", "type": "lexical", "query": "체크카드 분실 신고 방법", "gold": ["d04"]}
+{"qid": "q04", "type": "lexical", "query": "청년 우대 적금 가입 나이", "gold": ["d06"]}
+{"qid": "q05", "type": "lexical", "query": "신용카드 연회비 면제 조건", "gold": ["d09"]}
+{"qid": "q06", "type": "lexical", "query": "공동인증서 유효 기간과 갱신", "gold": ["d11"]}
+{"qid": "q07", "type": "lexical", "query": "전세자금대출 한도", "gold": ["d13"]}
+{"qid": "q08", "type": "lexical", "query": "OTP 이체 한도", "gold": ["d15", "d24"]}
+{"qid": "q09", "type": "lexical", "query": "ATM 출금 수수료", "gold": ["d16"]}
+{"qid": "q10", "type": "lexical", "query": "연금저축 세액공제 한도", "gold": ["d18"]}
+{"qid": "q11", "type": "lexical", "query": "예금자보호 한도", "gold": ["d23"]}
+{"qid": "q12", "type": "lexical", "query": "금 통장 매매 차익 세금", "gold": ["d30"]}
+{"qid": "q13", "type": "paraphrase", "query": "외국에 사는 가족에게 돈을 보내면 비용이 얼마나 드나요?", "gold": ["d01"]}
+{"qid": "q14", "type": "paraphrase", "query": "적금 말고 목돈 묶어 둔 상품을 일찍 깨면 이자를 덜 받나요?", "gold": ["d02"]}
+{"qid": "q15", "type": "paraphrase", "query": "폰 뱅킹 암호를 계속 잘못 눌러서 들어가지지가 않아요", "gold": ["d03"]}
+{"qid": "q16", "type": "paraphrase", "query": "카드를 잃어버렸어요 어떻게 막죠?", "gold": ["d04"]}
+{"qid": "q17", "type": "paraphrase", "query": "집 사려고 빌리는 돈 이자는 어떻게 정해져요?", "gold": ["d05"]}
+{"qid": "q18", "type": "paraphrase", "query": "모르는 사람한테 속아서 돈을 보냈어요", "gold": ["d10"]}
+{"qid": "q19", "type": "paraphrase", "query": "은행 문 여는 시간이 언제예요?", "gold": ["d12"]}
+{"qid": "q20", "type": "paraphrase", "query": "오래 안 쓴 계좌에 남은 돈을 돌려받고 싶어요", "gold": ["d21"]}
+{"qid": "q21", "type": "paraphrase", "query": "갚을 날짜를 넘기면 어떤 불이익이 있나요?", "gold": ["d25"]}
+{"qid": "q22", "type": "paraphrase", "query": "여행 가서 카드 긁으면 추가로 내는 돈이 있나요?", "gold": ["d26"]}
+{"qid": "q23", "type": "paraphrase", "query": "돌아가신 부모님 계좌를 한 번에 찾아보고 싶어요", "gold": ["d27"]}
+{"qid": "q24", "type": "paraphrase", "query": "가게 운영 자금을 빌리려면 조건이 뭐예요?", "gold": ["d28"]}
